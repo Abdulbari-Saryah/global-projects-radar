@@ -874,8 +874,8 @@
 
     try {
       const [metaRes, projRes] = await Promise.all([
-        fetch("./data/meta.json", { cache: "no-store" }),
-        fetch("./data/projects.json", { cache: "no-store" }),
+        fetch("./data/meta.json?v=20261204e", { cache: "no-store" }),
+        fetch("./data/projects.json?v=20261204e", { cache: "no-store" }),
       ]);
       if (!metaRes.ok || !projRes.ok) {
         throw new Error("Failed to load project datasets");
