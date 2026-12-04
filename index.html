@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Projects Radar | عربي · 中文 · EN</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23161616'/%3E%3Crect x='7' y='7' width='18' height='18' fill='%230f62fe'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./css/carbon.css" />
+    <script src="./js/config.js"></script>
+    <script src="./js/analytics.js"></script>
+  </head>
+  <body>
+    <header class="cds-shell">
+      <div class="cds-shell__brand">
+        <span class="cds-shell__dot" aria-hidden="true"></span>
+        <span id="shellBrand" class="cds-shell__title">GLOBAL PROJECTS RADAR</span>
+        <span class="cds-shell__divider" aria-hidden="true"></span>
+        <span id="shellSection" class="cds-shell__sub">رادار المشاريع والمناقصات العالمية الكبرى</span>
+      </div>
+      <div class="cds-shell__actions">
+        <span id="shellUpdated" class="cds-updated-pill">—</span>
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn is-active" data-lang="ar">العربية</button>
+          <button type="button" class="lang-btn" data-lang="zh">中文</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-wrap">
+      <section class="hero-tile">
+        <div id="heroEyebrow" class="hero-eyebrow">INTELLIGENCE PORTAL · 12 STRATEGIC MARKETS · 9 ENGINEERING SECTORS</div>
+        <h1 id="heroTitle" class="hero-title">رادار المناقصات الحية والمشاريع العملاقة العالمية (2026–2030)</h1>
+        <p id="heroSubtitle" class="hero-subtitle"></p>
+      </section>
+
+      <section class="kpi-grid" aria-label="KPI Summary">
+        <div class="kpi-tile">
+          <div id="kpiTotalLabel" class="kpi-label">إجمالي الفرص</div>
+          <div id="kpiTotalVal" class="kpi-val">—</div>
+          <div id="kpiTotalSub" class="kpi-sub"></div>
+        </div>
+        <div id="kpiOpenTile" class="kpi-tile kpi-tile--open">
+          <div id="kpiOpenLabel" class="kpi-label">مناقصات مفتوحة</div>
+          <div id="kpiOpenVal" class="kpi-val">—</div>
+          <div id="kpiOpenSub" class="kpi-sub"></div>
+        </div>
+        <div id="kpiUrgentTile" class="kpi-tile kpi-tile--urgent">
+          <div id="kpiUrgentLabel" class="kpi-label">تغلق ≤ 14 يوماً</div>
+          <div id="kpiUrgentVal" class="kpi-val">—</div>
+          <div id="kpiUrgentSub" class="kpi-sub"></div>
+        </div>
+        <div id="kpiMegaTile" class="kpi-tile kpi-tile--mega">
+          <div id="kpiMegaLabel" class="kpi-label">مشاريع عملاقة</div>
+          <div id="kpiMegaVal" class="kpi-val">—</div>
+          <div id="kpiMegaSub" class="kpi-sub"></div>
+        </div>
+        <div class="kpi-tile">
+          <div id="kpiCoverageLabel" class="kpi-label">الأسواق × القطاعات</div>
+          <div id="kpiCoverageVal" class="kpi-val">12 × 9</div>
+          <div id="kpiCoverageSub" class="kpi-sub"></div>
+        </div>
+      </section>
+
+      <section class="country-section">
+        <div class="country-section__head">
+          <h2 id="countryStripTitle" class="country-section__title">الأسواق الـ 12</h2>
+          <button type="button" id="toggleCountriesBtn" class="cds-btn cds-btn--ghost cds-btn--sm">إخفاء خريطة الدول</button>
+        </div>
+        <div id="countryGrid" class="country-grid"></div>
+      </section>
+
+      <section class="toolbar-panel" aria-label="Filter and Sort Toolbar">
+        <div id="toolbarTabs" class="toolbar-tabs"></div>
+        <div class="toolbar-controls">
+          <div class="field-group">
+            <label for="searchInput" class="field-label" style="visibility:hidden">Search</label>
+            <input id="searchInput" class="cds-input" type="search" autocomplete="off" />
+          </div>
+          <div class="field-group">
+            <label id="filterCountryLabel" for="countrySelect" class="field-label">الدولة</label>
+            <select id="countrySelect" class="cds-select"></select>
+          </div>
+          <div class="field-group">
+            <label id="filterCategoryLabel" for="categorySelect" class="field-label">القطاع</label>
+            <select id="categorySelect" class="cds-select"></select>
+          </div>
+          <div class="field-group">
+            <label id="filterScaleLabel" for="scaleSelect" class="field-label">الحجم</label>
+            <select id="scaleSelect" class="cds-select"></select>
+          </div>
+          <div class="field-group">
+            <label id="sortLabel" for="sortSelect" class="field-label">الفرز</label>
+            <select id="sortSelect" class="cds-select"></select>
+          </div>
+        </div>
+        <div class="toolbar-footer">
+          <div class="toolbar-footer__left">
+            <label class="checkbox-wrap">
+              <input id="hideExpiredCheckbox" type="checkbox" checked />
+              <span id="hideExpiredLabel">إخفاء المنتهية صلاحيتها</span>
+              <span id="expiredBadge" class="expired-badge"></span>
+            </label>
+            <span id="showingCounter" class="showing-counter">—</span>
+          </div>
+          <div class="toolbar-footer__actions">
+            <button type="button" id="resetBtn" class="cds-btn cds-btn--ghost">إعادة ضبط</button>
+            <button type="button" id="exportCsvBtn" class="cds-btn cds-btn--secondary">تصدير CSV</button>
+            <button type="button" id="shareLinkBtn" class="cds-btn cds-btn--primary">نسخ رابط المشاركة</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="table-shell">
+        <table class="cds-table">
+          <colgroup>
+            <col style="width: 2.6%" />
+            <col style="width: 8%" />
+            <col style="width: 11%" />
+            <col style="width: 9%" />
+            <col style="width: 12%" />
+            <col style="width: 26.4%" />
+            <col style="width: 9%" />
+            <col style="width: 8.5%" />
+            <col style="width: 6.5%" />
+            <col style="width: 7%" />
+          </colgroup>
+          <thead>
+            <tr>
+              <th id="thIndex">#</th>
+              <th id="thTrack">المسار</th>
+              <th id="thCountry">الدولة والجهة</th>
+              <th id="thRef">المرجع</th>
+              <th id="thCat">القطاع</th>
+              <th id="thBrief">المشروع والنبذة</th>
+              <th id="thVal">القيمة</th>
+              <th id="thDeadline">الإغلاق والعد التنازلي</th>
+              <th id="thContact">التواصل</th>
+              <th id="thSource">المصدر</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+        <div id="emptyState" class="empty-state" hidden>
+          <h3 id="noResultsTitle"></h3>
+          <p id="noResultsSub"></p>
+        </div>
+      </section>
+
+      <footer class="cds-footer">
+        <span id="footerLeft">GLOBAL PROJECTS RADAR · IBM CARBON v11</span>
+        <span>
+          <span id="analyticsDot" class="analytics-dot"></span>
+          <span id="analyticsStatusText"></span>
+          ·
+          <span id="footerRight"></span>
+        </span>
+      </footer>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="./js/i18n.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
