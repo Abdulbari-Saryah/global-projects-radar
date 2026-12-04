@@ -246,6 +246,42 @@ html[lang="zh-CN"] body {
   max-width: 1120px;
 }
 
+.hero-author {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background: var(--cds-layer-02);
+  border: 1px solid var(--cds-border-subtle);
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
+.hero-author__label {
+  color: var(--cds-text-secondary);
+  font-weight: 600;
+}
+
+.hero-author__name {
+  color: var(--cds-text-primary);
+  font-weight: 700;
+}
+
+.hero-author__sep {
+  color: var(--cds-border-strong);
+}
+
+.hero-author__id {
+  font-family: var(--cds-font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: var(--cds-tag-blue-bg);
+  color: var(--cds-tag-blue-fg);
+  padding: 2px 8px;
+  border-radius: 9999px;
+}
+
 /* KPI Grid */
 .kpi-grid {
   display: grid;

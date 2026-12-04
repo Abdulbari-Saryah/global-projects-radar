@@ -134,6 +134,8 @@
       heroEyebrow: "heroEyebrow",
       heroTitle: "heroTitle",
       heroSubtitle: "heroSubtitle",
+      heroAuthorLabel: "authorLabel",
+      heroAuthorIdLabel: "authorIdLabel",
       kpiTotalLabel: "kpiTotal",
       kpiTotalSub: "kpiTotalSub",
       kpiOpenLabel: "kpiOpen",

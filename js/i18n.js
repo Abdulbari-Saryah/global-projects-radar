@@ -11,6 +11,8 @@
       heroTitle: "رادار المناقصات الحية والمشاريع العملاقة العالمية (2026–2030)",
       heroSubtitle:
         "منصة متابعة أسبوعية موحّدة تغطي المناقصات الحكومية المفتوحة والمشاريع العملاقة قيد الطرح عبر 12 سوقاً دولياً في قطاعات الأسقف والهياكل المعدنية طويلة البحور، الطاقة الشمسية المدمجة (BIPV)، البنية التحتية، والطاقة الذكية.",
+      authorLabel: "إعداد وتحديث:",
+      authorIdLabel: "الرقم الوظيفي:",
       lastUpdatedLabel: "آخر تحديث:",
       kpiTotal: "إجمالي الفرص المعتمدة",
       kpiTotalSub: "مناقصة ومشروع كبير وعملاق",
@@ -125,6 +127,8 @@
       heroTitle: "全球重点公开招标与大型基础设施项目雷达 (2026–2030)",
       heroSubtitle:
         "按周更新的国际工程项目跟踪平台，涵盖12个重点市场在大型金属屋面与建筑围护结构、光伏建筑一体化(BIPV)、交通枢纽、体育场馆、土壤修复及智能微电网领域的现行招标与中长期大型工程。",
+      authorLabel: "编制与周度维护：",
+      authorIdLabel: "工号：",
       lastUpdatedLabel: "最近更新：",
       kpiTotal: "核准项目总数",
       kpiTotalSub: "现行招标与大型工程总计",
@@ -239,6 +243,8 @@
       heroTitle: "Global Live Tenders & Mega-Projects Pipeline (2026–2030)",
       heroSubtitle:
         "Weekly updated procurement tracker covering verified live public tenders and active 2026–2030 mega-projects across 12 key international markets in long-span metal roofing & envelopes, BIPV solar, rail/aviation hubs, environmental remediation, and smart microgrids.",
+      authorLabel: "Prepared & Maintained by:",
+      authorIdLabel: "Employee ID:",
       lastUpdatedLabel: "Last Updated:",
       kpiTotal: "Total Verified Items",
       kpiTotalSub: "Live tenders & mega programs",
