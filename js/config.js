@@ -7,7 +7,7 @@ window.RADAR_CONFIG = {
   defaultLang: "ar",
   analytics: {
     // 1) Umami Cloud (Recommended — Free Tier, tracks visitors, countries, languages, and clicked projects)
-    umamiWebsiteId: "",
+    umamiWebsiteId: "0d23aff0-1a24-406f-b5e3-e50e126cb2e2",
     umamiScriptUrl: "https://cloud.umami.is/script.js",
 
     // 2) Baidu Tongji (Optional — reliable inside Mainland China without VPN)
