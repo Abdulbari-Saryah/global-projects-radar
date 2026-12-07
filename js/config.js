@@ -4,7 +4,7 @@
  * See ANALYTICS-SETUP.md for the 2-minute setup guide.
  */
 window.RADAR_CONFIG = {
-  defaultLang: "ar",
+  defaultLang: "zh",
   analytics: {
     // 1) Umami Cloud (Recommended — Free Tier, tracks visitors, countries, languages, and clicked projects)
     umamiWebsiteId: "0d23aff0-1a24-406f-b5e3-e50e126cb2e2",

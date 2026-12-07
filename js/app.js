@@ -6,7 +6,7 @@
   const ANALYTICS = window.RadarAnalytics;
 
   const state = {
-    lang: "ar",
+    lang: "zh",
     tab: "all", // all | open | urgent | mega
     search: "",
     country: "ALL",
@@ -70,11 +70,11 @@
   }
 
   function setLanguage(lang, trackEvent) {
-    if (!I18N.DICT[lang]) lang = "ar";
+    if (!I18N.DICT[lang]) lang = "zh";
     state.lang = lang;
 
     try {
-      localStorage.setItem("radar_lang", lang);
+      localStorage.setItem("radar_lang_v2", lang);
     } catch (_) {}
 
     const htmlEl = document.documentElement;
@@ -107,14 +107,14 @@
     const urlLang = params.get("lang");
     let savedLang = null;
     try {
-      savedLang = localStorage.getItem("radar_lang");
+      savedLang = localStorage.getItem("radar_lang_v2");
     } catch (_) {}
 
     const initialLang =
       (urlLang && I18N.DICT[urlLang] && urlLang) ||
       (savedLang && I18N.DICT[savedLang] && savedLang) ||
       (window.RADAR_CONFIG && window.RADAR_CONFIG.defaultLang) ||
-      "ar";
+      "zh";
 
     if (params.get("country")) state.country = params.get("country");
     if (params.get("cat")) state.category = params.get("cat");
@@ -874,8 +874,8 @@
 
     try {
       const [metaRes, projRes] = await Promise.all([
-        fetch("./data/meta.json?v=20261204e", { cache: "no-store" }),
-        fetch("./data/projects.json?v=20261204e", { cache: "no-store" }),
+        fetch("./data/meta.json?v=20261207a", { cache: "no-store" }),
+        fetch("./data/projects.json?v=20261207a", { cache: "no-store" }),
       ]);
       if (!metaRes.ok || !projRes.ok) {
         throw new Error("Failed to load project datasets");
