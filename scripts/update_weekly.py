@@ -51,6 +51,7 @@ CAT_MAP = {
 MEGA_EXPLICIT_CLOSING_REFS = {
     "MOS-WC2034-45K-PQQ-2026",
     "ERC-2030-TECH-ADAPT-2026",
+    "ERC-2030-WISDOM-2027",
     "KSIA-T6-MAIN-RFP-2026",
     "EDD-AFDB-SOLAR-BESS-2026",
 }
@@ -106,6 +107,8 @@ def main():
             ref = (r.get("رقم المرجع") or "").strip()
             if ref == "SENTE-SINARMAS-LONGCENT-BIPV":
                 ref = "SINARMAS-GREEN-BIPV-PARK-2026"
+            elif ref == "SINARMAS-GIIC-LONGCENT-BIPV":
+                ref = "SINARMAS-GIIC-BIPV-2026"
             url = (r.get("الرابط المباشر") or "").strip()
             if ref == "EMA-ITT-2026-0035" and url == "https://www.gebiz.gov.sg/":
                 continue

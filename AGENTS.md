@@ -5,7 +5,7 @@ This repository (`Abdulbari-Saryah/global-projects-radar`) is the standalone **I
 
 ## Repository Structure
 - `index.html`, `css/carbon.css`, `js/config.js`, `js/analytics.js`, `js/i18n.js`, `js/app.js`: Trilingual frontend (`zh-CN` default, `ar` RTL, `en` LTR), Umami Cloud analytics (`umamiWebsiteId` in `js/config.js`), live local-date countdowns, sorting/filtering, CSV export, and shareable URLs.
-- `data/projects.json` & `data/meta.json`: Master trilingual dataset (`204` opportunities across `12` target markets and `9` engineering sectors).
+- `data/projects.json` & `data/meta.json`: Master trilingual dataset (`212` opportunities across `12` target markets and `9` engineering sectors).
 - `scripts/update_weekly.py`: Weekly CSV-to-JSON updater (`python scripts/update_weekly.py --csv <path> [--push]`).
 - `fonts/` & `assets/`: Self-hosted `Cairo` `.woff2` fonts (no Google Fonts) and header/hero logos.
 

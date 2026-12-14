@@ -718,6 +718,8 @@
     else url.searchParams.delete("sort");
     if (state.search.trim()) url.searchParams.set("q", state.search.trim());
     else url.searchParams.delete("q");
+    if (!state.hideExpired) url.searchParams.set("expired", "show");
+    else url.searchParams.delete("expired");
 
     const finalUrl = url.toString();
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -874,8 +876,8 @@
 
     try {
       const [metaRes, projRes] = await Promise.all([
-        fetch("./data/meta.json?v=20261207a", { cache: "no-store" }),
-        fetch("./data/projects.json?v=20261207a", { cache: "no-store" }),
+        fetch("./data/meta.json?v=20261214a", { cache: "no-store" }),
+        fetch("./data/projects.json?v=20261214a", { cache: "no-store" }),
       ]);
       if (!metaRes.ok || !projRes.ok) {
         throw new Error("Failed to load project datasets");

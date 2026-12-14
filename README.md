@@ -3,8 +3,8 @@
 Trilingual (**العربية** / **简体中文** / **English**) interactive procurement intelligence dashboard built with **IBM Carbon Design System v11** and hosted on **GitHub Pages**.
 
 - **Live Portal:** `https://abdulbari-saryah.github.io/global-projects-radar/`
-  - Arabic (Default): `?lang=ar`
-  - Simplified Chinese: `?lang=zh`
+  - Simplified Chinese (Default): `?lang=zh`
+  - Arabic: `?lang=ar`
   - English: `?lang=en`
 
 ## Features

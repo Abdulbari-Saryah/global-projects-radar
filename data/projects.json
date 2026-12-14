@@ -42,46 +42,6 @@
   {
     "id": "PRJ-002",
     "country_code": "SA",
-    "category_code": "CAT_CONVENTION",
-    "track": "OPEN_TENDER",
-    "scale": "LARGE",
-    "ref": "261139006513",
-    "closing_date": "2026-12-09",
-    "url": "https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=aryeX0kvM6bChIJlqT2kUg==",
-    "title": {
-      "ar": "أعمال تحسين وترميم صالة متعددة الاستخدام في مجمع الضاحية بجامعة حائل",
-      "zh": "哈伊勒大学 Al-Dahiyah 校区多功能厅改造与修缮工程",
-      "en": "Improvement and Renovation of Multipurpose Hall at Al-Dahiyah Complex, University of Hail"
-    },
-    "summary": {
-      "ar": "مناقصة عامة نشطة (رقم 27/0002؛ مدة التنفيذ 180 يوماً؛ ضمان ابتدائي ونهائي 5%) لتحسين وترميم وتأهيل صالة متعددة الاستخدامات في مجمع الضاحية بجامعة حائل، مع ضرورة مراجعة كراسة الشروط للتحقق من نطاق الأسقف والتكسيات لعدم إعلان الميزانية للزوار.",
-      "zh": "公开招标项目（招标号 27/0002；工期 180 天；5% 投标与履约保函），用于哈伊勒大学 Al-Dahiyah 校区多功能厅修缮与翻新，因访客页面未公开预算，需核查标书以确认屋面及外立面覆层工程量。",
-      "en": "Open tender (Ref. 27/0002; 180-day duration; 5% bid/performance bond) for renovating and rehabilitating a multipurpose hall at University of Hail's Al-Dahiyah Complex, requiring RFP review to verify roofing and cladding scope as budget is undisclosed."
-    },
-    "authority": {
-      "ar": "جامعة حائل",
-      "zh": "哈伊勒大学（University of Hail）",
-      "en": "University of Hail"
-    },
-    "value": {
-      "ar": "غير معلن علناً للزوار على منصة اعتماد (رسوم الكراسة 300 ريال + 500 ريال رسوم منصة اعتماد = 800 ريال)",
-      "zh": "Etimad 平台访客页面未公开预算（标书费 300 里亚尔 + 平台费 500 里亚尔，合计 800 里亚尔）",
-      "en": "Undisclosed to public visitors on Etimad (RFP fee SAR 300 + Etimad platform fee SAR 500 = SAR 800)"
-    },
-    "timeline": {
-      "ar": "2026-12-09 (انتهت مهلة الاستفسارات في 2026-12-04)",
-      "zh": "2026-12-09 截标（答疑已于 2026-12-04 截止）",
-      "en": "2026-12-09 (Inquiries closed 2026-12-04)"
-    },
-    "contact": {
-      "ar": "جامعة حائل - إدارة المشتريات والمناقصات (عبر منصة اعتماد)",
-      "zh": "哈伊勒大学采购与招标管理处（通过 Etimad 平台）",
-      "en": "University of Hail — Procurement & Tenders Dept. (via Etimad portal)"
-    }
-  },
-  {
-    "id": "PRJ-003",
-    "country_code": "SA",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
     "scale": "MEGA",
@@ -120,7 +80,7 @@
     }
   },
   {
-    "id": "PRJ-004",
+    "id": "PRJ-003",
     "country_code": "SA",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
@@ -160,7 +120,7 @@
     }
   },
   {
-    "id": "PRJ-005",
+    "id": "PRJ-004",
     "country_code": "SA",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -200,7 +160,7 @@
     }
   },
   {
-    "id": "PRJ-006",
+    "id": "PRJ-005",
     "country_code": "SA",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -240,7 +200,7 @@
     }
   },
   {
-    "id": "PRJ-007",
+    "id": "PRJ-006",
     "country_code": "SA",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
@@ -254,9 +214,9 @@
       "en": "Expo 2030 Cooperation District Convention Center (28,000+ m²) & Souq Complexes (300,000 m²)"
     },
     "summary": {
-      "ar": "حزم قيد الطرح والتأهيل المتدرج (2026–2027) عقب ترسية البنية التحتية الأولية لنسما واليمامة، وتشمل مركز المؤتمرات والمعارض بمنطقة التعاون (28,000+ م²؛ مدة بناء 29 شهراً) ومجمعات السوق (نحو 300,000 م²) المتطلبة لأسقف معدنية طويلة البحور وهياكل فراغية وأغلفة مباني مستدامة.",
-      "zh": "在初期基建授予 Nesma 与 Al-Yamama 后，该项目于 2026–2027 年分阶段招标预审，涵盖合作区会展中心（28,000+ ㎡，工期 29 个月）及市场综合体（约 300,000 ㎡），需配置大跨度金属屋面、空间网架及绿色建筑围护系统。",
-      "en": "Staged 2026–2027 tendering following initial infrastructure awards to Nesma and Al-Yamama, covering the 28,000+ m² Cooperation District Convention Center (29-month build) and ~300,000 m² Souq complexes requiring long-span metal roofs, space frames, and sustainable envelopes."
+      "ar": "حزم قيد الطرح والتأهيل المتدرج (2026–2027) عقب ترسية البنية التحتية الأولية لنسما واليمامة، وتشمل مركز المؤتمرات والمعارض بمنطقة التعاون (28,000+ م² مسطح بنائي و7,280 م² قاعات عرض؛ مدة بناء 29 شهراً) ومجمعات السوق (نحو 300,000 م²) والجناح السعودي (الذي استقبل عروضاً في أكتوبر 2026)، ما يخلق طلباً مباشراً على الأسقف المعدنية طويلة البحور والهياكل الفراغية وأنظمة BIPV.",
+      "zh": "在初期基建授予 Nesma 与 Al-Yamama 后，该项目于 2026–2027 年分阶段招标预审，涵盖合作区会展中心（总建面 28,000+ ㎡、展厅 7,280 ㎡，工期 29 个月）、市场综合体（约 300,000 ㎡）及沙特国家馆（2026年10月已收标），对大跨度金属屋面、空间网架、金属幕墙及 BIPV 系统需求明确。",
+      "en": "Staged 2026–2027 tendering following initial infrastructure awards to Nesma and Al-Yamama, covering the 28,000+ m² Cooperation District Convention Center (7,280 m² exhibition halls; 29-month build), ~300,000 m² Souq complexes, and KSA Pavilion (bids Oct 2026), creating prime demand for long-span metal roofs, space frames, architectural envelopes, and BIPV."
     },
     "authority": {
       "ar": "شركة إكسبو 2030 الرياض (ERC)",
@@ -280,7 +240,7 @@
     }
   },
   {
-    "id": "PRJ-008",
+    "id": "PRJ-007",
     "country_code": "SA",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -320,7 +280,7 @@
     }
   },
   {
-    "id": "PRJ-009",
+    "id": "PRJ-008",
     "country_code": "SA",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -360,7 +320,7 @@
     }
   },
   {
-    "id": "PRJ-010",
+    "id": "PRJ-009",
     "country_code": "SA",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -400,7 +360,7 @@
     }
   },
   {
-    "id": "PRJ-011",
+    "id": "PRJ-010",
     "country_code": "SA",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
@@ -440,7 +400,7 @@
     }
   },
   {
-    "id": "PRJ-012",
+    "id": "PRJ-011",
     "country_code": "SA",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
@@ -480,7 +440,7 @@
     }
   },
   {
-    "id": "PRJ-013",
+    "id": "PRJ-012",
     "country_code": "SA",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -520,7 +480,7 @@
     }
   },
   {
-    "id": "PRJ-014",
+    "id": "PRJ-013",
     "country_code": "SA",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -560,7 +520,7 @@
     }
   },
   {
-    "id": "PRJ-015",
+    "id": "PRJ-014",
     "country_code": "SA",
     "category_code": "CAT_SOIL",
     "track": "MEGA_PROJECT",
@@ -600,7 +560,7 @@
     }
   },
   {
-    "id": "PRJ-016",
+    "id": "PRJ-015",
     "country_code": "SA",
     "category_code": "CAT_NOISE",
     "track": "MEGA_PROJECT",
@@ -640,7 +600,7 @@
     }
   },
   {
-    "id": "PRJ-017",
+    "id": "PRJ-016",
     "country_code": "SA",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -680,14 +640,14 @@
     }
   },
   {
-    "id": "PRJ-018",
+    "id": "PRJ-017",
     "country_code": "SA",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
     "scale": "MEGA",
     "ref": "MATARAT-ABHA-BTO-2026",
     "closing_date": null,
-    "url": "https://www.constructionweeksaudi.com/pif/abha-international-airport-expansion-contract-award",
+    "url": "https://guest.meed.com/saudi-to-award-abha-airport-expansion-by-march-next-year/",
     "title": {
       "ar": "مشروع توسعة مطار أبها الدولي بنظام الشراكة (BTO)",
       "zh": "艾卜哈国际机场 BTO 公私合营扩建项目",
@@ -720,7 +680,7 @@
     }
   },
   {
-    "id": "PRJ-019",
+    "id": "PRJ-018",
     "country_code": "SA",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -760,47 +720,167 @@
     }
   },
   {
-    "id": "PRJ-020",
     "country_code": "SA",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
     "scale": "MEGA",
-    "ref": "EXPO2030-CONV-2027",
-    "closing_date": null,
-    "url": "https://www.meed.com/contractors-submit-riyadh-expo-ksa-pavilion-bids",
+    "ref": "ERC-2030-WISDOM-2027",
+    "closing_date": "2027-01-06",
+    "url": "https://guest.meed.com/expo-2030-riyadh-tenders-culture-of-wisdom-pavilion/",
     "title": {
-      "ar": "مركز مؤتمرات إكسبو 2030 الرياض (منطقة التعاون) وجناح المملكة الرئيسي",
-      "zh": "2030 利雅得世博会合作区会展中心及沙特国家主馆项目",
-      "en": "Expo 2030 Riyadh Convention Center (Cooperation District) & KSA Flagship Pavilion"
+      "ar": "التصميم والبناء الرئيسي لجناح «ثقافة الحكمة» (منطقة الإنسانية — إكسبو 2030 الرياض)",
+      "zh": "2030 利雅得世博会“智慧文化”主展馆（人文区）设计施工总承包项目",
+      "en": "Main Design & Build — Culture of Wisdom Pavilion (Humanity District, Expo 2030 Riyadh)"
     },
     "summary": {
-      "ar": "حزمة مركز المؤتمرات في مرحلة استقطاب الاهتمام (EOI) بمساحة 28,000+ م² وقاعات عرض 7,280 م² (بترسية متوقعة نهاية 2026 وتنفيذ يناير 2027) إلى جانب الجناح السعودي المقدم بعروض أكتوبر 2026، ما يمثل فرصة رئيسية للأسقف طويلة البحور والغلاف المعدني وأنظمة BIPV.",
-      "zh": "合作区会展中心标段（总建面 28,000+ ㎡，含 7,280 ㎡ 展厅）处于 EOI 意向征集阶段（预计 2026 年底授标、2027 年 1 月提速施工），沙特主馆已于 2026 年 10 月截标，为大跨度展厅屋面、金属围护及 BIPV 系统提供核心商机。",
-      "en": "Convention Center package (28,000+ m² GFA; 7,280 m² exhibition halls) is at EOI stage ahead of late-2026 award and Jan 2027 ramp-up alongside the KSA Pavilion (bids Oct 2026), creating prime demand for long-span roofs, metal envelopes, and BIPV."
+      "ar": "مناقصة تصميم وبناء رئيسية نشطة طرحتها شركة إكسبو 2030 الرياض لجناح «ثقافة الحكمة» بمنطقة الإنسانية على قطعة أرض بمساحة ~12,300 م² (قبو + 3 مستويات عرض + 3 أفنية متصلة + مدرج)، مستهدفةً معيار LEED Gold، مع طلب عروض الأسقف والواجهات المعمارية المتقدمة.",
+      "zh": "2030 利雅得世博会公司（ERC）招标的人文区“智慧文化馆”主 D&B 工程（占地约 12,300 ㎡，含地下一层、三层展厅、三座连通庭院及报告厅，目标 LEED Gold 认证），涵盖主结构、金属屋盖与高性能建筑外立面围护体系。",
+      "en": "Active Design & Build main contract tendered by ERC for the Culture of Wisdom Pavilion in Expo 2030's Humanity District (~12,300 m² plot; 1 basement, 3 exhibition levels, 3 interconnected courtyards & auditorium; LEED Gold target), requiring advanced architectural roofing and envelope systems."
     },
     "authority": {
-      "ar": "شركة إكسبو 2030 الرياض",
-      "zh": "2030 利雅得世博会公司（Expo 2030 Riyadh Company）",
-      "en": "Expo 2030 Riyadh Company"
+      "ar": "شركة إكسبو 2030 الرياض (ERC)",
+      "zh": "2030 利雅得世博会公司（ERC）",
+      "en": "Expo 2030 Riyadh Company (ERC)"
     },
     "value": {
-      "ar": "MEGA (برنامج إكسبو متعدد المليارات)",
-      "zh": "超大型项目（MEGA，数十亿美元世博会计划）",
-      "en": "MEGA (Multi-billion USD Expo program)"
+      "ar": "عقد تصميم وبناء رئيسي ضخم ضمن برنامج إكسبو 2030 (7.8 مليارات دولار)",
+      "zh": "大型主设计施工总承包合同（隶属 78 亿美元世博会总计划）",
+      "en": "Major Design & Build contract within the $7.8B Expo 2030 program"
     },
     "timeline": {
-      "ar": "يناير 2027 – 2029 (مدة بناء ~29 شهراً لمركز المؤتمرات)",
-      "zh": "2027 年 1 月 – 2029 年（会展中心工期约 29 个月）",
-      "en": "Jan 2027 – 2029 (~29-month convention center build)"
+      "ar": "2027-01-06 موعد تقديم العروض",
+      "zh": "2027-01-06 截标",
+      "en": "2027-01-06 (Bid submission deadline)"
     },
     "contact": {
-      "ar": "شركة إكسبو 2030 الرياض / مستشار المشتريات Mace / تحالفات البنية التحتية (Nesma & Partners / Al Yamama)",
-      "zh": "2030 利雅得世博会公司 / 采购顾问 Mace / 基建联合体（Nesma & Partners / Al Yamama）",
-      "en": "Expo 2030 Riyadh Co. / Procurement Advisor Mace / Infrastructure JVs (Nesma & Partners / Al Yamama)"
-    }
+      "ar": "شركة إكسبو 2030 الرياض — بوابة الموردين (expo2030riyadh.sa)",
+      "zh": "2030 利雅得世博会公司供应商门户 (expo2030riyadh.sa)",
+      "en": "Expo 2030 Riyadh Company — Vendor Portal (expo2030riyadh.sa)"
+    },
+    "id": "PRJ-019"
   },
   {
-    "id": "PRJ-021",
+    "country_code": "SA",
+    "category_code": "CAT_RAIL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "RCRC-METRO-LINE7-2026",
+    "closing_date": null,
+    "url": "https://www.engineerstalks.com/en/news/riyadh-metro-line-7-final-offers",
+    "title": {
+      "ar": "الخط السابع لمترو الرياض (65 كم — 19 محطة: القدية والدرعية وحديقة الملك سلمان)",
+      "zh": "利雅得地铁 7 号线（65 公里 / 19 座车站 — 连接奇迪亚、迪里耶与萨勒曼国王公园）",
+      "en": "Riyadh Metro Line 7 (65 km, 19 Stations — Qiddiya, Diriyah Gate & King Salman Park)"
+    },
+    "summary": {
+      "ar": "مشروع توسعة رئيسي لمترو الرياض بطول ~65 كم (منها 47 كم أنفاق و5 محطات مرتفعة) وبسرعة 120 كم/س؛ استلمت الهيئة الملكية لمدينة الرياض العروض النهائية (BAFO) من 4 تحالفات دولية بقيادة Alstom وSiemens وHitachi Rail وCRRC، ما يفتح حزم أسقف المحطات والواجهات والمستودعات بالباطن.",
+      "zh": "利雅得地铁扩建骨干线路（全长约 65 公里含 47 公里地下段及 19 座车站，最高时速 120 公里）；利雅得皇家委员会（RCRC）已接收 Alstom、Siemens、Hitachi Rail 与 CRRC 牵头的四大国际联合体最终报价（BAFO），即将进入授标及车站屋面、幕墙与车辆段分包阶段。",
+      "en": "Major ~65 km driverless expansion (47 km underground, 19 stations, 120 km/h) linking Qiddiya, Diriyah Gate, and King Salman Park; RCRC has received BAFO bids from four consortia led by Alstom, Siemens, Hitachi Rail, and CRRC, unlocking station roof, facade, and depot subcontracts."
+    },
+    "authority": {
+      "ar": "الهيئة الملكية لمدينة الرياض (RCRC)",
+      "zh": "利雅得皇家委员会（RCRC）",
+      "en": "Royal Commission for Riyadh City (RCRC)"
+    },
+    "value": {
+      "ar": "مشروع مترو عملاق بمليارات الدولارات",
+      "zh": "数十亿美元级城市轨道交通总包项目",
+      "en": "Multi-billion USD Design & Build metro program"
+    },
+    "timeline": {
+      "ar": "مرحلة العروض النهائية والترسية 2026–2027؛ التنفيذ 2027–2030+",
+      "zh": "2026–2027 年最终评标与授标；2027–2030+ 年实施",
+      "en": "BAFO & Award 2026–2027; Execution 2027–2030+"
+    },
+    "contact": {
+      "ar": "الهيئة الملكية لمدينة الرياض (rcrc.gov.sa)",
+      "zh": "利雅得皇家委员会 (rcrc.gov.sa)",
+      "en": "Royal Commission for Riyadh City (rcrc.gov.sa)"
+    },
+    "id": "PRJ-020"
+  },
+  {
+    "country_code": "SA",
+    "category_code": "CAT_RAIL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "SAR-LANDBRIDGE-RAIL-2026",
+    "closing_date": null,
+    "url": "https://www.meed.com/clarifications-begin-for-saudi-landbridge-riyadh-section",
+    "title": {
+      "ar": "مشروع الجسر البري السعودي (1,500 كم) وحزمة ربط سكة الرياض (35 كم)",
+      "zh": "沙特大陆桥铁路（1,500 公里东西走廊）及利雅得 35 公里铁路联络线",
+      "en": "Saudi Landbridge Railway (1,500 km East–West Corridor) & Riyadh Rail Link (35 km)"
+    },
+    "summary": {
+      "ar": "الممر الحديدي الاستراتيجي الرابط بين البحر الأحمر والخليج العربي (~1,500 كم، بتصميم Sener وTypsa)؛ بدأت الخطوط الحديدية السعودية (SAR) الاستيضاحات الفنية بعد استلام عروض حزمة «ربط سكة الرياض» المزدوجة (35 كم) من تحالفات CCECC/Al-Ayuni وNesma/CHEC وSaipem/IC Ictas/Al-Rashid، وتشمل محطات شحن ومستودعات وجسور.",
+      "zh": "连接红海与阿拉伯湾的 ~1,500 公里战略铁路网（Sener 与 Typsa 负责主设计）；沙特铁路公司（SAR）正就首期 35 公里复线“利雅得联络线”与 CCECC/Al-Ayuni、Nesma/CHEC、Saipem/IC Ictas/Al-Rashid 等联合体开展标后澄清，涵盖货运场站、维修基地与声屏障工程。",
+      "en": "Strategic ~1,500 km East–West rail network (Sener/Typsa lead design) advancing toward 2034; SAR is conducting post-tender clarifications on the 35 km double-track Riyadh Rail Link with CCECC/Al-Ayuni, Nesma/CHEC, and Saipem/IC Ictas/Al-Rashid JVs, spanning freight terminals and depots."
+    },
+    "authority": {
+      "ar": "الخطوط الحديدية السعودية (SAR)",
+      "zh": "沙特铁路公司（SAR）",
+      "en": "Saudi Arabia Railways (SAR)"
+    },
+    "value": {
+      "ar": "برنامج عملاق بمليارات الدولارات (أكثر من 7 مليارات دولار للممر)",
+      "zh": "数十亿美元级国家级铁路干线计划",
+      "en": "Multi-billion USD national rail corridor program"
+    },
+    "timeline": {
+      "ar": "تقييم العروض والترسية 2026–2027؛ التنفيذ المرحلي حتى 2034",
+      "zh": "2026–2027 年评标授标；分期建设至 2034 年",
+      "en": "Evaluations & Awards 2026–2027; Phased execution through 2034"
+    },
+    "contact": {
+      "ar": "الخطوط الحديدية السعودية — بوابة الموردين (sar.com.sa)",
+      "zh": "沙特铁路公司供应商门户 (sar.com.sa)",
+      "en": "Saudi Arabia Railways — Vendor Portal (sar.com.sa)"
+    },
+    "id": "PRJ-021"
+  },
+  {
+    "country_code": "SA",
+    "category_code": "CAT_RAIL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "SAR-PHOSPHATE-RAIL-2026",
+    "closing_date": null,
+    "url": "https://www.meed.com/sar-tenders-phosphate-rail-project-management-deal",
+    "title": {
+      "ar": "ازدواج مسار خط الفوسفات الحديدي (وعد الشمال — رأس الخير)",
+      "zh": "沙特磷酸盐货运铁路复线工程（瓦阿德沙马尔 — 拉斯海尔港）",
+      "en": "SAR Phosphate Railway Network Doubling (Waad Al-Shamal – Ras Al-Khair)"
+    },
+    "summary": {
+      "ar": "برنامج بقيمة ~4 مليارات ريال لازدواج خط نقل المعادن بين مناجم وعد الشمال ومجمعات رأس الخير (ترسية الحزمة الأولى ~100 كم لـ Alomaier والحزمة الثانية 150+ كم لتحالف Alomaier وCCECC بإدارة ARX)، ويشمل محطات شحن ومستودعات صيانة وهياكل صناعية مساندة.",
+      "zh": "总投资约 40 亿里亚尔的矿产铁路复线扩建计划（连接北部瓦阿德沙马尔矿区与拉斯海尔化工港，Alomaier 与 CCECC 联合体已中标 150+ 公里二期标段，ARX 任项目管理），包含货运枢纽、机车检修库及工业配套房建。",
+      "en": "~SAR 4B program doubling the northern mineral railway linking Waad Al-Shamal mines to Ras Al-Khair (Package 1 ~100 km awarded to Alomaier; Package 2 150+ km to Alomaier/CCECC JV; ARX PMC), including freight hubs and maintenance depots."
+    },
+    "authority": {
+      "ar": "الخطوط الحديدية السعودية (SAR)",
+      "zh": "沙特铁路公司（SAR）",
+      "en": "Saudi Arabia Railways (SAR)"
+    },
+    "value": {
+      "ar": "نحو 4 مليارات ريال سعودي (~1.07 مليار دولار)",
+      "zh": "约 40 亿沙特里亚尔（约 10.7 亿美元）",
+      "en": "~SAR 4B (~$1.07B USD)"
+    },
+    "timeline": {
+      "ar": "2026–2029 تنفيذ حزم الازدواج والمرافق",
+      "zh": "2026–2029 年复线与场站建设",
+      "en": "2026–2029 Track-doubling & depot execution"
+    },
+    "contact": {
+      "ar": "الخطوط الحديدية السعودية (SAR) / تحالف Alomaier–CCECC",
+      "zh": "沙特铁路公司（SAR）/ Alomaier–CCECC 联合体",
+      "en": "Saudi Arabia Railways (SAR) / Alomaier–CCECC JV"
+    },
+    "id": "PRJ-022"
+  },
+  {
+    "id": "PRJ-023",
     "country_code": "AE",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -840,47 +920,7 @@
     }
   },
   {
-    "id": "PRJ-022",
-    "country_code": "AE",
-    "category_code": "CAT_RAIL",
-    "track": "MEGA_PROJECT",
-    "scale": "LARGE",
-    "ref": "ETIHAD-RAIL-EXT-2026",
-    "closing_date": null,
-    "url": "https://corporate.etihadrail.ae/en/newsroom/press/ahead-of-the-launch-of-the-first-phase-of-passenger-train-services-in-2026-etihad-rail-reveals-details-of-the-uaes-full-passenger-railway-network",
-    "title": {
-      "ar": "توسعة محطات الركاب والربط الإقليمي للاتحاد للقطارات (الظنة، مزيرعة، الحمرية)",
-      "zh": "阿提哈德铁路客运站扩建及区域连接线项目（Al Dhannah、Muzairah、Al Hamriyah）",
-      "en": "Etihad Rail Passenger Stations Expansion & Regional Links (Al Dhannah, Muzairah, Hamriyah)"
-    },
-    "summary": {
-      "ar": "مناقصات وامتدادات تصميم وبناء مستمرة لحزم المحطات الجديدة (الظنة ومزيرعة) وربط منطقة الحمرية ومرافق الصيانة والتشغيل، مع بقاء حزم المظلات الفولاذية والتكسية مفتوحة للتعاقد عبر المقاولين الرئيسيين.",
-      "zh": "持续推进中的阿联酋国家客运铁路网扩建项目，涵盖 Al Dhannah、Muzairah 新建车站、Al Hamriyah 区域支线及维保设施，车站钢结构雨棚与外立面覆层分包仍在主承包商层面向市场开放。",
-      "en": "Ongoing D&B tenders and extensions for new passenger stations (Al Dhannah, Muzairah), the Hamriyah regional link, and O&M facilities, keeping steel canopy and architectural cladding packages open via main contractors."
-    },
-    "authority": {
-      "ar": "الاتحاد للقطارات (الظفرة / الشارقة — الحمرية)",
-      "zh": "阿提哈德铁路公司（Etihad Rail，达夫拉 / 沙迦哈姆利亚）",
-      "en": "Etihad Rail (Al Dhafra / Sharjah — Hamriyah)"
-    },
-    "value": {
-      "ar": "غير معلن (ضمن برنامج توسعة الشبكة الوطنية)",
-      "zh": "未公开（隶属阿联酋国家铁路网扩建计划）",
-      "en": "Undisclosed (Part of national rail network expansion)"
-    },
-    "timeline": {
-      "ar": "2026–2027 (افتتاح محطة الشارقة مجدول في 30 مارس 2027)",
-      "zh": "2026–2027 年（沙迦站定于 2027 年 3 月 30 日启用）",
-      "en": "2026–2027 (Sharjah station opening scheduled 30 Mar 2027)"
-    },
-    "contact": {
-      "ar": "https://www.etihadrail.ae",
-      "zh": "https://www.etihadrail.ae",
-      "en": "https://www.etihadrail.ae"
-    }
-  },
-  {
-    "id": "PRJ-023",
+    "id": "PRJ-024",
     "country_code": "AE",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -920,7 +960,7 @@
     }
   },
   {
-    "id": "PRJ-024",
+    "id": "PRJ-025",
     "country_code": "AE",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -934,9 +974,9 @@
       "en": "Sharjah International Airport Expansion, MRO Facilities & Hangars"
     },
     "summary": {
-      "ar": "مشروع قيد التنفيذ عبر 18 حزمة متزامنة لرفع الطاقة إلى 25+ مليون مسافر سنوياً، ويشمل توسعة مبنى الركاب ومرافق الصيانة والهناجر الفولاذية (تنفذ Group AMANA جمالونات الهناجر) مع بقاء حزم التكسية والتشطيبات المعدنية التكميلية متاحة عبر بوابة JAGGAER.",
-      "zh": "沙迦机场分 18 个平行标段推进扩建（目标年客运量超 2,500 万人次），涵盖航站楼、中央能源厂房及钢结构机库（Group AMANA 承建机库桁架），目前通过 JAGGAER 门户持续释放配套金属围护与饰面分包机会。",
-      "en": "Ongoing 18-package modernization expanding Sharjah Airport beyond 25M annual passengers across terminals, central utilities, and steel hangars (trusses via Group AMANA), with complementary cladding and metal finish packages open on JAGGAER."
+      "ar": "تطوير وتحديث جارٍ في مطار الشارقة الدولي عبر 18 حزمة بإدارة Parsons (وترسية الصالة الرئيسية والمرافق المركزية لتحالف BCG) لرفع الطاقة إلى 25+ مليون مسافر سنوياً، ويشمل الصالات والمرافق وهناجر الصيانة الفولاذية (جمالونات عبر Group AMANA) مع بقاء حزم التكسيات والتشطيبات المعدنية مفتوحة عبر JAGGAER حتى نهاية 2027.",
+      "zh": "沙迦国际机场 24 亿迪拉姆 18 标段扩建工程（Parsons 任项目经理，主航站楼与中央公用工程已授予 BCG 联合体），将年旅客吞吐量提升至 2,500 万人次以上；除已启动的机库钢桁架（Group AMANA）外，屋面覆层、金属饰面及基础设施分包仍通过 JAGGAER 门户持续推进至 2027 年底。",
+      "en": "Ongoing 18-package AED 2.4B modernization managed by Parsons (main terminal & central utility packages awarded to BCG) to raise Sharjah Airport capacity past 25M annual passengers across terminals, central utilities, and steel hangars (trusses via Group AMANA), with cladding, roofing, and metal finish packages open through late 2027."
     },
     "authority": {
       "ar": "هيئة مطار الشارقة الدولي (SAA)",
@@ -960,7 +1000,7 @@
     }
   },
   {
-    "id": "PRJ-025",
+    "id": "PRJ-026",
     "country_code": "AE",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -1000,7 +1040,7 @@
     }
   },
   {
-    "id": "PRJ-026",
+    "id": "PRJ-027",
     "country_code": "AE",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -1040,7 +1080,7 @@
     }
   },
   {
-    "id": "PRJ-027",
+    "id": "PRJ-028",
     "country_code": "AE",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
@@ -1080,7 +1120,7 @@
     }
   },
   {
-    "id": "PRJ-028",
+    "id": "PRJ-029",
     "country_code": "AE",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -1120,23 +1160,23 @@
     }
   },
   {
-    "id": "PRJ-029",
+    "id": "PRJ-030",
     "country_code": "AE",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
     "scale": "MEGA",
-    "ref": "DEWA-MBR-PH7-2026",
+    "ref": "DEWA-MBR-PH7-3.2GW-2026",
     "closing_date": null,
-    "url": "https://dewa.gov.ae/en/about-us/media-publications/latest-news/2025/11/dewa-invites-proposals",
+    "url": "https://www.wam.ae/en/article/3d0ti93d-dewa-selects-masdar-preferred-bidder-for-solar",
     "title": {
-      "ar": "مجمع محمد بن راشد للطاقة الشمسية — المرحلة السابعة (2,000 MW PV + 8,400 MWh BESS)",
-      "zh": "穆罕默德·本·拉希德太阳能公园七期（2,000 MW 光伏 + 8,400 MWh 储能）",
-      "en": "Mohammed bin Rashid Solar Park — Phase 7 (2,000 MW PV + 8,400 MWh BESS)"
+      "ar": "مجمع محمد بن راشد آل مكتوم للطاقة الشمسية — المرحلة السابعة (3.2 جيجاواط PV + 9.6 جيجاواط ساعة BESS)",
+      "zh": "迪拜马克图姆太阳能公园七期（3.2 GW 光伏 + 9.6 GWh 储能）",
+      "en": "Mohammed bin Rashid Al Maktoum Solar Park — Phase 7 (3.2 GW PV + 9.6 GWh BESS)"
     },
     "summary": {
-      "ar": "مشروع طاقة شمسية بقدرة 2,000 ميجاواط مقترن بمنظومة BESS بقدرة 1,400 ميجاواط لمدة 6 ساعات (8,400 ميجاواط ساعة) في مرحلة تقييم العروض بعد طرح RFP أواخر 2025 بين مطورين مؤهلين (Acwa Power وMasdar وEDF)، مع بقاء حزم الـ EPC والمنشآت المعدنية لمحطات البطاريات وأعمال التوازن متاحة عبر التحالفات المتنافسة.",
-      "zh": "2,000 MW 光伏配建 1,400 MW / 6 小时（8,400 MWh）BESS 电池储能大型混合电站（2025 年底已发 RFP），正处于入围开发商（ACWA Power、Masdar、EDF）评标阶段，储能站房钢结构、围护及配套平衡系统 EPC 分包仍在竞标联合体层面开放。",
-      "en": "2,000 MW solar PV plus 1,400 MW / 6-hour (8,400 MWh) BESS hybrid project (RFP issued late 2025) under bid evaluation among shortlisted developers (ACWA Power, Masdar, EDF), keeping EPC, civil, and metallic battery-enclosure/BoP packages open through competing consortia."
+      "ar": "في ديسمبر 2026 اختارت هيئة كهرباء ومياه دبي (DEWA) شركة مصدر (Masdar) كمناقص مفضل لتطوير المرحلة السابعة الموسعة بقدرة 3,200 ميجاواط طاقة شمسية كهروضوئية مدمجة بنظام تخزين بطاريات BESS بقدرة 1,600 ميجاواط / 6 ساعات (9,600 ميجاواط ساعة)، باستثمار 2.98 مليار دولار وتعريفة قياسية عالمية 2.485 سنت/كيلوواط ساعة، ما يفتح حزم مقاولات EPC والأعمال المدنية وهياكل البطاريات.",
+      "zh": "2026年12月迪拜水电局（DEWA）正式选定马斯达尔（Masdar）作为七期项目优选投标方，装机规模大幅扩增至 3,200 MW（3.2 GW）光伏 + 1,600 MW / 6小时（9,600 MWh / 9.6 GWh）BESS 储能，总投资约 29.8 亿美元（创 2.485 美分/千瓦时全球最低度电成本纪录），将为 EPC、土建、光伏支架及储能围护设施带来大型分包机遇。",
+      "en": "In December 2026, DEWA selected Masdar as preferred bidder for an expanded Phase 7 featuring 3,200 MW (3.2 GW) solar PV paired with 1,600 MW / 6-hour (9,600 MWh) BESS at a $2.98B investment and world-record 2.485 US cents/kWh tariff, unlocking major EPC, civil, mounting-structure, and BESS balance-of-plant subcontracts."
     },
     "authority": {
       "ar": "هيئة كهرباء ومياه دبي (DEWA)",
@@ -1144,14 +1184,14 @@
       "en": "Dubai Electricity & Water Authority (DEWA)"
     },
     "value": {
-      "ar": "مشروع طاقة شمسية وتخزين هجين بمليارات الدولارات",
-      "zh": "数十亿美元级光储混合能源项目",
-      "en": "Multi-billion USD hybrid solar & BESS project"
+      "ar": "2.98 مليار دولار (~11 مليار درهم إماراتي) — 3.2 GW شمسية + 9.6 GWh BESS",
+      "zh": "29.8 亿美元（约 110 亿迪拉姆）— 3.2 GW 光伏 + 9.6 GWh 储能",
+      "en": "$2.98B (~AED 11B) — 3.2 GW Solar PV + 9.6 GWh BESS"
     },
     "timeline": {
-      "ar": "2025–2030 (رفع قدرة المجمع إلى أكثر من 8,060 MW بحلول 2030)",
-      "zh": "2025–2030 年（至 2030 年园区总装机提升至 8,060 MW 以上）",
-      "en": "2025–2030 (Scaling park capacity above 8,060 MW by 2030)"
+      "ar": "ديسمبر 2026 اختيار المناقص المفضل؛ الإغلاق المالي والتنفيذ المرحلي 2027–2030",
+      "zh": "2026年12月确定优选投标方；2027–2030年融资交割与分期投产",
+      "en": "Dec 2026 Preferred Bidder Selected; 2027–2030 Financial Close & Phased Execution"
     },
     "contact": {
       "ar": "https://www.dewa.gov.ae/en/supplier/services/list-of-tender-documents",
@@ -1160,7 +1200,7 @@
     }
   },
   {
-    "id": "PRJ-030",
+    "id": "PRJ-031",
     "country_code": "AE",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -1197,46 +1237,6 @@
       "ar": "https://www.kezadgroup.com",
       "zh": "https://www.kezadgroup.com",
       "en": "https://www.kezadgroup.com"
-    }
-  },
-  {
-    "id": "PRJ-031",
-    "country_code": "AE",
-    "category_code": "CAT_SOIL",
-    "track": "MEGA_PROJECT",
-    "scale": "LARGE",
-    "ref": "EAD-ADNOC-SOIL-2027",
-    "closing_date": null,
-    "url": "https://www.ead.gov.ae/-/media/Project/EAD/EAD/Documents/EAD-EQ-EQMC-UG-02-Soil-Contamination-Assessment-and-Remediation-4.pdf",
-    "title": {
-      "ar": "برنامج معالجة التربة الملوثة وإعادة تأهيل المواقع الهيدروكربونية والصناعية في أبوظبي (2027)",
-      "zh": "阿布扎比石油烃及工业场地污染土壤修复与生态复垦计划（2027）",
-      "en": "Abu Dhabi Hydrocarbon & Industrial Soil Remediation and Rehabilitation Program (2027)"
-    },
-    "summary": {
-      "ar": "حزم ضمن خطة الترسية والطرح لعام 2027/2028 عبر بوابة ADGPG ومركز أعمال أدنوك (بتقييم 70% تجاري و30% ICV) لمعالجة التربة الملوثة وإزالة التلوث الهيدروكربوني وإعادة تأهيل المواقع الصناعية وحقول النفط القديمة ومناطق التوسع في أبوظبي.",
-      "zh": "列入 2027/2028 年阿布扎比政府采购门户（ADGPG）及 ADNOC 商业中心招标计划（70% 商务评分 + 30% ICV 本地化加分），涵盖老油田、工业场地石油烃污染土壤治理及城市扩建区土地修复工程。",
-      "en": "Scheduled for 2027/2028 tendering via ADGPG and ADNOC (70% commercial / 30% ICV weighting), covering contaminated soil remediation, hydrocarbon decontamination, and brownfield/oilfield site rehabilitation across Abu Dhabi."
-    },
-    "authority": {
-      "ar": "هيئة البيئة - أبوظبي (EAD) / أدنوك (ADNOC) / دائرة البلديات والنقل (DMT)",
-      "zh": "阿布扎比环境局（EAD）/ 阿布扎比国家石油公司（ADNOC）/ 市政与交通部（DMT）",
-      "en": "Environment Agency - Abu Dhabi (EAD) / ADNOC / DMT"
-    },
-    "value": {
-      "ar": "غير معلن (ضمن موجة عقود أدنوك 2027 وبرامج إعادة تأهيل التربة في أبوظبي)",
-      "zh": "未公开（隶属 2027 年 ADNOC 合同浪潮及阿布扎比土壤修复计划）",
-      "en": "Undisclosed (Part of 2027 ADNOC contract wave & Abu Dhabi soil remediation programs)"
-    },
-    "timeline": {
-      "ar": "2026–2028 (موجة طروحات 2027/2028)",
-      "zh": "2026–2028 年（2027/2028 年集中招标期）",
-      "en": "2026–2028 (2027/2028 tender wave)"
-    },
-    "contact": {
-      "ar": "https://www.adgpg.gov.ae / https://www.ead.gov.ae",
-      "zh": "https://www.adgpg.gov.ae / https://www.ead.gov.ae",
-      "en": "https://www.adgpg.gov.ae / https://www.ead.gov.ae"
     }
   },
   {
@@ -1294,9 +1294,9 @@
       "en": "Etihad Rail Extensions (Hamriyah Branch), Hafeet Rail & Dubai–Sharjah Tram"
     },
     "summary": {
-      "ar": "حزم إقليمية قيد التنفيذ والتوسعة: تجاوزت أعمال خط قطار حفيت العابر للحدود (238 كم عبر العين؛ التشغيل التجريبي Q4 2027) نسبة 40%، وتطرح قطارات الاتحاد مناقصات تصميم للحمرية والإمارات الشمالية (افتتاح محطة الشارقة مارس 2027) بالتوازي مع استشارات ترام دبي-الشارقة عبر RTA.",
-      "zh": "多标段区域轨交网建设稳步推进：跨境哈菲特铁路（全长 238 公里经艾因，2027 年 Q4 试运行）进度已超 40%；阿提哈德铁路正招标 Al Hamriyah 及北部酋长国支线设计（沙迦大学城站 2027 年 3 月投运），RTA 亦启动迪拜—沙迦有轨电车咨询招标。",
-      "en": "Multi-package regional rail network under active expansion: Hafeet Rail (238 km cross-border via Al Ain; trial ops Q4 2027) has surpassed 40% completion, Etihad Rail is tendering Hamriyah/Northern Emirates designs (Sharjah station opens Mar 2027), and RTA launched Dubai–Sharjah tram consultancies."
+      "ar": "شبكة سكك حديدية إقليمية متعددة الحزم قيد التوسعة: تجاوز مشروع قطار حفيت (238 كم عبر العين؛ تشغيل تجريبي الربع الرابع 2027) نسبة إنجاز 40%، وتطرح الاتحاد للقطارات تصاميم ومحطات الركاب الجديدة (الظنة والمزيرعة وفرع الحمرية مع افتتاح محطة الشارقة في مارس 2027)، إلى جانب إطلاق استشارات ترام دبي–الشارقة.",
+      "zh": "阿联酋多标段区域铁路网持续扩张：连接阿曼的 Hafeet Rail 跨境铁路（238 公里经艾因，预计 2027 年 Q4 试运行）完工率已超 40%；阿提哈德铁路（Etihad Rail）正推进 Al Dhannah、Muzairah 客运站及 Hamriyah 支线设计与工程招标（沙迦站拟 2027 年 3 月投用），同时启动迪拜—沙迦有轨电车咨询。",
+      "en": "Multi-package regional rail network under active expansion: Hafeet Rail (238 km cross-border via Al Ain; trial ops Q4 2027) surpassed 40% completion, Etihad Rail is tendering new passenger stations (Al Dhannah, Muzairah) and Hamriyah links (Sharjah station opens Mar 2027), and RTA launched Dubai–Sharjah tram consultancies."
     },
     "authority": {
       "ar": "الاتحاد للقطارات / قطار حفيت / هيئة الطرق والمواصلات بدبي (الشارقة / العين / الإمارات الشمالية)",
@@ -1321,46 +1321,6 @@
   },
   {
     "id": "PRJ-034",
-    "country_code": "AE",
-    "category_code": "CAT_AVIATION",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "UAE-AVIA-SHJ-05",
-    "closing_date": null,
-    "url": "https://www.wam.ae/en/article/bidphxw-sharjah-reviews-expansion-project-updates-sharjah",
-    "title": {
-      "ar": "توسعة مبنى الركاب والبنية التحتية بمطار الشارقة الدولي",
-      "zh": "沙迦国际机场航站楼及基础设施大型扩建工程",
-      "en": "Sharjah International Airport Terminal & Infrastructure Expansion"
-    },
-    "summary": {
-      "ar": "مشروع توسعة بقيمة 2.4 مليار درهم تحت إدارة شركة Parsons (أُسندت حزم رئيسية لمبنى الركاب والمرافق المركزية لمجموعة بن لادن BCG) لرفع الطاقة إلى 25+ مليون مسافر سنوياً، مع بقاء حزم التشطيبات والأسقف والمرافق قيد التنفيذ حتى نهاية 2027.",
-      "zh": "由 Parsons 担任项目管理的 24 亿迪拉姆机场重大扩建工程（航站楼与中央能源站主包由 BCG 承建），旨在将年客运量提升至 2,500 万人次以上，屋面系统、精装修及配套工程持续施工至 2027 年底。",
-      "en": "AED 2.4B airport expansion managed by Parsons (main terminal and central utility packages awarded to BCG) to boost capacity past 25M annual passengers, with roofing, finishing, and infrastructure packages running through late 2027."
-    },
-    "authority": {
-      "ar": "هيئة مطار الشارقة الدولي (Sharjah Airport Authority)",
-      "zh": "沙迦机场管理局（Sharjah Airport Authority）",
-      "en": "Sharjah Airport Authority"
-    },
-    "value": {
-      "ar": "AED 2,400,000,000 (~$653,000,000)",
-      "zh": "24 亿阿联酋迪拉姆（AED 2,400,000,000 / ~$653,000,000）",
-      "en": "AED 2,400,000,000 (~$653,000,000)"
-    },
-    "timeline": {
-      "ar": "2026 - نهاية 2027",
-      "zh": "2026 - 2027 年底",
-      "en": "2026 - End of 2027"
-    },
-    "contact": {
-      "ar": "هيئة مطار الشارقة الدولي (Sharjah Airport Authority) / الاستشاري Parsons / المقاول BCG",
-      "zh": "沙迦机场管理局（SAA）/ 项目顾问 Parsons / 总承包商 BCG",
-      "en": "Sharjah Airport Authority / Consultant Parsons / Contractor BCG"
-    }
-  },
-  {
-    "id": "PRJ-035",
     "country_code": "AE",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -1400,7 +1360,7 @@
     }
   },
   {
-    "id": "PRJ-036",
+    "id": "PRJ-035",
     "country_code": "AE",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -1440,7 +1400,7 @@
     }
   },
   {
-    "id": "PRJ-037",
+    "id": "PRJ-036",
     "country_code": "AE",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -1480,7 +1440,7 @@
     }
   },
   {
-    "id": "PRJ-038",
+    "id": "PRJ-037",
     "country_code": "AE",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -1520,47 +1480,7 @@
     }
   },
   {
-    "id": "PRJ-039",
-    "country_code": "AE",
-    "category_code": "CAT_MICROGRID",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "UAE-MGRID-MBR7-15",
-    "closing_date": null,
-    "url": "https://www.wam.ae/en/article/bmjqq2l-dewa-invites-proposals-for-7th-phase-mohammed-bin",
-    "title": {
-      "ar": "المرحلة السابعة من مجمع محمد بن راشد للطاقة الشمسية + 8.4 GWh بطاريات تخزين (DEWA)",
-      "zh": "迪拜水电局（DEWA）马克图姆太阳能公园七期光伏及8.4 GWh储能项目",
-      "en": "Mohammed bin Rashid Al Maktoum Solar Park Phase 7 + 8.4 GWh BESS (DEWA)"
-    },
-    "summary": {
-      "ar": "المرحلة السابعة من مجمع محمد بن راشد آل مكتوم للطاقة الشمسية بقدرة 2,000 ميجاواط (2 GW) طاقة شمسية كهروضوئية مدمجة مع نظام تخزين طاقة بالبطاريات (BESS) بقدرة 1,400 ميجاواط لمدة 6 ساعات (8,400 ميجاواط ساعة). المشروع في مرحلة المناقصة التنافسية وطرح طلبات العروض (RFP) للمطورين المؤهلين مسبقاً مع استهداف بدء التشغيل التدريجي من أغسطس 2027.",
-      "zh": "迪拜水电局（DEWA）马克图姆太阳能公园七期项目，装机容量为2,000 MW（2 GW）光伏发电配套1,400 MW / 6小时（总计8,400 MWh）大规模电池储能系统（BESS）。该项目处于向资格预审开发商发布招标书（RFP）的竞争性招标阶段（此前已收到近50份意向书），计划自2027年8月起分阶段投运。",
-      "en": "Phase 7 of DEWA's Mohammed bin Rashid Al Maktoum Solar Park delivering 2,000 MW (2 GW) solar PV integrated with a 1,400 MW / 6-hour (8,400 MWh) utility-scale BESS. Currently in competitive RFP tendering to prequalified international developers (following ~50 EOIs), with phased commissioning targeted from August 2027."
-    },
-    "authority": {
-      "ar": "هيئة كهرباء ومياه دبي (DEWA) — دبي",
-      "zh": "迪拜水电局（DEWA）— 迪拜",
-      "en": "DEWA (Dubai Electricity and Water Authority) (Dubai)"
-    },
-    "value": {
-      "ar": "مشروع ضخم MEGA (2 GW طاقة شمسية + 8.4 GWh بطاريات تخزين بنظام IPP/EPC)",
-      "zh": "特大型项目 MEGA（2 GW 光伏 + 8.4 GWh BESS 公用事业级 IPP/EPC）",
-      "en": "MEGA (2 GW PV + 8.4 GWh BESS Utility-Scale IPP/EPC)"
-    },
-    "timeline": {
-      "ar": "2026 - 2027+ (بدء التشغيل التدريجي مستهدف أغسطس 2027)",
-      "zh": "2026 - 2027+（目标2027年8月起分阶段投运）",
-      "en": "2026 - 2027+ (phased commissioning targeted August 2027)"
-    },
-    "contact": {
-      "ar": "بوابة الموردين لهيئة كهرباء ومياه دبي (DEWA Supplier Portal) / بوابة eSupply دبي",
-      "zh": "迪拜水电局供应商门户（DEWA Supplier Portal）/ 迪拜 eSupply 门户",
-      "en": "DEWA Supplier Portal / Dubai eSupply Portal"
-    }
-  },
-  {
-    "id": "PRJ-040",
+    "id": "PRJ-038",
     "country_code": "AE",
     "category_code": "CAT_SOIL",
     "track": "MEGA_PROJECT",
@@ -1574,9 +1494,9 @@
       "en": "Contaminated Soil & Groundwater Remediation Programs (ADNOC / Tadweer / EAD)"
     },
     "summary": {
-      "ar": "عقود ومناقصات معالجة التربة والمياه الجوفية الملوثة وإعادة تأهيل المواقع الصناعية والنفطية في أبوظبي تحت إشراف هيئة البيئة (اللائحتين 5 و7 لعام 2024 وأدلة 2026 الفنية). برامج المشتريات جارية ومحدثة عبر تسريع مناقصات أدنوك بنسبة 40% (بتقييم 70% تجاري و30% ICV) لخطط 2027–2028 وعقود تدوير لمعالجة النفايات الخطرة والمواقع القديمة.",
-      "zh": "阿布扎比工业及油气污染场地土壤与地下水修复、评估及生态恢复招标计划，由阿布扎比环境署（EAD）依据2024年第5、7号法规及2026年技术指南监管。目前采购持续推进，ADNOC已提速40%招标周期并发布2027–2028年规划（70%商务/30% ICV评分），Tadweer亦同步通过平台发布危废与遗留污染场地修复合同。",
-      "en": "Term contracts and tenders for contaminated soil/groundwater remediation and industrial/oilfield site rehabilitation in Abu Dhabi under EAD oversight (Regulations No. 5 & 7 of 2024 and 2026 technical guidelines). Ongoing procurement includes ADNOC's 40%-accelerated 2027–2028 tender pipeline (70% commercial / 30% ICV) and Tadweer's hazardous waste and legacy site remediation contracts."
+      "ar": "عقود إطارية ومناقصات متواصلة لمعالجة التربة والمياه الجوفية الملوثة وإعادة تأهيل المواقع الصناعية والنفطية في أبوظبي تحت إشراف هيئة البيئة (EAD)، وتشمل موجة مناقصات ADNOC وADGPG المسرّعة 2027–2028 (70% تجاري / 30% ICV) وعقود تدوير للمواقع المتأثرة.",
+      "zh": "阿布扎比环境局（EAD）监管下的长期污染土壤与地下水修复框架招标，涵盖 ADNOC 与 ADGPG 加速推进的 2027–2028 年油田与棕地修复招标潮（70% 商务 / 30% ICV 权重）及 Tadweer 危废场地治理合同。",
+      "en": "Term contracts and tenders for contaminated soil/groundwater remediation and industrial/oilfield rehabilitation in Abu Dhabi under EAD oversight, including ADNOC/ADGPG's 2027–2028 tender wave (70% commercial / 30% ICV) and Tadweer legacy site remediation contracts."
     },
     "authority": {
       "ar": "أدنوك (ADNOC) / مجموعة تدوير (Tadweer) / هيئة البيئة - أبوظبي (EAD)",
@@ -1600,7 +1520,7 @@
     }
   },
   {
-    "id": "PRJ-041",
+    "id": "PRJ-039",
     "country_code": "AE",
     "category_code": "CAT_NOISE",
     "track": "MEGA_PROJECT",
@@ -1640,7 +1560,127 @@
     }
   },
   {
-    "id": "PRJ-042",
+    "country_code": "AE",
+    "category_code": "CAT_AVIATION",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "DAEP-DWC-EXP-2026",
+    "closing_date": null,
+    "url": "https://www.wam.ae/en/article/c3g7qed-hamdan-bin-mohammed-announces-award-contracts",
+    "title": {
+      "ar": "توسعة مطار آل مكتوم الدولي (DWC) — مبنى الركاب الغربي والكونكورس 1–4",
+      "zh": "迪拜阿勒马克图姆国际机场（DWC）超级扩建 — 西航站楼及 1–4 号指廊",
+      "en": "Al Maktoum International Airport (DWC) Expansion — West Terminal & Concourses 1–4"
+    },
+    "summary": {
+      "ar": "أكبر مشروع توسعة مطار عالمياً (خطة بقيمة 128 مليار درهم لرفع الطاقة إلى 260 مليون مسافر)؛ أُعلن في أواخر نوفمبر 2026 عن ترسية حزمة عقود بقيمة 56.5 مليار درهم (إجمالي تراكمي ~80 مليار درهم) تشمل البنية التحتية للمبنى الغربي (CCECC/Tristar) والهياكل الفوقية والأسقف المعدنية طويلة البحور والواجهات للكونكورس 2 و3.",
+      "zh": "全球最大机场扩建工程（总规划 1,280 亿迪拉姆、远期年吞吐 2.6 亿人次）；2026 年 11 月底公布新一批 565 亿迪拉姆合同（累计已授标约 800 亿迪拉姆），涵盖西航站楼下部结构（中土集团/Tristar 联合体）及 2、3 号指廊大跨度钢屋盖网架、建筑幕墙与屋面系统。",
+      "en": "AED 128B mega-hub expansion targeting 260M annual passengers; in late Nov 2026 Dubai announced AED 56.5B in new contracts (~AED 80B cumulative) covering West Terminal substructure (CCECC/Tristar JV) and Concourses 2 & 3 superstructures, long-span steel roof spaceframes, and facades (Phase 1 opening 2032)."
+    },
+    "authority": {
+      "ar": "مؤسسة دبي لمشاريع الطيران الهندسية (DAEP)",
+      "zh": "迪拜航空工程项目局（DAEP）",
+      "en": "Dubai Aviation Engineering Projects (DAEP)"
+    },
+    "value": {
+      "ar": "128 مليار درهم (~35 مليار دولار إجمالي؛ 80 مليار درهم عقوداً مرساة حتى نوفمبر 2026)",
+      "zh": "总投资 1,280 亿迪拉姆（约 350 亿美元；截至 2026 年 11 月累计授标约 800 亿迪拉姆）",
+      "en": "AED 128B (~$35B total; ~AED 80B awarded as of Nov 2026)"
+    },
+    "timeline": {
+      "ar": "2026–2032 (افتتاح المرحلة الأولى 2032؛ المدرج الثاني نهاية 2027)",
+      "zh": "2026–2032 年（第二跑道拟 2027 年底投用，一期工程 2032 年启用）",
+      "en": "2026–2032 (Second runway end-2027; Phase 1 opening 2032)"
+    },
+    "contact": {
+      "ar": "مؤسسة دبي لمشاريع الطيران الهندسية (daep.gov.ae) / تحالفات التنفيذ",
+      "zh": "迪拜航空工程项目局 (daep.gov.ae) 及中标总包联合体",
+      "en": "Dubai Aviation Engineering Projects (daep.gov.ae) / Awarded JVs"
+    },
+    "id": "PRJ-040"
+  },
+  {
+    "country_code": "AE",
+    "category_code": "CAT_RAIL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "DMT-ADT4-LRT-2026",
+    "closing_date": null,
+    "url": "https://www.meed.com/consultants-submit-abu-dhabi-light-rail-project-management-bids",
+    "title": {
+      "ar": "القطار الخفيف في أبوظبي (الترام الخط الرابع ADT4 — مطار زايد إلى جزيرة ياس)",
+      "zh": "阿布扎比轻轨 4 号线（ADT4 — 连接扎耶德国际机场、亚斯岛与哈利法城）",
+      "en": "Abu Dhabi Light Rail (Tram Line 4 / ADT4 — Zayed Airport to Yas Island & Khalifa City)"
+    },
+    "summary": {
+      "ar": "ضمن خطة النقل الكبرى في أبوظبي (46 مليار دولار)، يشمل الخط الرابع المرحلة الأولى بطول 19 كم و23 محطة و25 عربة ترام ومستودع صيانة لربط مطار زايد الدولي بجزيرة ياس والراحة ومدينة خليفة؛ قُدمت عروض استشارات إدارة المشروع أواخر 2026 تمهيداً لطرح مقاولات البناء والمحطات.",
+      "zh": "隶属阿布扎比 460 亿美元综合交通规划，一期全长 19 公里设 23 座车站及车辆段（配 25 列轻轨列车），连接扎耶德国际机场、亚斯岛、Al Raha 与哈利法城；项目管理咨询已于 2026 年底递标，后续将释放土建、车站钢结构雨棚及车辆段招标。",
+      "en": "Part of Abu Dhabi's $46B transport plan: Phase 1 spans 19 km, 23 stations, 25 trams, and a depot linking Zayed International Airport (AUH) with Yas Island, Al Raha, and Khalifa City; PM consultancy bids submitted late 2026 ahead of civil and station EPC tenders."
+    },
+    "authority": {
+      "ar": "دائرة البلديات والنقل — أبوظبي (DMT) / مركز النقل المتكامل (ITC)",
+      "zh": "阿布扎比市政与交通部（DMT）/ 综合交通中心（ITC）",
+      "en": "Abu Dhabi Dept. of Municipalities and Transport (DMT) / ITC"
+    },
+    "value": {
+      "ar": "جزء من برنامج نقل بقيمة 46 مليار دولار",
+      "zh": "隶属 460 亿美元阿布扎比交通规划的大型轻轨项目",
+      "en": "Multi-hundred-million USD line within $46B transport plan"
+    },
+    "timeline": {
+      "ar": "استشارات إدارة المشروع أواخر 2026؛ طرح التنفيذ 2027–2030",
+      "zh": "2026 年底完成项目管理咨询递标；2027–2030 年施工推进",
+      "en": "PM Bids Late 2026; Execution Tendering 2027–2030"
+    },
+    "contact": {
+      "ar": "بوابة المشتريات الحكومية لأبوظبي (ADGPG) / دائرة البلديات والنقل (DMT)",
+      "zh": "阿布扎比政府采购门户（ADGPG）/ 市政与交通部（DMT）",
+      "en": "Abu Dhabi Government Procurement Gate (ADGPG) / DMT"
+    },
+    "id": "PRJ-041"
+  },
+  {
+    "country_code": "AE",
+    "category_code": "CAT_MICROGRID",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "EWEC-KHAZNA-RTC-SOLAR-BESS",
+    "closing_date": null,
+    "url": "https://masdar.ae/en/news/newsroom/ewec-announces-partners",
+    "title": {
+      "ar": "محطة الخزنة الشمسية (1.5 جيجاواط AC) وبرنامج EWEC للطاقة المستدامة 24/7 (5.2 GW + 19 GWh BESS)",
+      "zh": "阿布扎比 Khazna 1.5 GW 光伏及 EWEC 全天候（5.2 GW 光伏 + 19 GWh 储能）项目群",
+      "en": "Khazna 1.5 GW AC Solar PV & EWEC Round-the-Clock 5.2 GW Solar + 19 GWh BESS Program"
+    },
+    "summary": {
+      "ar": "تحوّل كبير لطاقة أبوظبي النظيفة: بلغ مشروع الخزنة الشمسي (1.5 جيجاواط AC / 1.8 جيجاواط DC بتحالف Masdar وENGIE) الإغلاق المالي في يناير 2026 بالتشغيل المستهدف 2028، بالتوازي مع منظومة EWEC للطاقة الشمسية المستمرة 24/7 بقدرة 5.2 جيجاواط DC وتخزين بطاريات متعدد الجيجاواط ساعة لدعم مراكز البيانات والشبكة.",
+      "zh": "由阿联酋水电公司（EWEC）主导的旗舰清洁能源组合：Khazna 1.5 GW AC（1.8 GW DC）光伏项目（马斯达尔与 ENGIE 联合体）已于 2026 年 1 月完成融资交割并瞄准 2028 年投运，同时推进全球首个 5.2 GW DC 光伏 + 19 GWh 储能全天候（RTC）基荷系统建设。",
+      "en": "Twin EWEC clean-power mega-programs: Khazna Solar PV (1.5 GW AC / 1.8 GW DC, Masdar/ENGIE) reached financial close in Jan 2026 targeting 2028 COD, alongside Abu Dhabi's 5.2 GW DC solar + 19 GWh BESS round-the-clock (RTC) baseload facility."
+    },
+    "authority": {
+      "ar": "شركة مياه وكهرباء الإمارات (EWEC) ومصدر (Masdar) وENGIE",
+      "zh": "阿联酋水电公司（EWEC）、马斯达尔（Masdar）与 ENGIE",
+      "en": "Emirates Water and Electricity Company (EWEC) / Masdar / ENGIE"
+    },
+    "value": {
+      "ar": "استثمارات بمليارات الدولارات (1.5 GW + 5.2 GW شمسية / 19 GWh تخزين)",
+      "zh": "数十亿美元级超大型光伏与储能资产组合",
+      "en": "Multi-billion USD utility solar & GWh-scale BESS portfolio"
+    },
+    "timeline": {
+      "ar": "2026–2029 تنفيذ حزم EPC وBESS والمحطات الفرعية",
+      "zh": "2026–2029 年 EPC、储能设备及变电站建设",
+      "en": "2026–2029 EPC, BESS & substation execution"
+    },
+    "contact": {
+      "ar": "شركة مياه وكهرباء الإمارات (ewec.ae) / مصدر (masdar.ae)",
+      "zh": "阿联酋水电公司 (ewec.ae) / 马斯达尔 (masdar.ae)",
+      "en": "EWEC (ewec.ae) / Masdar (masdar.ae)"
+    },
+    "id": "PRJ-042"
+  },
+  {
+    "id": "PRJ-043",
     "country_code": "SG",
     "category_code": "CAT_RAIL",
     "track": "OPEN_TENDER",
@@ -1680,7 +1720,7 @@
     }
   },
   {
-    "id": "PRJ-043",
+    "id": "PRJ-044",
     "country_code": "SG",
     "category_code": "CAT_BIPV",
     "track": "OPEN_TENDER",
@@ -1720,7 +1760,7 @@
     }
   },
   {
-    "id": "PRJ-044",
+    "id": "PRJ-045",
     "country_code": "SG",
     "category_code": "CAT_SOIL",
     "track": "OPEN_TENDER",
@@ -1760,7 +1800,7 @@
     }
   },
   {
-    "id": "PRJ-045",
+    "id": "PRJ-046",
     "country_code": "SG",
     "category_code": "CAT_BIPV",
     "track": "OPEN_TENDER",
@@ -1800,7 +1840,7 @@
     }
   },
   {
-    "id": "PRJ-046",
+    "id": "PRJ-047",
     "country_code": "SG",
     "category_code": "CAT_AVIATION",
     "track": "OPEN_TENDER",
@@ -1832,46 +1872,6 @@
       "ar": "2026-12-15",
       "zh": "2026-12-15",
       "en": "2026-12-15"
-    },
-    "contact": {
-      "ar": "إدارة المشتريات بمجموعة مطار شانغي (عبر بوابة CAG SESAMi)",
-      "zh": "樟宜机场集团采购部（通过 CAG SESAMi 门户）",
-      "en": "Changi Airport Group Procurement (via CAG SESAMi Portal)"
-    }
-  },
-  {
-    "id": "PRJ-047",
-    "country_code": "SG",
-    "category_code": "CAT_AVIATION",
-    "track": "OPEN_TENDER",
-    "scale": "LARGE",
-    "ref": "CAG 2026/00777",
-    "closing_date": "2026-12-11",
-    "url": "https://sesami.online/BO/RFQDetailsPopup.aspx?ITT_No=3E830C51-1CA3-43B5-93AD-2B84285E11A0",
-    "title": {
-      "ar": "إعادة العزل المائي لسقف المبنى الرئيسي والسقف الزجاجي في مبنى الركاب T2 بمطار شانغي",
-      "zh": "樟宜机场2号航站楼（T2）主楼屋面及玻璃天窗防水翻新工程",
-      "en": "Re-Waterproofing of Main Building Roof and Skylight Glass Roof at Changi Airport T2"
-    },
-    "summary": {
-      "ar": "أعمال إعادة العزل المائي لمجاري تصريف سقف المبنى الرئيسي وإعادة إحكام الفواصل للسقف الزجاجي (Skylight Glass Roof) في مبنى الركاب رقم 2 بمطار شانغي الدولي. مطروح كطلب عرض أسعار (RFQ) عبر بوابة SESAMi ويغلق في 2026-12-11، وملائم لأعمال غلاف المبنى والعزل المائي للأسقف.",
-      "zh": "樟宜国际机场2号航站楼（Terminal 2）主楼屋面排水沟防水翻新及玻璃采光顶（Skylight Glass Roof）接缝密封工程。现通过SESAMi门户公开询价（RFQ），截标日期为2026-12-11，契合屋面围护与防水工程。",
-      "en": "Re-waterproofing of main building roof gutters and re-sealing of joints for the skylight glass roof at Changi Airport Terminal 2. Issued as an RFQ on the CAG SESAMi portal closing 2026-12-11, fitting roof envelope and waterproofing capabilities."
-    },
-    "authority": {
-      "ar": "مجموعة مطار شانغي (CAG) — سنغافورة (مطار شانغي)",
-      "zh": "樟宜机场集团（CAG）— 新加坡（樟宜机场）",
-      "en": "Changi Airport Group (S) Pte Ltd (CAG) (Singapore (Changi Airport))"
-    },
-    "value": {
-      "ar": "غير معلن في جدول القائمة العامة",
-      "zh": "公开招标清单中未公布具体金额",
-      "en": "Not disclosed in public listing"
-    },
-    "timeline": {
-      "ar": "2026-12-11",
-      "zh": "2026-12-11",
-      "en": "2026-12-11"
     },
     "contact": {
       "ar": "إدارة المشتريات بمجموعة مطار شانغي (عبر بوابة CAG SESAMi)",
@@ -1949,9 +1949,9 @@
       "en": "MEGA infrastructure contract (official budget estimate undisclosed)"
     },
     "timeline": {
-      "ar": "2027-01-28 (16:00) | 2026-12-14",
-      "zh": "2027-01-28（16:00）| 2026-12-14",
-      "en": "2027-01-28 (16:00) | 2026-12-14"
+      "ar": "2027-01-28 (الساعة 16:00 بتوقيت سنغافورة)",
+      "zh": "2027-01-28（新加坡时间 16:00 截标）",
+      "en": "2027-01-28 (16:00 SGT)"
     },
     "contact": {
       "ar": "عبر بوابة GeBIZ الرسمية (المرجع LTA000ETT26000085 / CR306)",
@@ -1960,7 +1960,247 @@
     }
   },
   {
-    "id": "PRJ-050",
+    "country_code": "SG",
+    "category_code": "CAT_INDUSTRIAL",
+    "track": "OPEN_TENDER",
+    "scale": "LARGE",
+    "ref": "JTC000ETT26000094 (JTC26T0023)",
+    "closing_date": "2026-12-30",
+    "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=JTC000ETT26000094",
+    "title": {
+      "ar": "تصميم وتوريد وتركيب رافعات جسرية كهربائية بمستودع الحاويات الداخلي في مركز JTC اللوجستي",
+      "zh": "JTC 物流枢纽内陆集装箱堆场电动桥式起重机设计、供货与安装招标",
+      "en": "Design, Supply & Installation of Electric Overhead Traveling Cranes at JTC Logistics Hub Inland Container Depot"
+    },
+    "summary": {
+      "ar": "مناقصة حكومية مفتوحة عبر GeBIZ تطرحها مؤسسة JTC لتصميم وتوريد وتركيب الرافعات الجسرية الكهربائية (EOT Cranes) والأعمال الفولاذية والميكانيكية المساندة في مستودع الحاويات الداخلي بمركز JTC اللوجستي.",
+      "zh": "新加坡裕廊集团（JTC）通过 GeBIZ 发布的公开招标，为 JTC 物流枢纽内陆集装箱堆场设计、供应并安装电动桥式起重机（EOT）及配套钢结构与机电系统。",
+      "en": "Live GeBIZ open tender by JTC Corporation for the design, supply, and installation of electric overhead traveling (EOT) cranes and associated structural/M&E works at the JTC Logistics Hub Inland Container Depot."
+    },
+    "authority": {
+      "ar": "مؤسسة جورونغ تاون (JTC Corporation) — سنغافورة",
+      "zh": "新加坡裕廊集团（JTC Corporation）",
+      "en": "JTC Corporation (Singapore)"
+    },
+    "value": {
+      "ar": "غير معلن علناً (عقد تجهيزات صناعية ولوجستية كبرى على GeBIZ)",
+      "zh": "未公开（GeBIZ 大型工业物流设备与安装招标）",
+      "en": "Undisclosed (Major GeBIZ industrial logistics equipment tender)"
+    },
+    "timeline": {
+      "ar": "2026-12-30 (الساعة 16:00 بتوقيت سنغافورة)",
+      "zh": "2026-12-30（新加坡时间 16:00 截标）",
+      "en": "2026-12-30 (16:00 SGT)"
+    },
+    "contact": {
+      "ar": "JTC Corporation — بوابة GeBIZ",
+      "zh": "新加坡裕廊集团（JTC）— GeBIZ 门户",
+      "en": "JTC Corporation — GeBIZ Portal"
+    },
+    "id": "PRJ-050"
+  },
+  {
+    "country_code": "SG",
+    "category_code": "CAT_AVIATION",
+    "track": "OPEN_TENDER",
+    "scale": "LARGE",
+    "ref": "CAG 2026/00798",
+    "closing_date": "2027-01-06",
+    "url": "https://sesami.online/BO/RFQDetailsPopup.aspx?ITT_No=d2e49c12-dd46-450c-a3d7-ecef1810b05c",
+    "title": {
+      "ar": "التصميم والبناء للأعمال المدنية لاستبدال جسور إركاب الركاب (PBB) بمبنى الركاب T3 بمطار شانغي",
+      "zh": "樟宜机场 T3 航站楼登机桥（PBB）更换工程土建设计与施工（D&B）招标",
+      "en": "Design & Build for Terminal 3 Passenger Boarding Bridge (PBB) Replacement Civil Works at Changi Airport"
+    },
+    "summary": {
+      "ar": "مناقصة تصميم وبناء مفتوحة تطرحها مجموعة مطار شانغي (لمقاولي BCA بفئتي CW01 أو CW02 درجة B2 فأعلى) للأعمال المدنية والإنشائية الخاصة باستبدال جسور إركاب الركاب (PBB) في مبنى الركاب T3 بمطار شانغي.",
+      "zh": "樟宜机场集团（CAG）面向新加坡建设局（BCA）CW01 或 CW02（B2 及以上等级）承包商公开招标的 T3 航站楼登机桥更换土建与结构设计施工一体化（D&B）项目。",
+      "en": "Active Design & Build tender issued by Changi Airport Group (open to BCA CW01 / CW02 Grade B2 and above contractors) for civil and structural works supporting Passenger Boarding Bridge (PBB) replacement at Terminal 3."
+    },
+    "authority": {
+      "ar": "مجموعة مطار شانغي (Changi Airport Group) — سنغافورة",
+      "zh": "樟宜机场集团（Changi Airport Group，新加坡）",
+      "en": "Changi Airport Group (Singapore)"
+    },
+    "value": {
+      "ar": "غير معلن (مطلوب تصنيف BCA CW01/CW02 درجة B2 فأعلى)",
+      "zh": "未公开（须具备 BCA CW01/CW02 B2 级及以上资质）",
+      "en": "Undisclosed (Requires BCA CW01/CW02 Grade B2+)"
+    },
+    "timeline": {
+      "ar": "2027-01-06 (الساعة 16:00 بتوقيت سنغافورة)",
+      "zh": "2027-01-06（新加坡时间 16:00 截标）",
+      "en": "2027-01-06 (16:00 SGT)"
+    },
+    "contact": {
+      "ar": "مجموعة مطار شانغي عبر بوابة SESAMi (sesami.online)",
+      "zh": "樟宜机场集团 SESAMi 采购门户 (sesami.online)",
+      "en": "Changi Airport Group via SESAMi Portal (sesami.online)"
+    },
+    "id": "PRJ-051"
+  },
+  {
+    "country_code": "SG",
+    "category_code": "CAT_RAIL",
+    "track": "OPEN_TENDER",
+    "scale": "MEGA",
+    "ref": "LTA000ETT26000094 (CR302)",
+    "closing_date": "2027-01-15",
+    "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=LTA000ETT26000094",
+    "title": {
+      "ar": "تصميم وإنشاء محطة CR20 وأنفاقها للخط الجزيري المتقاطع (CRL — العقد CR302)",
+      "zh": "新加坡跨岛线（CRL）CR20 车站及隧道工程设计与施工（合同 CR302）",
+      "en": "Design and Construction of CR20 Station and Tunnels for Cross Island Line (Contract CR302)"
+    },
+    "summary": {
+      "ar": "مناقصة كبرى نشطة على GeBIZ تطرحها هيئة النقل البري (LTA) لتصميم وإنشاء محطة CR20 والأنفاق المرتبطة بها ضمن المرحلة الثالثة من الخط الجزيري المتقاطع (CRL3)، متضمنةً الأعمال المعمارية والمدنية وأغلفة المداخل والهياكل المعدنية.",
+      "zh": "新加坡陆路交通管理局（LTA）在 GeBIZ 发布的跨岛线三期（CRL3）重大总承包招标，涵盖 CR20 车站及盾构隧道的设计与施工，包含车站主体、出入口屋面雨棚及建筑围护结构工程。",
+      "en": "Active major LTA GeBIZ design-and-build tender for CR20 Station and tunnels under Cross Island Line Phase 3 (CRL3), encompassing civil structures, architectural station boxes, entrance canopies, and building envelopes."
+    },
+    "authority": {
+      "ar": "هيئة النقل البري في سنغافورة (LTA)",
+      "zh": "新加坡陆路交通管理局（LTA）",
+      "en": "Land Transport Authority (LTA) — Singapore"
+    },
+    "value": {
+      "ar": "غير معلن (مناقصة محطة وأنفاق مترو عملاقة — تصنيف BCA A1)",
+      "zh": "未公开（大型地铁车站与隧道工程 — BCA A1 级门槛）",
+      "en": "Undisclosed (Major MRT station & tunneling package — BCA A1)"
+    },
+    "timeline": {
+      "ar": "2027-01-15 (الساعة 16:00 بتوقيت سنغافورة)",
+      "zh": "2027-01-15（新加坡时间 16:00 截标）",
+      "en": "2027-01-15 (16:00 SGT)"
+    },
+    "contact": {
+      "ar": "هيئة النقل البري (LTA) — بوابة GeBIZ",
+      "zh": "新加坡陆路交通管理局（LTA）— GeBIZ 门户",
+      "en": "Land Transport Authority (LTA) — GeBIZ Portal"
+    },
+    "id": "PRJ-052"
+  },
+  {
+    "country_code": "SG",
+    "category_code": "CAT_RAIL",
+    "track": "OPEN_TENDER",
+    "scale": "MEGA",
+    "ref": "LTA000ETT26000122 (CR305)",
+    "closing_date": "2027-02-17",
+    "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=LTA000ETT26000122",
+    "title": {
+      "ar": "تصميم وإنشاء محطة التبادل CR21 وأنفاقها للخط الجزيري المتقاطع (CRL — العقد CR305)",
+      "zh": "新加坡跨岛线（CRL）CR21 换乘站及隧道工程设计与施工（合同 CR305）",
+      "en": "Design and Construction of CR21 Interchange Station and Tunnels for Cross Island Line (Contract CR305)"
+    },
+    "summary": {
+      "ar": "مناقصة كبرى نشطة على GeBIZ (مُحدّثة بالتعديل رقم 3 بتاريخ 10 ديسمبر 2026) لتصميم وإنشاء محطة التبادل CR21 والأنفاق المرتبطة بها على الخط الجزيري المتقاطع (CRL)، مع حزم معمارية وهيكلية ومخارج محطات قابلة للتوريد من الباطن.",
+      "zh": "LTA 在 GeBIZ 发布的重点招标（2026年12月10日已发第3号补遗），用于跨岛线 CR21 换乘枢纽站及区间隧道的设计与施工，包含大空间换乘大厅、地上出入口钢结构屋盖及声屏障/围护分包。",
+      "en": "Active GeBIZ tender by LTA (Corrigendum V3 issued 10 Dec 2026) for Design & Construction of the CR21 Interchange Station and tunnels on the Cross Island Line, generating major structural, architectural envelope, and entrance roof subcontracts."
+    },
+    "authority": {
+      "ar": "هيئة النقل البري في سنغافورة (LTA)",
+      "zh": "新加坡陆路交通管理局（LTA）",
+      "en": "Land Transport Authority (LTA) — Singapore"
+    },
+    "value": {
+      "ar": "غير معلن (مناقصة محطة تبادل كبرى ضمن برنامج CRL)",
+      "zh": "未公开（跨岛线大型换乘车站及隧道标段）",
+      "en": "Undisclosed (Major CRL interchange station & tunnel D&B)"
+    },
+    "timeline": {
+      "ar": "2027-02-17 (الساعة 16:00 بتوقيت سنغافورة)",
+      "zh": "2027-02-17（新加坡时间 16:00 截标）",
+      "en": "2027-02-17 (16:00 SGT)"
+    },
+    "contact": {
+      "ar": "هيئة النقل البري (LTA) — بوابة GeBIZ",
+      "zh": "新加坡陆路交通管理局（LTA）— GeBIZ 门户",
+      "en": "Land Transport Authority (LTA) — GeBIZ Portal"
+    },
+    "id": "PRJ-053"
+  },
+  {
+    "country_code": "SG",
+    "category_code": "CAT_RAIL",
+    "track": "OPEN_TENDER",
+    "scale": "MEGA",
+    "ref": "LTA000ETT26000127 (CR309)",
+    "closing_date": "2027-03-04",
+    "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=LTA000ETT26000127",
+    "title": {
+      "ar": "تصميم وإنشاء الأنفاق والربط بين محطة CR23 ومستودع CRL الغربي (العقد CR309)",
+      "zh": "新加坡跨岛线 CR23 站至西车辆段连接隧道设计与施工（合同 CR309）",
+      "en": "Design and Construction of Tunnels Between CR23 Station and CRL West Depot (Contract CR309)"
+    },
+    "summary": {
+      "ar": "مناقصة مفتوحة تطرحها LTA على GeBIZ لتصميم وإنشاء أنفاق الربط ومباني المرافق بين محطة CR23 ومستودع CRL الغربي، بما يشمل أعمال التبطين الفولاذي والخرساني والمنشآت السطحية المساندة.",
+      "zh": "LTA 通过 GeBIZ 招标跨岛线 CR23 站与西车辆段之间的连接隧道及地面附属建筑工程，涉及重型土建、设备用房及声学/围护配套工程。",
+      "en": "Active LTA GeBIZ tender for Design & Construction of tunnels and associated facility works connecting CR23 Station to the CRL West Depot."
+    },
+    "authority": {
+      "ar": "هيئة النقل البري في سنغافورة (LTA)",
+      "zh": "新加坡陆路交通管理局（LTA）",
+      "en": "Land Transport Authority (LTA) — Singapore"
+    },
+    "value": {
+      "ar": "غير معلن (مناقصة أنفاق وربط مستودع كبرى على GeBIZ)",
+      "zh": "未公开（跨岛线大型隧道与车辆段联络工程）",
+      "en": "Undisclosed (Major CRL depot-connection tunnel package)"
+    },
+    "timeline": {
+      "ar": "2027-03-04 (الساعة 16:00 بتوقيت سنغافورة)",
+      "zh": "2027-03-04（新加坡时间 16:00 截标）",
+      "en": "2027-03-04 (16:00 SGT)"
+    },
+    "contact": {
+      "ar": "هيئة النقل البري (LTA) — بوابة GeBIZ",
+      "zh": "新加坡陆路交通管理局（LTA）— GeBIZ 门户",
+      "en": "Land Transport Authority (LTA) — GeBIZ Portal"
+    },
+    "id": "PRJ-054"
+  },
+  {
+    "country_code": "SG",
+    "category_code": "CAT_RAIL",
+    "track": "OPEN_TENDER",
+    "scale": "MEGA",
+    "ref": "LTA000ETT26000142 (CR307)",
+    "closing_date": "2027-04-30",
+    "url": "https://www.gebiz.gov.sg/ptn/opportunity/directlink.xhtml?docCode=LTA000ETT26000142",
+    "title": {
+      "ar": "تصميم وإنشاء محطة CR22 للخط الجزيري المتقاطع (CRL — العقد CR307)",
+      "zh": "新加坡跨岛线（CRL）CR22 车站工程设计与施工（合同 CR307）",
+      "en": "Design and Construction of CR22 Station for Cross Island Line (Contract CR307)"
+    },
+    "summary": {
+      "ar": "مناقصة كبرى مفتوحة على GeBIZ لتصميم وإنشاء محطة CR22 ضمن المرحلة الثالثة من الخط الجزيري المتقاطع (CRL3)، شاملة الأعمال الإنشائية والمعمارية وهياكل المداخل والأسقف المعدنية والتكسيات.",
+      "zh": "LTA 通过 GeBIZ 公开招标跨岛线三期 CR22 车站设计施工总承包工程，涵盖车站主体、地上出入口钢结构屋面与外立面系统。",
+      "en": "Active LTA GeBIZ design-and-build tender for CR22 Station under Cross Island Line Phase 3 (CRL3), encompassing station civil works, entrance canopies, roofing, and architectural cladding."
+    },
+    "authority": {
+      "ar": "هيئة النقل البري في سنغافورة (LTA)",
+      "zh": "新加坡陆路交通管理局（LTA）",
+      "en": "Land Transport Authority (LTA) — Singapore"
+    },
+    "value": {
+      "ar": "غير معلن (مناقصة محطة مترو كبرى على GeBIZ)",
+      "zh": "未公开（GeBIZ 大型地铁车站设计施工总包）",
+      "en": "Undisclosed (Major CRL station D&B package)"
+    },
+    "timeline": {
+      "ar": "2027-04-30 (الساعة 16:00 بتوقيت سنغافورة)",
+      "zh": "2027-04-30（新加坡时间 16:00 截标）",
+      "en": "2027-04-30 (16:00 SGT)"
+    },
+    "contact": {
+      "ar": "هيئة النقل البري (LTA) — بوابة GeBIZ",
+      "zh": "新加坡陆路交通管理局（LTA）— GeBIZ 门户",
+      "en": "Land Transport Authority (LTA) — GeBIZ Portal"
+    },
+    "id": "PRJ-055"
+  },
+  {
+    "id": "PRJ-056",
     "country_code": "SG",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -1974,9 +2214,9 @@
       "en": "Changi Airport Terminal 5 (T5A/T5B) Superstructure, Roofing & Facade Works"
     },
     "summary": {
-      "ar": "أعمال البنية الفوقية والهيكل الفولاذي والغلاف الخارجي والأسقف المعمارية المتدرجة (Roof Leaves) والواجهات الزجاجية والمعدنية لمحطتي T5A وT5B بمطار شانغي شرق. يجري تنفيذ البنية التحتية والأنفاق (تحالف CCCC وأوباياشي بقيمة S$3.8B)، بينما تُطرح حزم الأعمال الفوقية والأسقف والواجهات تباعاً خلال 2026–2027 بالتزامن مع مناقصات إشراف السلامة في ديسمبر 2026.",
-      "zh": "樟宜东5号航站楼（T5A及T5B）大型客运枢纽上部结构、钢结构、建筑外围护、标志性叠层造型屋面（Roof Leaves）及玻璃金属幕墙工程。地下基础与隧道正由中交建-大林组联合体（38亿新元）推进，上部结构、屋面及外立面工程包将于2026–2027年陆续招标（T5A/T5B上部结构安全监理标已于2026年12月启动）。",
-      "en": "Superstructure, structural steel, building envelope, iconic stepped roof leaves, and glazed/metal facade works for Changi East's mega Terminal 5 (T5A & T5B). Substructure and tunnels (S$3.8B CCCC-Obayashi JV) are underway, with superstructure, roofing, and facade packages rolling out across 2026–2027 alongside December 2026 superstructure safety supervision tenders."
+      "ar": "الأعمال الفوقية والهياكل الفولاذية وأغلفة المباني والأسقف المموجة والواجهات الزجاجية والمعدنية وهناجر الطيران لمبنى الركاب 5 (T5A/T5B) في شانغي شرق؛ تتواصل أعمال الأساسات والأنفاق (>5.7 مليار دولار سنغافوري عبر تحالف CCCC–Obayashi وشركائه) بينما تتوالى طرح حزم الهياكل الفوقية والأسقف والواجهات خلال 2026–2030.",
+      "zh": "樟宜东 T5 航站楼（T5A/T5B）上部结构、大跨度金属屋面、玻璃金属幕墙及机库工程；在超 57 亿新元地下及隧道标段（CCCC–Obayashi 联合体等）施工基础上，上部建筑、标志性阶梯屋盖及幕墙分包于 2026–2030 年分批招标落地。",
+      "en": "Superstructure, structural steel, stepped metal roof leaves, glazed/metal facades, and hangar envelopes for Changi Terminal 5 (T5A/T5B) following >S$5.7B substructure/tunnel awards (CCCC–Obayashi JV, Hwa Seng, Penta-Ocean/Koh Brothers), with superstructure and roofing packages rolling out across 2026–2030."
     },
     "authority": {
       "ar": "مجموعة مطار شانغي (CAG) / مشروع تطوير شانغي شرق — سنغافورة",
@@ -2000,7 +2240,7 @@
     }
   },
   {
-    "id": "PRJ-051",
+    "id": "PRJ-057",
     "country_code": "SG",
     "category_code": "CAT_BIPV",
     "track": "MEGA_PROJECT",
@@ -2040,7 +2280,7 @@
     }
   },
   {
-    "id": "PRJ-052",
+    "id": "PRJ-058",
     "country_code": "SG",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -2080,7 +2320,7 @@
     }
   },
   {
-    "id": "PRJ-053",
+    "id": "PRJ-059",
     "country_code": "SG",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -2120,7 +2360,7 @@
     }
   },
   {
-    "id": "PRJ-054",
+    "id": "PRJ-060",
     "country_code": "SG",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -2160,7 +2400,7 @@
     }
   },
   {
-    "id": "PRJ-055",
+    "id": "PRJ-061",
     "country_code": "SG",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -2200,7 +2440,7 @@
     }
   },
   {
-    "id": "PRJ-056",
+    "id": "PRJ-062",
     "country_code": "SG",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -2240,7 +2480,7 @@
     }
   },
   {
-    "id": "PRJ-057",
+    "id": "PRJ-063",
     "country_code": "SG",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -2280,7 +2520,7 @@
     }
   },
   {
-    "id": "PRJ-058",
+    "id": "PRJ-064",
     "country_code": "SG",
     "category_code": "CAT_NOISE",
     "track": "MEGA_PROJECT",
@@ -2294,9 +2534,9 @@
       "en": "Acoustic Noise Barriers for Rail & Expressway Corridors (LTA CRL / JRL)"
     },
     "summary": {
-      "ar": "تصميم وتصنيع وتركيب حواجز الضوضاء المعدنية والصوتية على الطرق السريعة وجسور المترو العلوية ومحيط مواقع الإنشاء والمستودعات للامتثال لحدود الضوضاء البيئية. تُنفذ حواجز بارتفاعات تصل إلى 12 متراً وأغلفة عزل ضوضاء عبر عقود LTA لخطوط CRL وJRL والجسور السريعة وفق اشتراطات NEA.",
-      "zh": "为高速公路、高架地铁桥梁以及施工场地与车厂周边设计、制造并安装金属及复合声屏障。依据国家环境局（NEA）噪声规范，LTA在CRL和JRL沿线及快速路高架桥合同中持续推进高达12米的声屏障及降噪围护工程。",
-      "en": "Design, fabrication, and installation of metallic and acoustic noise barriers along expressways, elevated MRT viaducts, construction sites, and depots to meet NEA noise limits. Barriers up to 12 m high and acoustic enclosures are being delivered across LTA's CRL, JRL, and expressway corridor contracts."
+      "ar": "تصميم وتصنيع وتركيب حواجز وأغطية عزل صوتي معدنية وشفافة (بارتفاع حتى 12 متراً) ومخمدات ضوضاء السكك على جسور المترو والطرق السريعة ومواقع البناء والمستودعات عبر خطوط CRL3 وJRL وTEL في سنغافورة خلال 2026–2030.",
+      "zh": "新加坡陆交局（LTA）地铁高架段、跨岛线（CRL3）/裕廊区域线（JRL）施工隔音屏障（最高 12 米）、声学围蔽罩及汤申-东海岸线（TEL）轨道减振降噪工程，随各土建及轨道总包标段于 2026–2030 年持续实施。",
+      "en": "Design, fabrication, and installation of metallic/acoustic noise barriers (up to 12 m), acoustic enclosures, and rail dampers along elevated MRT viaducts, expressways, and JRL/CRL3/TEL corridors across 2026–2030."
     },
     "authority": {
       "ar": "هيئة النقل البري السنغافورية (LTA) — سنغافورة (على مستوى الجزيرة)",
@@ -2320,47 +2560,7 @@
     }
   },
   {
-    "id": "PRJ-059",
-    "country_code": "SG",
-    "category_code": "CAT_AVIATION",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "CHANGI-T5-SUPERSTRUCTURE-2026",
-    "closing_date": null,
-    "url": "https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2025/award-of-terminal-5-contracts-2025.html",
-    "title": {
-      "ar": "مطار شانغي المبنى الخامس (T5) — حزم البنية الفوقية والأسقف والواجهات والحظائر",
-      "zh": "樟宜机场5号航站楼（T5）上部结构、屋面、幕墙及机库工程包",
-      "en": "Changi Airport Terminal 5 (T5) — Superstructure, Roofing, Facades & Hangars"
-    },
-    "summary": {
-      "ar": "مشروع التوسعة العملاق لمبنى الركاب الخامس (T5) بمطار شانغي بعد ترسية حزم الأساسات والبنية التحتية السفلية والأنفاق (~5.7 مليار دولار سنغافوري لتحالف CCCC-Obayashi وHwa Seng وPenta-Ocean/Koh Brothers). لا تزال حزم البنية الفوقية والسقف المعدني المعماري العملاق والواجهات وحظائر الطائرات قيد الطرح المرحلي للفترة 2026–2030.",
-      "zh": "樟宜机场5号航站楼（T5）超大型扩建项目，其基础与地下隧道标段已授标（中交建-大林组联合体约38亿新元、Hwa Seng约9.5亿新元、五洋-许兄弟约9.99亿新元）。2026–2030年间仍将分阶段推出上部结构、大跨度金属建筑屋面、外立面幕墙及机库金属围护工程包。",
-      "en": "Mega expansion of Changi Airport Terminal 5 (T5) following substructure and tunnel awards totaling >S$5.7B (CCCC-Obayashi, Hwa Seng, and Penta-Ocean/Koh Brothers). Superstructure, mega architectural metal roofing, facades, and aircraft hangar metal envelope packages remain in phased tendering across 2026–2030."
-    },
-    "authority": {
-      "ar": "مجموعة مطار شانغي (CAG) / هيئة الطيران المدني السنغافورية (CAAS) — سنغافورة (شانغي شرق)",
-      "zh": "樟宜机场集团（CAG）/ 新加坡民航局（CAAS）— 新加坡（樟宜东）",
-      "en": "Changi Airport Group (CAG) / Civil Aviation Authority of Singapore (CAAS) (Singapore (Changi East))"
-    },
-    "value": {
-      "ar": "أكثر من 10 مليارات دولار سنغافوري (أعمال التأسيس المرساة وحدها تتجاوز 5.7 مليار SGD)",
-      "zh": "超过100亿新元（仅已授标的基础工程即超过57亿新元）",
-      "en": "Over S$10B (awarded foundation works alone exceed S$5.7B)"
-    },
-    "timeline": {
-      "ar": "وضع حجر الأساس مايو 2025؛ استمرار طرح حزم البنية الفوقية والأسقف والواجهات 2026–2030؛ التشغيل المستهدف منتصف الثلاثينيات",
-      "zh": "2025年5月奠基；上部结构、屋面及幕墙标段 2026–2030 持续招标；目标2030年代中期投运",
-      "en": "Groundbreaking May 2025; superstructure, roofing & facade packages rolling out 2026–2030; target operation mid-2030s"
-    },
-    "contact": {
-      "ar": "مجموعة مطار شانغي (CAG) / بوابات المشتريات الإلكترونية GeBIZ و SESAMi",
-      "zh": "樟宜机场集团（CAG）/ GeBIZ 与 SESAMi 电子采购门户",
-      "en": "Changi Airport Group (CAG) / GeBIZ & SESAMi eProcurement Portal"
-    }
-  },
-  {
-    "id": "PRJ-060",
+    "id": "PRJ-065",
     "country_code": "SG",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -2400,7 +2600,7 @@
     }
   },
   {
-    "id": "PRJ-061",
+    "id": "PRJ-066",
     "country_code": "SG",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -2440,7 +2640,7 @@
     }
   },
   {
-    "id": "PRJ-062",
+    "id": "PRJ-067",
     "country_code": "SG",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -2480,7 +2680,7 @@
     }
   },
   {
-    "id": "PRJ-063",
+    "id": "PRJ-068",
     "country_code": "SG",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -2520,7 +2720,7 @@
     }
   },
   {
-    "id": "PRJ-064",
+    "id": "PRJ-069",
     "country_code": "SG",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -2560,7 +2760,7 @@
     }
   },
   {
-    "id": "PRJ-065",
+    "id": "PRJ-070",
     "country_code": "SG",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -2600,7 +2800,7 @@
     }
   },
   {
-    "id": "PRJ-066",
+    "id": "PRJ-071",
     "country_code": "SG",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -2640,18 +2840,18 @@
     }
   },
   {
-    "id": "PRJ-067",
+    "id": "PRJ-072",
     "country_code": "SG",
     "category_code": "CAT_BIPV",
     "track": "MEGA_PROJECT",
     "scale": "MEGA",
     "ref": "HDB-SOLARNOVA-PHASES-2026-2030",
     "closing_date": null,
-    "url": "https://www.hdb.gov.sg/hdb-pulse/news/2023/hdb-launches-largest-solar-leasing-tender-under-solarnova-programme",
+    "url": "https://www.ema.gov.sg/news-events/news/media-releases/2026/Singapore-to-Accelerate-Solar-Deployment-to-Meet-3-GWp-Solar-Target-by-2030",
     "title": {
-      "ar": "برنامج SolarNova للطاقة الشمسية والواجهات الشمسية BIPV على مباني HDB والمواقع الحكومية",
-      "zh": "建屋局与经发局（HDB/EDB）SolarNova 屋顶光伏及建筑光伏一体化（BIPV）国家计划",
-      "en": "SolarNova Solar PV & BIPV Program across HDB Estates and Government Sites"
+      "ar": "برنامج SolarNova للطاقة الشمسية على الأسطح وأنظمة BIPV (هدف 3 جيجاواط ذروة بحلول 2030)",
+      "zh": "新加坡 SolarNova 组屋屋面光伏及垂直 BIPV 计划（2030年 3 GWp 目标）",
+      "en": "SolarNova Rooftop PV & Vertical BIPV Program across HDB Estates (3 GWp 2030 Target)"
     },
     "summary": {
       "ar": "البرنامج الوطني المشترك بين HDB وEDB لتجميع الطلب العام وتركيب الطاقة الشمسية على أسطح المباني السكنية (أكثر من 5,300 مبنى) والتوسع نحو الواجهات الشمسية الرأسية BIPV والطاقة العائمة. البرنامج متواصل (المرحلة 8 قيد الإنجاز 2026، وتمهيد المراحل 9 و10 لهدف 3–4 GWp) مع فرص مباشرة لأنظمة BIPV والأسطح الشمسية.",
@@ -2680,47 +2880,7 @@
     }
   },
   {
-    "id": "PRJ-068",
-    "country_code": "SG",
-    "category_code": "CAT_NOISE",
-    "track": "MEGA_PROJECT",
-    "scale": "LARGE",
-    "ref": "LTA-RAIL-NOISE-BARRIERS-2026",
-    "closing_date": null,
-    "url": "https://www.mot.gov.sg/news-resources/newsroom/effectiveness-of-noise-barriers--low-noise-pavement-and-rail-modifications-on-residential-noise-level-reductions/",
-    "title": {
-      "ar": "حزم الحواجز الصوتية والعزل الضوضائي لمشاريع السكك الحديدية والمحاور المرورية (LTA)",
-      "zh": "陆路交通管理局（LTA）铁路及高速公路走廊声屏障与隔声降噪工程包",
-      "en": "Acoustic Noise Barriers & Enclosures Packages for Rail and Expressway Projects (LTA)"
-    },
-    "summary": {
-      "ar": "حزم تصميم وتوريد وتركيب الحواجز الصوتية والعوازل الضوضائية (Noise Barriers & Acoustic Enclosures) لخطوط المترو المرتفعة ومناطق الإنشاء الحساسة للضوضاء على خطوط JRL وCRL3 ومخمدات السكك في خط TEL. التنفيذ متواصل ضمن عقود LTA للمترو وحزم التخفيف الصوتي الحضرية خلال 2026–2030.",
-      "zh": "针对JRL、CRL3高架地铁线路及噪声敏感施工区（NSRs）以及TEL线路轨道阻尼器的声屏障与隔声罩（Noise Barriers & Acoustic Enclosures）设计、供应与安装标段。作为LTA地铁工程及城市降噪配套项目，2026–2030年间持续实施。",
-      "en": "Design, supply, and installation of noise barriers and acoustic enclosures for elevated MRT lines, noise-sensitive construction zones (NSRs) along JRL and CRL3, and rail noise dampers on TEL. Ongoing execution embedded across LTA rail and urban acoustic mitigation packages through 2026–2030."
-    },
-    "authority": {
-      "ar": "هيئة النقل البري السنغافورية (LTA) — سنغافورة (ممرات السكك الحديدية والطرق السريعة)",
-      "zh": "新加坡陆路交通管理局（LTA）— 新加坡（全国铁路与快速路走廊）",
-      "en": "Land Transport Authority (LTA) (Singapore (Nationwide Rail & Expressway Corridors))"
-    },
-    "value": {
-      "ar": "حزم تخفيف ضوضاء كبرى فئة LARGE ضمن عقود LTA المتعددة",
-      "zh": "大型降噪工程标段 LARGE（分布于多个 LTA 合同中）",
-      "en": "LARGE noise mitigation packages across multiple LTA contracts"
-    },
-    "timeline": {
-      "ar": "نشط 2026–2030 بالتزامن مع إنشاء JRL و CRL3 وتشغيل TEL",
-      "zh": "2026–2030年活跃实施，与 JRL、CRL3 建设及 TEL 运营同步",
-      "en": "Active 2026–2030 alongside JRL/CRL3 construction and TEL operations"
-    },
-    "contact": {
-      "ar": "هيئة النقل البري السنغافورية (LTA) عبر بوابة GeBIZ ومقاولو JRL/CRL3 الرئيسيون",
-      "zh": "新加坡陆路交通管理局（LTA）通过 GeBIZ 门户及 JRL/CRL3 主承包商",
-      "en": "Land Transport Authority (LTA) via GeBIZ Portal and JRL/CRL3 Main Contractors"
-    }
-  },
-  {
-    "id": "PRJ-069",
+    "id": "PRJ-073",
     "country_code": "HK",
     "category_code": "CAT_RAIL",
     "track": "OPEN_TENDER",
@@ -2760,7 +2920,7 @@
     }
   },
   {
-    "id": "PRJ-070",
+    "id": "PRJ-074",
     "country_code": "HK",
     "category_code": "CAT_RAIL",
     "track": "OPEN_TENDER",
@@ -2800,7 +2960,47 @@
     }
   },
   {
-    "id": "PRJ-071",
+    "country_code": "HK",
+    "category_code": "CAT_MICROGRID",
+    "track": "OPEN_TENDER",
+    "scale": "MEGA",
+    "ref": "2369EM25A",
+    "closing_date": "2027-01-08",
+    "url": "https://www.emsd.gov.hk/en/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6598.html",
+    "title": {
+      "ar": "عقد التصميم والبناء والتشغيل لمنظومة التبريد المناطقي في هونغ شوي كيو (HSK DCS)",
+      "zh": "香港洪水桥区域供冷系统（HSK DCS）设计、建造及运营合同（合约编号 2369EM25A）",
+      "en": "Design-Build-Operate Contract for Hung Shui Kiu District Cooling System (HSK DCS)"
+    },
+    "summary": {
+      "ar": "مناقصة عامة رئيسية تطرحها إدارة الخدمات الكهربائية والميكانيكية (EMSD) بعقد NEC4 (PWP 5054CG-2) لتصميم وبناء مبنى محطة التبريد المناطقي وتجهيزاتها الكهروميكانيكية والمحطات الفرعية في منطقة التطوير الجديدة بهونغ شوي كيو مع التشغيل حتى 2040، وتضم تطبيقات BIM وMiC والواجهات والأسقف الصناعية للمحطة.",
+      "zh": "香港机电工程署（EMSD）就洪水桥新发展区区域供冷系统（工务工程 5054CG-2，采用 NEC4 合约、BIM 及 MiC 组装合成建筑）公开招标设计、建造及运营合约（2027年9月动工至2040年11月），含大型供冷机房厂房建筑、机电设备及用户端变配电站。",
+      "en": "Active public NEC4 DBO tender by EMSD (PWP 5054CG-2) to design, construct, and operate the Hung Shui Kiu District Cooling System (2027–2040), covering the central DCS plant building (incorporating BIM & MiC), M&E plant, and consumer substations."
+    },
+    "authority": {
+      "ar": "إدارة الخدمات الكهربائية والميكانيكية — حكومة هونغ كونغ (EMSD)",
+      "zh": "香港特别行政区政府机电工程署（EMSD）",
+      "en": "Electrical and Mechanical Services Department (EMSD), HKSAR"
+    },
+    "value": {
+      "ar": "عقد بنية تحتية طاقية ضخم طويل الأمد (2027–2040)",
+      "zh": "大型长期能源基础设施 DBO 合约（2027–2040年）",
+      "en": "Major multi-year district energy DBO contract (2027–2040)"
+    },
+    "timeline": {
+      "ar": "2027-01-08 (الساعة 12:00 ظهراً بتوقيت هونغ كونغ)",
+      "zh": "2027-01-08（香港时间 12:00 截标）",
+      "en": "2027-01-08 (12:00 noon HKT)"
+    },
+    "contact": {
+      "ar": "إدارة الخدمات الكهربائية والميكانيكية (EMSD) — نظام المناقصات الإلكترونية e-TS(WC)",
+      "zh": "机电工程署（EMSD）— 香港政府工程电子投标系统 e-TS(WC)",
+      "en": "EMSD — HKSAR Electronic Tendering System e-TS(WC)"
+    },
+    "id": "PRJ-075"
+  },
+  {
+    "id": "PRJ-076",
     "country_code": "HK",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -2840,7 +3040,7 @@
     }
   },
   {
-    "id": "PRJ-072",
+    "id": "PRJ-077",
     "country_code": "HK",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
@@ -2880,7 +3080,7 @@
     }
   },
   {
-    "id": "PRJ-073",
+    "id": "PRJ-078",
     "country_code": "HK",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -2920,23 +3120,23 @@
     }
   },
   {
-    "id": "PRJ-074",
+    "id": "PRJ-079",
     "country_code": "HK",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
     "scale": "MEGA",
     "ref": "MTR-NOL-MAIN-SPUR",
     "closing_date": null,
-    "url": "https://mtrnorthernlink.hk/en/about",
+    "url": "https://www.mtr.com.hk/archive/corporate/en/press_release/PR-26-077-E.pdf",
     "title": {
       "ar": "مشروع خط السكك الحديدية الشمالي (Northern Link) — الخط الرئيسي والفرعي لمنفذ هوانغقانغ",
       "zh": "北环线铁路项目（Northern Link）——主线及皇岗口岸支线",
       "en": "Northern Link Railway Project (Main Line & Huanggang Port Spur)"
     },
     "summary": {
-      "ar": "تم توقيع اتفاقية المشروع الشاملة (الجزء 1 و2) في نوفمبر 2026، وتُطرح عقود التصميم والبناء (مثل 1638 و1639) نحو ذروة الإنفاق الرأسمالي في 2027–2029. يربط كام شونغ رود بمحطة كوو تونغ مع وصلة إلى منفذ هوانغقانغ في شنتشن، ما يتيح فرصاً واسعة في أسقف المحطات المعدنية والمظلات والحواجز الصوتية.",
-      "zh": "项目第一及第二部分综合协议已于2026年11月签署，设计建造合同（如1638、1639标）正陆续招标，资本开支峰值在2027–2029年。线路连接锦上路至古洞并设皇岗口岸支线，带来大量车站金属屋面、雨棚及隔音屏障工程。",
-      "en": "Following the integrated project agreement signed in November 2026 (Parts 1 & 2), design-and-build contracts (e.g., 1638, 1639) are being tendered toward peak capex in 2027–2029. Links Kam Sheung Road to Kwu Tung with a Shenzhen Huanggang Port spur, creating broad demand for station metal roofs, canopies, and acoustic barriers."
+      "ar": "في نوفمبر 2026 وقّعت حكومة هونغ كونغ ومؤسسة MTR اتفاقية المرحلة الثانية لمشروع الرابط الشمالي بقيمة تقارب 90 مليار دولار هونغ كونغي لتنفيذ الخط الرئيسي وفرع منفذ هوانغقانغ معاً، بالتوازي مع تشغيل محطة Kwu Tung في 2027 والافتتاح الكامل في 2034، ما يولّد حزم محطات وأنفاق وهياكل معدنية واسعة النطاق خلال 2026–2030.",
+      "zh": "2026年11月香港特区政府与港铁（MTR）正式签署约 900 亿港元《北环线（第二部分）项目协议》，统筹推进主线及皇岗口岸支线建设（古洞站预计 2027 年完工，主线与支线同步于 2034 年通车），2026–2030 年持续释放车站屋面、幕墙及机电工程招标与分包机遇。",
+      "en": "In November 2026, MTR and the HKSAR Government signed the ~HK$90B Northern Link (Part 2) Project Agreement to build the Main Line and Huanggang Port Spur Line concurrently (Kwu Tung Station commissioning 2027; full network opening 2034), generating major station roofing, envelope, and tunneling subcontracts through 2026–2030."
     },
     "authority": {
       "ar": "شركة MTR Corporation / حكومة منطقة هونغ كونغ الإدارية الخاصة (المتروبوليس الشمالي: يوين لونغ – كوو تونغ)",
@@ -2944,9 +3144,9 @@
       "en": "MTR Corporation / HKSAR Government (Northern Metropolis: Yuen Long – Kwu Tung)"
     },
     "value": {
-      "ar": "مشروع بنية تحتية ملياري ضخم (عشرات المليارات من دولارات هونغ كونغ)",
-      "zh": "超大型基建项目（数百亿港元级）",
-      "en": "Mega infrastructure project (tens of billions of HKD)"
+      "ar": "نحو 90 مليار دولار هونغ كونغي (~11.5 مليار دولار أمريكي — المرحلة الثانية)",
+      "zh": "约 900 亿港元（约合 115 亿美元，第二部分主线及支线）",
+      "en": "~HK$90B (~$11.5B USD — Part 2 Main Line & Spur)"
     },
     "timeline": {
       "ar": "2026–2034 (محطة كوو تونغ 2027؛ ذروة العقود 2027–2029)",
@@ -2960,7 +3160,7 @@
     }
   },
   {
-    "id": "PRJ-075",
+    "id": "PRJ-080",
     "country_code": "HK",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -3000,7 +3200,7 @@
     }
   },
   {
-    "id": "PRJ-076",
+    "id": "PRJ-081",
     "country_code": "HK",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -3040,7 +3240,7 @@
     }
   },
   {
-    "id": "PRJ-077",
+    "id": "PRJ-082",
     "country_code": "HK",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -3080,47 +3280,7 @@
     }
   },
   {
-    "id": "PRJ-078",
-    "country_code": "HK",
-    "category_code": "CAT_BIPV",
-    "track": "MEGA_PROJECT",
-    "scale": "LARGE",
-    "ref": "HK-BIPV-SOLAR-WSD-EMSD",
-    "closing_date": null,
-    "url": "https://re.emsd.gov.hk/english/solar/solar_ph/solar_ph_ps.html",
-    "title": {
-      "ar": "عقود الألواح الشمسية الإطارية (1/WSD/26/F1-F4) ومبادرات BIPV وأنظمة BESS في هونغ كونغ",
-      "zh": "香港太阳能光伏定期合约（1/WSD/26/F1-F4）、BIPV倡议及BESS储能系统",
-      "en": "Solar PV Term Contracts (1/WSD/26/F1-F4), BIPV Initiatives & BESS Systems in Hong Kong"
-    },
-    "summary": {
-      "ar": "أُغلق الطرح الإطاري لـ WSD في 30 أكتوبر 2026 مع بدء عقود التنفيذ يناير 2027، بالتوازي مع مناقصات BIPV وBESS عبر المباني العامة ومشاريع المتروبوليس الشمالي في 2027–2028. تشمل العقود الإطارية لمدة 3 سنوات تركيب منظومات كهروضوئية متصلة بالشبكة على منشآت المياه وتطبيقات BIPV وتخزين الطاقة بالبطاريات.",
-      "zh": "水务署定期合约已于2026年10月30日截标并于2027年1月起实施（合约期3年），同时机电署BIPV幕墙/屋面计划及香港科技园BESS储能部署在2027–2028年持续推进。覆盖水务设施并网光伏、公共建筑BIPV及工业/工地电池储能系统。",
-      "en": "WSD term tenders closed 30 October 2026 with execution starting January 2027 (2027–2029), alongside ongoing EMSD BIPV facade/roof programs and HKSTP BESS deployments in 2027–2028. Covers 3-year grid-tied PV contracts on waterworks sites, BIPV building envelopes, and industrial/site BESS microgrids."
-    },
-    "authority": {
-      "ar": "إدارة إمدادات المياه (WSD) / إدارة الخدمات الكهربائية والميكانيكية (EMSD) (على مستوى هونغ كونغ)",
-      "zh": "香港水务署（WSD）/ 机电工程署（EMSD）（全港范围）",
-      "en": "Water Supplies Department (WSD) / Electrical and Mechanical Services Department (EMSD) (Hong Kong Territory-wide)"
-    },
-    "value": {
-      "ar": "عشرات الملايين من الدولارات عبر 4 عقود إطارية ومشاريع متفرقة",
-      "zh": "数千万美元级（涵盖4份定期合约及多项分散工程）",
-      "en": "Tens of millions of USD across 4 term contracts and distributed projects"
-    },
-    "timeline": {
-      "ar": "2027–2029",
-      "zh": "2027–2029",
-      "en": "2027–2029"
-    },
-    "contact": {
-      "ar": "WSD / EMSD (emsd.gov.hk)",
-      "zh": "水务署（WSD）/ 机电工程署（EMSD）（emsd.gov.hk）",
-      "en": "WSD / EMSD (emsd.gov.hk)"
-    }
-  },
-  {
-    "id": "PRJ-079",
+    "id": "PRJ-083",
     "country_code": "HK",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -3160,7 +3320,7 @@
     }
   },
   {
-    "id": "PRJ-080",
+    "id": "PRJ-084",
     "country_code": "HK",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -3200,7 +3360,7 @@
     }
   },
   {
-    "id": "PRJ-081",
+    "id": "PRJ-085",
     "country_code": "HK",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -3240,7 +3400,7 @@
     }
   },
   {
-    "id": "PRJ-082",
+    "id": "PRJ-086",
     "country_code": "HK",
     "category_code": "CAT_BIPV",
     "track": "MEGA_PROJECT",
@@ -3254,9 +3414,9 @@
       "en": "Waterworks Solar PV Framework Contracts (1/WSD/26/F1-F4) & Government PV/BIPV Projects"
     },
     "summary": {
-      "ar": "أُغلقت مناقصة 1/WSD/26/F1-F4 في 30 أكتوبر 2026 على أن تبدأ الأعمال من يناير 2027 حتى ديسمبر 2029، بالتوازي مع توسع مشاريع DSD وEMSD وتطوير معايير BIPV المقاومة للأعاصير (مع HKUST وHKIE). تغطي 4 عقود إطارية لتركيب أنظمة PV والمحولات والأعمال المدنية وتطبيقات BIPV.",
-      "zh": "定期合约 1/WSD/26/F1-F4 已于2026年10月30日截标，计划2027年1月至2029年12月实施；同时渠务署（DSD）与机电署持续扩大光伏规模并联合港科大/香港工程师学会推进抗台风BIPV标准。涵盖4份水务设施并网光伏、开关变压器及土建定期合约与公共建筑BIPV应用。",
-      "en": "Framework tender 1/WSD/26/F1-F4 closed 30 October 2026 with works scheduled Jan 2027–Dec 2029, while DSD and EMSD expand solar arrays and typhoon-resilient BIPV standards (with HKUST/HKIE). Covers four grid-tied PV, switchgear, transformer, and civil works frameworks across WSD/DSD sites including Siu Ho Wan, Shek Wu Hui, and Yuen Long."
+      "ar": "عقود الإطار 1/WSD/26/F1-F4 للألواح الكهروضوئية بمنشآت المياه (التنفيذ 2027–2029 عبر مواقع مثل Siu Ho Wan وShek Wu Hui وYuen Long)، بالتوازي مع تخفيف إدارة المباني لاشتراطات الحريق لأنظمة BIPV على الواجهات والأسقف الزجاجية ومشاريع الطاقة الشمسية العائمة في الخزانات ومجمعات BESS في HKSTP.",
+      "zh": "水务署 1/WSD/26/F1-F4 四份光伏框架合约（2027年1月–2029年12月在小蚝湾、石湖墟、元朗等水务设施实施），叠加屋宇署与机电署放宽 BIPV 幕墙/玻璃屋面防火规范、水塘浮动光伏及香港科技园 BESS 储能示范工程，持续拓展 BIPV 与光伏工程需求。",
+      "en": "WSD Solar PV framework contracts 1/WSD/26/F1-F4 (execution Jan 2027–Dec 2029 across Siu Ho Wan, Shek Wu Hui & Yuen Long), paired with BD/EMSD fire-safety facilitation for facade/skylight BIPV, reservoir floating PV, and HKSTP BESS deployments in 2027–2028."
     },
     "authority": {
       "ar": "WSD / DSD / EMSD، حكومة هونغ كونغ (سيو هو وان / شيك وو هوي / يوين لونغ / مواقع WSD)",
@@ -3280,7 +3440,127 @@
     }
   },
   {
-    "id": "PRJ-083",
+    "country_code": "HK",
+    "category_code": "CAT_RAIL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "HYD-HSWRL-2027",
+    "closing_date": null,
+    "url": "https://www.hyd.gov.hk/en/our_projects/railway_projects/hswrl/index.html",
+    "title": {
+      "ar": "الرابط الحديدي الغربي بين هونغ كونغ وشنتشن (هونغ شوي كيو — تشيانهاي)",
+      "zh": "港深西部铁路（洪水桥至前海）香港段项目",
+      "en": "Hong Kong–Shenzhen Western Rail Link (Hung Shui Kiu – Qianhai)"
+    },
+    "summary": {
+      "ar": "مشروع سكة حديدية عابرة للحدود بطول إجمالي 18.1 كم (7.3 كم في هونغ كونغ عبر 3 محطات: هونغ شوي كيو وها تسوين ولاو فاو شان)، نُشر مخططه الرسمي في الجريدة الرسمية في ديسمبر 2026 تمهيداً لطرح المناقصات المفتوحة في 2027 والافتتاح المستهدف 2035.",
+      "zh": "全长 18.1 公里的跨境地下铁路（香港段 7.3 公里设洪水桥、厦村及流浮山 3 站，接驳深圳湾口岸与前海）；港府已于 2026 年 12 月依据《铁路条例》刊宪方案，计划 2027 年开展公开招标、2035 年同步通车。",
+      "en": "Strategic 18.1 km cross-boundary rail link (7.3 km Hong Kong section with 3 stations at Hung Shui Kiu, Ha Tsuen & Lau Fau Shan connecting to Qianhai); formally gazetted in Dec 2026 ahead of 2027 open tenders and 2035 target opening."
+    },
+    "authority": {
+      "ar": "إدارة الطرق السريعة — حكومة هونغ كونغ (HyD)",
+      "zh": "香港特别行政区政府路政署（HyD）",
+      "en": "Highways Department (HyD), HKSAR"
+    },
+    "value": {
+      "ar": "مشروع سكك حديدية استراتيجي بمليارات الدولارات",
+      "zh": "数十亿美元级深港跨境轨道交通工程",
+      "en": "Multi-billion USD cross-boundary rail link"
+    },
+    "timeline": {
+      "ar": "نشر المخطط ديسمبر 2026؛ طرح المناقصات المفتوحة 2027؛ الإنجاز 2035",
+      "zh": "2026年12月刊宪；2027年公开招标；2035年目标通车",
+      "en": "Gazetted Dec 2026; Open tenders 2027; Target opening 2035"
+    },
+    "contact": {
+      "ar": "إدارة الطرق السريعة (HyD) — مكتب مشاريع السكك الحديدية",
+      "zh": "路政署（HyD）铁路拓展处",
+      "en": "Highways Department (HyD) — Railway Development Office"
+    },
+    "id": "PRJ-087"
+  },
+  {
+    "country_code": "HK",
+    "category_code": "CAT_INDUSTRIAL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "EPD-IPARK2-312-24",
+    "closing_date": null,
+    "url": "https://www.epd.gov.hk/epd/english/news_events/notices/notices_260812.html",
+    "title": {
+      "ar": "مرفق معالجة النفايات المتكامل المرحلة الثانية I·PARK2 (تسانغ تسوي — 6,000 طن/يوم)",
+      "zh": "香港综合废物管理设施第二期 I·PARK2（屯门曾咀 — 日处理 6,000 吨）",
+      "en": "I·PARK2 Integrated Waste Management Facilities Phase 2 (Tsang Tsui, 6,000 t/day)"
+    },
+    "summary": {
+      "ar": "رُسّي عقد التصميم والبناء والتشغيل (EP/SP/312/24) في يوليو 2026 بقيمة 52.38 مليار دولار هونغ كونغي على تحالف Hong Kong Energy Recovery Park لبناء محطة تحويل النفايات إلى طاقة في تسانغ تسوي (توين مون)، ما يتيح حزم باطن كبرى للأبنية الصناعية والهياكل الفولاذية والأسقف والتكسيات المقاومة للتآكل.",
+      "zh": "香港环保署（EPD）已于 2026 年 7 月以约 523.8 亿港元授予设计建造及运营合约（EP/SP/312/24），在屯门曾咀建设日处理 6,000 吨的现代化垃圾焚烧发电厂，衍生重型工业厂房钢结构、防腐金属屋面/幕墙及余热利用分包需求。",
+      "en": "Contract EP/SP/312/24 (HK$52.38B DBO) awarded July 2026 to Hong Kong Energy Recovery Park to build the 6,000 t/day waste-to-energy complex at Tsang Tsui, Tuen Mun, driving major industrial steelwork, anti-corrosion roofing, and cladding subcontracts."
+    },
+    "authority": {
+      "ar": "إدارة حماية البيئة (EPD) / Hong Kong Energy Recovery Park",
+      "zh": "香港环境保护署（EPD）/ Hong Kong Energy Recovery Park",
+      "en": "Environmental Protection Department (EPD) / Hong Kong Energy Recovery Park"
+    },
+    "value": {
+      "ar": "52.38 مليار دولار هونغ كونغي (~6.7 مليارات دولار أمريكي — DBO 15 عاماً)",
+      "zh": "523.8 亿港元（约合 67 亿美元，含建造及 15 年运营）",
+      "en": "HK$52.38B (~$6.7B USD — DBO incl. 15-yr ops)"
+    },
+    "timeline": {
+      "ar": "ترسية يوليو 2026؛ التصميم والبناء 2026–2033",
+      "zh": "2026年7月授标；2026–2033年设计与建造",
+      "en": "Awarded Jul 2026; Design & Build 2026–2033"
+    },
+    "contact": {
+      "ar": "إدارة حماية البيئة (epd.gov.hk) / المقاول الرئيسي",
+      "zh": "香港环境保护署 (epd.gov.hk) / 总承包联合体",
+      "en": "EPD (epd.gov.hk) / Main Contractor"
+    },
+    "id": "PRJ-088"
+  },
+  {
+    "country_code": "HK",
+    "category_code": "CAT_NOISE",
+    "track": "MEGA_PROJECT",
+    "scale": "LARGE",
+    "ref": "HYD-NOISE-RETROFIT-2026",
+    "closing_date": null,
+    "url": "https://www.hyd.gov.hk/en/our_projects/environment_protection/index.html",
+    "title": {
+      "ar": "برنامج إدارة الطرق السريعة لتركيب حواجز الصوت والمواد الصوتية المتقدمة (سان تين وتوين مون)",
+      "zh": "香港路政署高速公路隔音屏障及半封闭隔音罩加装计划（新田公路、屯门公路等）",
+      "en": "Highways Department Acoustic Noise Barrier Retrofitting Programme (San Tin, Tuen Mun & Urban Corridors)"
+    },
+    "summary": {
+      "ar": "برنامج متعدد المشاريع تديره إدارة الطرق السريعة (HyD) لتركيب حواجز وأغطية عزل صوتي على محاور رئيسية تشمل طريق سان تين السريع وطريق توين مون وممر الجزيرة الشرقي وتشينغ يي وفق التعديل الإنشائي 1/2026 وبمواد صوتية مبتكرة.",
+      "zh": "路政署（HyD）持续推进的多路段道路隔音屏障与声学罩加装工程（覆盖新田公路、屯门公路、东区走廊及青衣等路段，适用 2026 年《结构设计手册》第1号修订并推广声学超材料），常态化释放金属及透明隔音屏招标。",
+      "en": "Multi-corridor retrofitting portfolio under HyD covering acoustic barriers and enclosures along San Tin Highway, Tuen Mun Road, Island Eastern Corridor, and Tsing Yi under Structural Design Manual Amendment 1/2026."
+    },
+    "authority": {
+      "ar": "إدارة الطرق السريعة — حكومة هونغ كونغ (HyD)",
+      "zh": "香港路政署（HyD）",
+      "en": "Highways Department (HyD), HKSAR"
+    },
+    "value": {
+      "ar": "برنامج بنية تحتية بيئية بمئات ملايين الدولارات الهونغ كونغية",
+      "zh": "数亿港元级多路段隔音降噪专项计划",
+      "en": "Multi-hundred million HKD multi-project acoustic mitigation program"
+    },
+    "timeline": {
+      "ar": "طرح وتنفيذ مستمر 2026–2030",
+      "zh": "2026–2030 年分批招标与实施",
+      "en": "2026–2030 Staged Tendering & Construction"
+    },
+    "contact": {
+      "ar": "إدارة الطرق السريعة (hyd.gov.hk)",
+      "zh": "香港路政署 (hyd.gov.hk)",
+      "en": "Highways Department (hyd.gov.hk)"
+    },
+    "id": "PRJ-089"
+  },
+  {
+    "id": "PRJ-090",
     "country_code": "TH",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -3320,7 +3600,7 @@
     }
   },
   {
-    "id": "PRJ-084",
+    "id": "PRJ-091",
     "country_code": "TH",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -3360,7 +3640,7 @@
     }
   },
   {
-    "id": "PRJ-085",
+    "id": "PRJ-092",
     "country_code": "TH",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -3400,47 +3680,7 @@
     }
   },
   {
-    "id": "PRJ-086",
-    "country_code": "TH",
-    "category_code": "CAT_AVIATION",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "TH-MEGA-04",
-    "closing_date": null,
-    "url": "https://www.aot-donmueangphase3.com/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3",
-    "title": {
-      "ar": "تطوير مطار دون موينغ الدولي – المرحلة الثالثة (مبنى T3 وتحديث T1/T2)",
-      "zh": "廊曼国际机场三期扩建项目（新建T3航站楼及T1/T2翻新升级）",
-      "en": "Don Mueang International Airport Phase 3 Development (Terminal T3 & T1/T2 Upgrade)"
-    },
-    "summary": {
-      "ar": "مدرج في خطة AOT للسنة المالية 2569 (بوابة OIT 2026) وفي مراحل التصميم الهندسي وإعداد حزم الطرح. يشمل بناء مبنى ركاب دولي جديد T3 وتحديث مبنيي T1 وT2 وربط السكك الحديدية لرفع الطاقة إلى 40–50 مليون مسافر سنوياً، مع حزم أسقف معدنية وتحديث الأغلفة المعمارية والواجهات.",
-      "zh": "已纳入AOT 2569财年项目规划（OIT 2026门户）并处于工程设计与招标组包阶段。项目新建T3国际航站楼、改造升级T1/T2并接入轨道交通，年吞吐量将提升至4,000–5,000万人次，包含金属屋面及航站楼外立面改造分包。",
-      "en": "Listed in AOT's FY2569 (OIT 2026) project pipeline and currently in engineering design and tender packaging. Builds a new international Terminal T3, renovates T1/T2, and integrates rail links to lift capacity to 40–50M passengers/year, including metal roofing and architectural facade/envelope upgrade packages."
-    },
-    "authority": {
-      "ar": "شركة مطارات تايلاند المساهمة العامة (AOT) (بانكوك)",
-      "zh": "泰国机场管理局（AOT）（曼谷）",
-      "en": "Airports of Thailand Public Company Limited (AOT) (Bangkok)"
-    },
-    "value": {
-      "ar": "~69 مليار بات تايلاندي (~2.0 مليار دولار)",
-      "zh": "约690亿泰铢（约20亿美元）",
-      "en": "~THB 69 billion (~USD 2.0 billion)"
-    },
-    "timeline": {
-      "ar": "2026–2030",
-      "zh": "2026–2030",
-      "en": "2026–2030"
-    },
-    "contact": {
-      "ar": "شركة مطارات تايلاند المساهمة العامة (AOT)",
-      "zh": "泰国机场管理局（AOT）",
-      "en": "Airports of Thailand Public Company Limited (AOT)"
-    }
-  },
-  {
-    "id": "PRJ-087",
+    "id": "PRJ-093",
     "country_code": "TH",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -3480,7 +3720,7 @@
     }
   },
   {
-    "id": "PRJ-088",
+    "id": "PRJ-094",
     "country_code": "TH",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -3520,23 +3760,23 @@
     }
   },
   {
-    "id": "PRJ-089",
+    "id": "PRJ-095",
     "country_code": "TH",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
     "scale": "MEGA",
     "ref": "TH-MEGA-09",
     "closing_date": null,
-    "url": "https://mrta-orangelinewest.com/project_detail",
+    "url": "https://www.nationthailand.com/business/economy/40073684",
     "title": {
       "ar": "حزم محطات ومستودعات الخط البرتقالي الغربي والبنفسجي الجنوبي لمترو بانكوك ومشروع قطار المطارات الثلاثة",
       "zh": "曼谷地铁橙线西段、紫线南延段车站车厂及三机场高铁项目",
       "en": "Bangkok MRT Orange Line West & Purple Line South Stations/Depots and 3-Airport High-Speed Rail"
     },
     "summary": {
-      "ar": "الخطان البرتقالي الغربي (تحالف CKST-OR، افتتاح 2030) والبنفسجي الجنوبي قيد التنفيذ والتعاقد على الحزم التكميلية (2026–2030)، فيما يمر قطار المطارات الثلاثة (220 كم) بمراجعة تعاقدية قد تعيد طرح حزم المحطات. تتيح هذه المشاريع فرصاً في أسقف المحطات ومستودعات الصيانة والحواجز الصوتية.",
-      "zh": "曼谷橙线西段（CKST-OR联合体承建，2030年通车）及紫线南延段正处于2026–2030年施工及机电/配套分包推进期；220公里三机场高铁正由SRT与Asia Era One进行合同重审，有望重启车站标包招标。重点契合车站屋面、车辆段及声屏障业务。",
-      "en": "Orange Line West (CKST-OR consortium with STECON, opening 2030) and Purple Line South are in active execution with supplementary packages through 2026–2030, while the 220 km 3-Airport HSR undergoes contract restructuring between SRT and Asia Era One. Offers major station roofing, maintenance depot, and acoustic barrier opportunities."
+      "ar": "الخطان البرتقالي الغربي (تحالف CKST-OR، افتتاح 2030) والبنفسجي الجنوبي قيد التنفيذ والتعاقد على الحزم التكميلية (2026–2030). في المقابل، يواجه مشروع قطار المطارات الثلاثة السريع (220 كم) نزاعاً تعاقدياً نشطاً بعد طلب تحالف Asia Era One إنهاء العقد وتخطيط SRT لاستعادة تشغيل خط المطار في 1 فبراير 2027، ما قد يفضي إلى إعادة طرح الحزم.",
+      "zh": "曼谷地铁橙线西段（CKST-OR 联合体承建，2030 年通车）与紫线南延段正推进施工及配套分包；220 公里三机场高铁因 Asia Era One 联合体提出解约诉求陷入合同僵局（泰国国铁计划 2027 年 2 月 1 日接管机场快线运营），后续存在重新招标或结构调整窗口。",
+      "en": "Orange Line West (CKST-OR, opening 2030) and Purple Line South remain in active construction/subcontracting, while the 220 km 3-Airport HSR faces a formal contract termination dispute from Asia Era One alongside SRT's planned Airport Rail Link handover on Feb 1, 2027, creating potential re-tendering scope."
     },
     "authority": {
       "ar": "هيئة النقل الجماعي السريع في تايلاند (MRTA) / هيئة السكك الحديدية الحكومية (SRT) (بانكوك وممر EEC)",
@@ -3560,47 +3800,7 @@
     }
   },
   {
-    "id": "PRJ-090",
-    "country_code": "TH",
-    "category_code": "CAT_STADIUM",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "TH-MEGA-10",
-    "closing_date": null,
-    "url": "https://aegworldwide.com/divisions/facilities/bangkok-arena",
-    "title": {
-      "ar": "مشروع الصالة الرياضية والترفيهية الكبرى بانكوك أرينا (Bangkok Mall Arena – 18,000 مقعد)",
-      "zh": "曼谷大都会室内演艺中心项目（Bangkok Mall Arena——18,000座）",
-      "en": "Bangkok Arena Multi-Purpose Indoor Venue (Bangkok Mall Arena – 18,000 Seats)"
-    },
-    "summary": {
-      "ar": "قيد الإنشاء النشط تمهيداً للافتتاح في 2028 مع توفر فرص لتوريد الأسقف والواجهات عبر المقاولين الرئيسيين. يبني التحالف بين The Mall Group وAEG صالة متعددة الأغراض بسعة 18,000 مقعد في بانغ نا، تتطلب هياكل سقف معدنية طويلة البحر وعزلاً صوتياً وأغلفة معمارية حديثة.",
-      "zh": "项目正积极施工（预计2028年开业），屋面及幕墙分包可通过总包商切入。由The Mall集团与AEG联合在曼谷邦纳开发18,000座多功能室内场馆，需大跨度金属屋面结构、声学隔音方案及现代建筑围护系统。",
-      "en": "Under active construction for a 2028 opening, presenting roofing and facade subcontracting opportunities through main contractors. Developed by The Mall Group and AEG within Bangkok Mall in Bang Na, the 18,000-seat arena requires long-span metal roof structures, acoustic insulation, and modern architectural envelopes."
-    },
-    "authority": {
-      "ar": "مجموعة The Mall Group ومجموعة AEG للترفيه (بانكوك، بانغ نا)",
-      "zh": "The Mall集团与AEG娱乐集团（曼谷邦纳）",
-      "en": "The Mall Group & Anschutz Entertainment Group (AEG) (Bangkok, Bang Na)"
-    },
-    "value": {
-      "ar": "50–65 مليار بات لكامل مشروع Bangkok Mall وArena (~1.5–1.9 مليار دولار)",
-      "zh": "Bangkok Mall及演艺中心整体项目500–650亿泰铢（约15亿–19亿美元）",
-      "en": "THB 50–65 billion for entire Bangkok Mall & Arena complex (~USD 1.5–1.9B)"
-    },
-    "timeline": {
-      "ar": "2026–2028",
-      "zh": "2026–2028",
-      "en": "2026–2028"
-    },
-    "contact": {
-      "ar": "The Mall Group / AEG Worldwide",
-      "zh": "The Mall集团 / AEG Worldwide",
-      "en": "The Mall Group / AEG Worldwide"
-    }
-  },
-  {
-    "id": "PRJ-091",
+    "id": "PRJ-096",
     "country_code": "TH",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -3640,7 +3840,7 @@
     }
   },
   {
-    "id": "PRJ-092",
+    "id": "PRJ-097",
     "country_code": "TH",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -3680,7 +3880,7 @@
     }
   },
   {
-    "id": "PRJ-093",
+    "id": "PRJ-098",
     "country_code": "TH",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
@@ -3720,7 +3920,7 @@
     }
   },
   {
-    "id": "PRJ-094",
+    "id": "PRJ-099",
     "country_code": "TH",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -3744,9 +3944,9 @@
       "en": "AEG & The Mall Group / Eastern Economic Corridor Office (EECO) (Bangkok & Eastern Economic Corridor (EEC))"
     },
     "value": {
-      "ar": "غير معلن تفصيلياً",
-      "zh": "暂未披露具体金额",
-      "en": "Not disclosed in detail"
+      "ar": "50–65 مليار بات لمجمع بانكوك مول والأرينا (~1.5–1.9 مليار دولار) + 3 ملاعب في EEC",
+      "zh": "曼谷综合体及体育馆约 500–650 亿泰铢（约 15–19 亿美元）+ EEC 三座专业体育场",
+      "en": "THB 50B–65B (~$1.5B–$1.9B for Bangkok Mall & Arena) + 3 EEC stadiums"
     },
     "timeline": {
       "ar": "2026–2028",
@@ -3760,7 +3960,127 @@
     }
   },
   {
-    "id": "PRJ-095",
+    "country_code": "TH",
+    "category_code": "CAT_INDUSTRIAL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "PAT-EEC-LCP3-2026",
+    "closing_date": null,
+    "url": "https://www.eeco.or.th/en/laem-chabang-port-phase-3/",
+    "title": {
+      "ar": "توسعة ميناء ليم شابانغ المرحلة الثالثة (محطة F والمباني واللوجستيات والسكك)",
+      "zh": "泰国林查班深水港三期扩建（F 码头房建、公用工程及港铁系统）",
+      "en": "Laem Chabang Port Phase 3 (Terminal F Superstructure, Buildings & Rail Systems)"
+    },
+    "summary": {
+      "ar": "ركيزة الممر الاقتصادي الشرقي (EEC) لرفع طاقة الميناء إلى 18.1 مليون حاوية نمطية؛ اكتملت الأعمال البحرية بنسبة ~95.5% بينما لا تزال حزمة المباني والمرافق (العقد 2) عند ~19.8%، وتُجهّز حزمتا السكك والمعدات (العقدان 3 و4) للانطلاق في أواخر 2027 قبل افتتاح محطة F1 في 2028+.",
+      "zh": "泰国东部经济走廊（EEC）核心工程（年吞吐目标 1,810 万标箱）：一期海工已完成约 95.5%，而房建与公用设施标（第2标段）进度约 19.8%，铁路与装卸系统（第3、4标段）预计 2027 年底启动，F1 码头拟 2028 年后投运，持续释放仓储及堆场房建分包。",
+      "en": "EEC flagship port expansion scaling capacity to 18.1M TEU/yr: marine works are ~95.5% complete while Contract 2 (buildings & utilities) stands at ~19.8% and Contracts 3 & 4 (railways & terminal machinery) launch late 2027 ahead of 2028+ Terminal F1 opening."
+    },
+    "authority": {
+      "ar": "هيئة موانئ تايلاند (PAT) / مكتب الممر الاقتصادي الشرقي (EECO) / تحالف GPC",
+      "zh": "泰国港务局（PAT）/ EEC 办公室 / GPC 国际码头联合体",
+      "en": "Port Authority of Thailand (PAT) / EECO / GPC Consortium"
+    },
+    "value": {
+      "ar": "~114 مليار بات تايلاندي (~3.3 مليارات دولار أمريكي)",
+      "zh": "约 1,140 亿泰铢（约 33 亿美元）",
+      "en": "~THB 114B (~$3.3B USD)"
+    },
+    "timeline": {
+      "ar": "2026–2029 (العقود 2–4 قيد التنفيذ والطرح؛ تشغيل F1 من 2028+)",
+      "zh": "2026–2029 年（第2–4标段施工与招标推进；F1 预计 2028+ 启用）",
+      "en": "2026–2029 (Contracts 2–4 advancing; Terminal F1 from 2028+)"
+    },
+    "contact": {
+      "ar": "هيئة موانئ تايلاند (PAT) / مكتب EEC (eeco.or.th)",
+      "zh": "泰国港务局（PAT）/ EEC 委员会 (eeco.or.th)",
+      "en": "Port Authority of Thailand / EECO (eeco.or.th)"
+    },
+    "id": "PRJ-100"
+  },
+  {
+    "country_code": "TH",
+    "category_code": "CAT_INDUSTRIAL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "IEAT-MTP3-LNG-2026",
+    "closing_date": null,
+    "url": "https://www.kaohooninternational.com/markets/555740",
+    "title": {
+      "ar": "ميناء ماب تا فوت الصناعي المرحلة الثالثة ومحطة الغاز المسال Gulf MTP (رايونغ)",
+      "zh": "泰国玛塔普工业港三期及 Gulf MTP 液化天然气接收站工程（罗勇府）",
+      "en": "Map Ta Phut Industrial Port Phase 3 & Gulf MTP LNG Terminal Superstructure"
+    },
+    "summary": {
+      "ar": "عقب اكتمال البنية التحتية البحرية واستصلاح ~1,000 راي بإشراف هيئة المناطق الصناعية (IEAT)، دخلت مرحلة البناء الفوقي لمحطة الغاز المسال الثالثة بطاقة 8–10.8 مليون طن سنوياً (عقد EPCC لتحالف POSCO Eco & Challenge وCAZ) مع منشآت صناعية وهياكل فولاذية مساندة.",
+      "zh": "继 IEAT 监管的约 1,000 莱填海及一期基础工程完工后，Gulf MTP 液化天然气接收站（设计能力 800 万至 1,080 万吨/年，POSCO Eco & Challenge 与 CAZ 联合体承建 EPCC）全面转入地上结构与工业配套设施建设期。",
+      "en": "Following completion of IEAT's ~1,000-rai reclamation and marine infrastructure, the superstructure phase is underway for the 8–10.8 mtpa LNG import terminal (EPCC awarded to POSCO Eco & Challenge / CAZ JV) alongside industrial port buildings."
+    },
+    "authority": {
+      "ar": "هيئة المناطق الصناعية التايلاندية (IEAT) / شركة Gulf MTP LNG Terminal",
+      "zh": "泰国工业园区管理局（IEAT）/ Gulf MTP 液化天然气公司",
+      "en": "Industrial Estate Authority of Thailand (IEAT) / Gulf MTP LNG Terminal"
+    },
+    "value": {
+      "ar": "مشروع بنية صناعية وطاقية عملاق بأكثر من 55 مليار بات",
+      "zh": "超 550 亿泰铢大型工业港口与能源设施工程",
+      "en": "THB 55B+ industrial port & LNG superstructure program"
+    },
+    "timeline": {
+      "ar": "2026–2028 تنفيذ البنية الفوقية والمنشآت",
+      "zh": "2026–2028 年地上结构与接收站建设",
+      "en": "2026–2028 Superstructure & terminal construction"
+    },
+    "contact": {
+      "ar": "IEAT / تحالف POSCO Eco & Challenge – CAZ",
+      "zh": "泰国 IEAT / POSCO Eco & Challenge – CAZ 联合体",
+      "en": "IEAT / POSCO Eco & Challenge – CAZ Consortium"
+    },
+    "id": "PRJ-101"
+  },
+  {
+    "country_code": "TH",
+    "category_code": "CAT_MICROGRID",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "EGAT-UGT2-BESS-2026",
+    "closing_date": null,
+    "url": "https://www.nationthailand.com/business/economy/40071212",
+    "title": {
+      "ar": "تحديث شبكة EGAT ومحطات الطاقة الشمسية العائمة وتخزين البطاريات (UGT2) لمراكز البيانات",
+      "zh": "泰国国家电力局（EGAT）电网升级、水库漂浮光伏+储能及绿电直供计划（UGT2）",
+      "en": "EGAT Grid Modernization, Hydro-Floating Solar + BESS & Utility Green Tariff (UGT2)"
+    },
+    "summary": {
+      "ar": "برنامج توسعي لهيئة توليد الكهرباء التايلاندية (EGAT) لتعزيز الشبكة في شرق تايلاند (مشاريع بقيمة مليار+ بات) بالتكامل مع الطاقة الشمسية العائمة على السدود وأنظمة تخزين البطاريات الكبرى (BESS) وتعرفة الطاقة الخضراء UGT2 لتلبية موجة استثمارات مراكز البيانات البالغة 29+ مليار دولار.",
+      "zh": "为应对超 290 亿美元数据中心与云基础设施用电激增，EGAT 正推进东部电网强化（超 10 亿泰铢）、大型水电漂浮光伏混合电站、电网级 BESS 储能及 UGT2 企业绿电机制。",
+      "en": "EGAT grid reinforcement (THB 1B+ eastern corridor), hydro-floating solar hybrids (Srinagarind & Bhumibol Dams), utility-scale BESS, and Utility Green Tariff (UGT2) clean-power supply supporting Thailand's $29B+ data center surge."
+    },
+    "authority": {
+      "ar": "هيئة توليد الكهرباء التايلاندية (EGAT)",
+      "zh": "泰国国家电力局（EGAT）",
+      "en": "Electricity Generating Authority of Thailand (EGAT)"
+    },
+    "value": {
+      "ar": "مئات ملايين الدولارات (تعزيزات شبكة ومشاريع شمسية عائمة وBESS)",
+      "zh": "数亿美元级电网改造、漂浮光伏及 BESS 投资集群",
+      "en": "Multi-hundred million USD grid, floating PV & BESS pipeline"
+    },
+    "timeline": {
+      "ar": "2026–2030 طرح وتنفيذ مرحلي",
+      "zh": "2026–2030 年分期招标与并网",
+      "en": "2026–2030 Staged rollout & grid integration"
+    },
+    "contact": {
+      "ar": "هيئة توليد الكهرباء التايلاندية (egat.co.th)",
+      "zh": "泰国国家电力局采购门户 (egat.co.th)",
+      "en": "EGAT Procurement Portal (egat.co.th)"
+    },
+    "id": "PRJ-102"
+  },
+  {
+    "id": "PRJ-103",
     "country_code": "ID",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -3800,7 +4120,7 @@
     }
   },
   {
-    "id": "PRJ-096",
+    "id": "PRJ-104",
     "country_code": "ID",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -3840,7 +4160,7 @@
     }
   },
   {
-    "id": "PRJ-097",
+    "id": "PRJ-105",
     "country_code": "ID",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -3880,7 +4200,7 @@
     }
   },
   {
-    "id": "PRJ-098",
+    "id": "PRJ-106",
     "country_code": "ID",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -3920,7 +4240,7 @@
     }
   },
   {
-    "id": "PRJ-099",
+    "id": "PRJ-107",
     "country_code": "ID",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -3960,7 +4280,7 @@
     }
   },
   {
-    "id": "PRJ-100",
+    "id": "PRJ-108",
     "country_code": "ID",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -4000,7 +4320,7 @@
     }
   },
   {
-    "id": "PRJ-101",
+    "id": "PRJ-109",
     "country_code": "ID",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
@@ -4040,12 +4360,12 @@
     }
   },
   {
-    "id": "PRJ-102",
+    "id": "PRJ-110",
     "country_code": "ID",
     "category_code": "CAT_BIPV",
     "track": "MEGA_PROJECT",
     "scale": "MEGA",
-    "ref": "SINARMAS-GIIC-LONGCENT-BIPV",
+    "ref": "SINARMAS-GIIC-BIPV-2026",
     "closing_date": null,
     "url": "https://www.sinarmasland.com/news/puradelta-lestari-siapkan-zona-khusus-data-center",
     "title": {
@@ -4080,7 +4400,7 @@
     }
   },
   {
-    "id": "PRJ-103",
+    "id": "PRJ-111",
     "country_code": "ID",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -4120,7 +4440,7 @@
     }
   },
   {
-    "id": "PRJ-104",
+    "id": "PRJ-112",
     "country_code": "ID",
     "category_code": "CAT_SOIL",
     "track": "MEGA_PROJECT",
@@ -4160,7 +4480,7 @@
     }
   },
   {
-    "id": "PRJ-105",
+    "id": "PRJ-113",
     "country_code": "ID",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -4200,7 +4520,7 @@
     }
   },
   {
-    "id": "PRJ-106",
+    "id": "PRJ-114",
     "country_code": "ID",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -4240,7 +4560,7 @@
     }
   },
   {
-    "id": "PRJ-107",
+    "id": "PRJ-115",
     "country_code": "ID",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -4280,7 +4600,7 @@
     }
   },
   {
-    "id": "PRJ-108",
+    "id": "PRJ-116",
     "country_code": "ID",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -4320,7 +4640,7 @@
     }
   },
   {
-    "id": "PRJ-109",
+    "id": "PRJ-117",
     "country_code": "ID",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -4360,7 +4680,7 @@
     }
   },
   {
-    "id": "PRJ-110",
+    "id": "PRJ-118",
     "country_code": "ID",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -4400,7 +4720,7 @@
     }
   },
   {
-    "id": "PRJ-111",
+    "id": "PRJ-119",
     "country_code": "ID",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -4440,7 +4760,7 @@
     }
   },
   {
-    "id": "PRJ-112",
+    "id": "PRJ-120",
     "country_code": "ID",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -4480,7 +4800,7 @@
     }
   },
   {
-    "id": "PRJ-113",
+    "id": "PRJ-121",
     "country_code": "ID",
     "category_code": "CAT_BIPV",
     "track": "MEGA_PROJECT",
@@ -4520,7 +4840,7 @@
     }
   },
   {
-    "id": "PRJ-114",
+    "id": "PRJ-122",
     "country_code": "ID",
     "category_code": "CAT_BIPV",
     "track": "MEGA_PROJECT",
@@ -4560,7 +4880,7 @@
     }
   },
   {
-    "id": "PRJ-115",
+    "id": "PRJ-123",
     "country_code": "ID",
     "category_code": "CAT_SOIL",
     "track": "MEGA_PROJECT",
@@ -4600,7 +4920,7 @@
     }
   },
   {
-    "id": "PRJ-116",
+    "id": "PRJ-124",
     "country_code": "ID",
     "category_code": "CAT_NOISE",
     "track": "MEGA_PROJECT",
@@ -4640,7 +4960,7 @@
     }
   },
   {
-    "id": "PRJ-117",
+    "id": "PRJ-125",
     "country_code": "ID",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -4680,7 +5000,7 @@
     }
   },
   {
-    "id": "PRJ-118",
+    "id": "PRJ-126",
     "country_code": "ID",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -4720,7 +5040,87 @@
     }
   },
   {
-    "id": "PRJ-119",
+    "country_code": "ID",
+    "category_code": "CAT_MICROGRID",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "PLN-100GW-BESS-2026",
+    "closing_date": null,
+    "url": "https://ufukhijau.com/en/proyek-plts-bess-pln-naf-2026",
+    "title": {
+      "ar": "برنامج PLN الوطني للطاقة الشمسية (100 GWp) وتخزين البطاريات (154.7 GWh) — حزم بالي ومادورا",
+      "zh": "印尼国家电力（PLN）100 GWp 光伏与 154.7 GWh 储能计划（巴厘岛及马都拉集群）",
+      "en": "PLN 100 GWp Solar & 154.7 GWh BESS Program (Bali–Gilimanuk & Madura–Sumenep Clusters)"
+    },
+    "summary": {
+      "ar": "تسرّع شركة الكهرباء الحكومية الإندونيسية (PLN) المرحلة الأولى من خارطة الـ 100 GWp لتشمل 55.4 GWp طاقة شمسية و154.7 GWh تخزين بطاريات (بقيمة ~43.95 مليار دولار)، مع طرح حزم استثمارية أولية بقيمة 5.2 مليارات دولار (22 مشروعاً تشمل عناقيد بالي–جيليمانوك ومادورا–سومينيب لإحلال الديزل).",
+      "zh": "印尼国家电力（PLN）加速推进 100 GWp 光伏路线图一期（55.4 GWp 光伏 + 154.7 GWh 储能，总需求约 439.5 亿美元），已集中推介总值约 52 亿美元的 22 个光储集群项目（含巴厘—吉利马努克及马都拉—苏梅内普“柴油替代”微电网标段）。",
+      "en": "PLN is fast-tracking Phase 1 of Indonesia's 100 GWp solar roadmap (55.4 GWp PV + 154.7 GWh BESS, ~$43.95B capex), showcasing a $5.2B portfolio of 22 IPP solar-plus-storage clusters including Bali–Gilimanuk and Madura–Sumenep."
+    },
+    "authority": {
+      "ar": "شركة الكهرباء الإندونيسية (PT PLN Persero)",
+      "zh": "印尼国家电力公司（PT PLN Persero）",
+      "en": "PT PLN (Persero)"
+    },
+    "value": {
+      "ar": "5.2 مليارات دولار للحزمة الفورية (ضمن برنامج أولي بقيمة 43.95 مليار دولار)",
+      "zh": "首批推介 52 亿美元（一期总规划投资约 439.5 亿美元）",
+      "en": "$5.2B immediate 22-project tranche ($43.95B Phase 1 program)"
+    },
+    "timeline": {
+      "ar": "2026–2030 طرح وتنفيذ حزم IPP وEPC",
+      "zh": "2026–2030 年 IPP 招标及光储建设",
+      "en": "2026–2030 IPP Tendering & Rollout"
+    },
+    "contact": {
+      "ar": "PT PLN (Persero) — بوابة المشتريات والشراكات (pln.co.id)",
+      "zh": "PT PLN (Persero) 采购与合作部门 (pln.co.id)",
+      "en": "PT PLN (Persero) — E-Procurement & IPP Desk (pln.co.id)"
+    },
+    "id": "PRJ-127"
+  },
+  {
+    "country_code": "ID",
+    "category_code": "CAT_INDUSTRIAL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "SUBANG-EV-HUB-2026",
+    "closing_date": null,
+    "url": "https://chinaevhome.com/2026/09/03/byd-inaugurates-indonesia-ev-plant-with-annual-capacity-of-150k-units/",
+    "title": {
+      "ar": "قطب صناعة المركبات الكهربائية في سوبانغ (مجمع BYD وخطوط توسعة VinFast 2027)",
+      "zh": "印尼苏邦智慧城（Subang）新能源整车制造基地集群（比亚迪及 VinFast 扩建）",
+      "en": "Subang Smartpolitan EV Manufacturing Hub (BYD 150k-Unit Campus & VinFast Expansion)"
+    },
+    "summary": {
+      "ar": "تشكل منطقة سوبانغ في جاوة الغربية مركزاً صناعياً ضخماً للمركبات الكهربائية: دشّنت BYD مجمعها على مساحة 126 هكتاراً (11.7 تريليون روبية، 150 ألف مركبة/سنة) بالتوازي مع مصنع VinFast وخطط توسعته للسكوترات الكهربائية في 2027 وسلاسل التوريد الملتزمة بمتطلبات المحتوى المحلي TKDN، ما يدفع بناء المصانع والأسقف المعدنية وBIPV.",
+      "zh": "西爪哇苏邦智慧城（Subang Smartpolitan）集聚比亚迪 126 公顷整车基地（投资 11.7 万亿印尼盾、年产 15 万辆，含冲焊涂总全工艺）及 VinFast 工厂（拟 2027 年扩建电动两轮车线）及本土化配套园区，带动大面积工业厂房金属屋面、围护及屋顶光伏需求。",
+      "en": "West Java's premier EV cluster hosting BYD's 126-ha IDR 11.7T plant (150,000 units/yr) and VinFast's facility (expanding into EV two-wheeler assembly in 2027) plus TKDN supplier parks, driving industrial PEMB, metal roofing, and rooftop PV demand."
+    },
+    "authority": {
+      "ar": "مجمع Subang Smartpolitan / BYD Motor Indonesia / VinFast Indonesia",
+      "zh": "Subang Smartpolitan 工业城 / 比亚迪印尼 / VinFast 印尼",
+      "en": "Subang Smartpolitan / BYD Indonesia / VinFast Indonesia"
+    },
+    "value": {
+      "ar": ">11.7 تريليون روبية (~750+ مليون دولار للمجمع وسلاسل التوريد)",
+      "zh": "超 11.7 万亿印尼盾（约 7.5 亿美元以上，含配套供应链扩张）",
+      "en": ">IDR 11.7T (~$750M+ across anchor & supplier plants)"
+    },
+    "timeline": {
+      "ar": "2026–2029 توسعات التصنيع وسلاسل الموردين",
+      "zh": "2026–2029 年扩产与配套厂房建设",
+      "en": "2026–2029 Expansion & supply-chain buildout"
+    },
+    "contact": {
+      "ar": "إدارة Subang Smartpolitan (PT Suryacipta Swadaya)",
+      "zh": "Subang Smartpolitan 园区开发商（PT Suryacipta Swadaya）",
+      "en": "Subang Smartpolitan (PT Suryacipta Swadaya)"
+    },
+    "id": "PRJ-128"
+  },
+  {
+    "id": "PRJ-129",
     "country_code": "KH",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -4760,7 +5160,7 @@
     }
   },
   {
-    "id": "PRJ-120",
+    "id": "PRJ-130",
     "country_code": "KH",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -4800,7 +5200,7 @@
     }
   },
   {
-    "id": "PRJ-121",
+    "id": "PRJ-131",
     "country_code": "KH",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -4840,7 +5240,7 @@
     }
   },
   {
-    "id": "PRJ-122",
+    "id": "PRJ-132",
     "country_code": "KH",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -4880,7 +5280,7 @@
     }
   },
   {
-    "id": "PRJ-123",
+    "id": "PRJ-133",
     "country_code": "KH",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -4920,7 +5320,7 @@
     }
   },
   {
-    "id": "PRJ-124",
+    "id": "PRJ-134",
     "country_code": "KH",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -4960,7 +5360,7 @@
     }
   },
   {
-    "id": "PRJ-125",
+    "id": "PRJ-135",
     "country_code": "KH",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -5000,7 +5400,7 @@
     }
   },
   {
-    "id": "PRJ-126",
+    "id": "PRJ-136",
     "country_code": "KH",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -5040,7 +5440,7 @@
     }
   },
   {
-    "id": "PRJ-127",
+    "id": "PRJ-137",
     "country_code": "KH",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -5054,9 +5454,9 @@
       "en": "Funan Techo Canal Corridor SEZs, Logistics & Cold-Chain Warehousing Nodes"
     },
     "summary": {
-      "ar": "ممر مائي داخلي بطول 180 كم يربط نظام نهر باساك بساحل كيب/كامبوت في مرحلة الإنشاء المتقدم بدعم تمويلي يقارب مليار دولار، بينما تشهد المناطق الصناعية واللوجستية المصاحبة استقطاباً وتطويراً نشطاً. يحفز المشروع إنشاء مستودعات تبريد ولوجستيات ومناطق اقتصادية خاصة بأولوية للمقاولين الصينيين في الأسقف المعدنية والأغلفة الصناعية وBIPV.",
-      "zh": "全长180公里连接百色河与白马/贡布海岸的内河航道工程，已获近10亿美元融资支持并进入深入建设阶段，沿线配套工业与物流园区同步招商开发。项目带动新建农工业加工中心、冷链物流仓库及经济特区，对中资金属屋面、围护及BIPV承包商具备显著承接优势。",
-      "en": "A 180 km inland waterway linking the Bassac River system to the Kep/Kampot coast in advanced construction (~$1B financing support), with accompanying SEZ and logistics hubs actively attracting development. Catalyzes new agro-industrial, cold-chain, and logistics warehouses favoring Chinese EPC and specialist metal roofing/BIPV contractors."
+      "ar": "دخلت قناة فونان تيشو (180 كم، استثمار 1.7 مليار دولار بتمويل مساند بنحو مليار دولار وتنفيذ مستهدف حتى 2028) المرحلة الثانية عبر 11 موقعاً متزامناً في قندال وتاكيو وكامبوت وكيب، ما يسرّع تطوير المناطق الاقتصادية الخاصة ومراكز اللوجستيات وسلاسل التبريد على طول الممر والمستوعبة لهناجر PEMB وألواح الساندوتش والـ BIPV.",
+      "zh": "德崇富南运河（全长约 180 公里、总投资约 17 亿美元、目标 2028 年完工）已正式在干丹、茶胶、贡布和白马四省 11 个作业面同步启动二期施工，全面带动沿线经济特区（SEZ）、冷链仓储及港口物流节点对大跨度金属屋面、保温围护及屋面光伏的集中需求。",
+      "en": "Funan Techo Canal (180 km, $1.7B program targeting 2028 completion) has entered simultaneous Phase 2 construction across 11 sites in Kandal, Takeo, Kampot, and Kep, accelerating adjacent SEZ, logistics park, and cold-chain warehouse demand for PEMB hangars, metal roofing, and BIPV."
     },
     "authority": {
       "ar": "حكومة كمبوديا الملكية (MPWT) / مشروع مشترك مدعوم من بنك التصدير والاستيراد الصيني (بنوم بنه – كاندال – تاكيو – كامبوت/كيب)",
@@ -5080,7 +5480,7 @@
     }
   },
   {
-    "id": "PRJ-128",
+    "id": "PRJ-138",
     "country_code": "KH",
     "category_code": "CAT_BIPV",
     "track": "MEGA_PROJECT",
@@ -5120,7 +5520,7 @@
     }
   },
   {
-    "id": "PRJ-129",
+    "id": "PRJ-139",
     "country_code": "KH",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -5134,9 +5534,9 @@
       "en": "Cambodia SuperPort Dry Port & Multimodal SEZ (Kampong Speu)"
     },
     "summary": {
-      "ar": "مجمع ميناء جاف ومنطقة اقتصادية خاصة متعددة الوسائط في كامبونغ سبو (تم وضع حجر الأساس وأعمال المستودعات والمنشآت قيد التطوير المرحلي 2026–2028) لتكامل التخزين المتطور والخدمات الجمركية والتوزيع الصناعي. يوفر المشروع فرصاً مباشرة لهياكل الصلب الجاهزة (PEMB) والأسقف والكسوة المعدنية.",
-      "zh": "位于实居省的多式联运旱港与经济特区综合体（已举行奠基仪式，2026–2028年正分阶段推进仓库及工业配套建设），集成现代化仓储、海关监管及制造业分拨网络。项目为轻型预制钢结构（PEMB）、金属屋面及墙面围护系统带来直接工程机会。",
-      "en": "Multimodal dry port and SEZ complex in Kampong Speu (groundbreaking completed; phased warehouse and industrial facility buildout underway 2026–2028) integrating advanced storage, customs, and manufacturing distribution. Offers direct packages for pre-engineered metal buildings (PEMB), metal roofing, and cladding."
+      "ar": "ميناء جاف متعدد الوسائط ومنطقة اقتصادية خاصة ومجمع لوجستي في كامبونغ سبيو قرب بنوم بنه (تحالف YCH وWorldBridge / Sear Brothers بدعم IFC؛ وضع حجر الأساس في أغسطس 2026 والتنفيذ 2026–2028) يضم مستودعات متطورة وسلاسل تبريد ومنصات جمركية تتطلب هناجر PEMB وأسقفاً معدنية وألواحاً معزولة وBIPV.",
+      "zh": "位于金边附近磅士卑省的多式联运陆港、经济特区及物流综合体（新加坡 YCH 与柬埔寨 WorldBridge / Sear Brothers 合作并获 IFC 支持，已于 2026 年 8 月动工，建设期 2026–2028 年），含高标仓库、冷链与海关中心，重点需要 PEMB 钢构厂房、保温金属屋面与屋顶光伏系统。",
+      "en": "Multimodal dry port, SEZ, and logistics complex in Kampong Speu near Phnom Penh (YCH Group & WorldBridge / Sear Brothers with IFC support; broke ground Aug 2026; phased buildout 2026–2028) featuring automated warehouses, cold-chain storage, and customs hubs suited to PEMB, insulated metal roofing, and rooftop BIPV."
     },
     "authority": {
       "ar": "مشروع مشترك Cambodia SuperPort Joint Venture (كامبونغ سبو)",
@@ -5160,7 +5560,7 @@
     }
   },
   {
-    "id": "PRJ-130",
+    "id": "PRJ-140",
     "country_code": "KH",
     "category_code": "CAT_NOISE",
     "track": "MEGA_PROJECT",
@@ -5200,7 +5600,7 @@
     }
   },
   {
-    "id": "PRJ-131",
+    "id": "PRJ-141",
     "country_code": "KH",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -5240,87 +5640,7 @@
     }
   },
   {
-    "id": "PRJ-132",
-    "country_code": "KH",
-    "category_code": "CAT_RAIL",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "AIIB-PNH-METRO-2027",
-    "closing_date": null,
-    "url": "https://kiripost.com/stories/phnom-penh-metro-feasibility-study-set-for-2027-completion",
-    "title": {
-      "ar": "مترو / قطار بنوم بنه الخفيف والربط مع مطار تيتشو الدولي (دراسة AIIB)",
-      "zh": "金边地铁 / 轻轨及德崇国际机场联络线（亚投行AIIB可研项目）",
-      "en": "Phnom Penh Metro / LRT & Techo International Airport Link (AIIB Study)"
-    },
-    "summary": {
-      "ar": "دراسة الجدوى الشاملة الجارية بالتعاون مع البنك الآسيوي للاستثمار في البنية التحتية (AIIB)، والمقرر إنهاؤها في 2027، لنظام مترو/قطار خفيف يربط المحاور الحضرية الكثيفة ومحطة بنوم بنه المركزية بمطار تيتشو الدولي. يشمل المشروع مستقبلاً محطات ومستودعات قطارات بأسقف معدنية وواجهات معمارية.",
-      "zh": "与亚洲基础设施投资银行（AIIB）联合推进的全面可行性研究（计划于2027年完成，2027–2030+年实施），规划金边城市地铁/轻轨连接核心高密度区、金边中央火车站与德崇国际机场。远期将释放车站、车辆段（Depot）大跨度金属屋面及立面工程包。",
-      "en": "Joint comprehensive feasibility study with AIIB (scheduled completion in 2027 ahead of 2027–2030+ implementation) for a Phnom Penh urban metro/LRT linking dense corridors and Phnom Penh Central Station to Techo International Airport. Future scope encompasses passenger stations and train depots requiring metal roofs and facades."
-    },
-    "authority": {
-      "ar": "وزارة الأشغال العامة والنقل (MPWT) والبنك الآسيوي للاستثمار في البنية التحتية (AIIB) (بنوم بنه)",
-      "zh": "柬埔寨公共工程与运输部（MPWT）/ 亚洲基础设施投资银行（AIIB）（金边）",
-      "en": "Ministry of Public Works and Transport (MPWT) / AIIB (Phnom Penh)"
-    },
-    "value": {
-      "ar": "مليارات الدولارات (قيد دراسة الجدوى تمهيداً للطرح)",
-      "zh": "数十亿美元（处于招标前可研阶段）",
-      "en": "Multi-billion USD (in feasibility study ahead of tender)"
-    },
-    "timeline": {
-      "ar": "استكمال دراسة الجدوى 2027؛ التنفيذ المستهدف 2027–2030+",
-      "zh": "2027年完成可研；目标实施期 2027–2030年及以后",
-      "en": "Feasibility completion 2027; targeted implementation 2027–2030+"
-    },
-    "contact": {
-      "ar": "وزارة الأشغال العامة والنقل (MPWT) / البنك الآسيوي للاستثمار في البنية التحتية AIIB (https://www.aiib.org)",
-      "zh": "柬埔寨公共工程与运输部（MPWT）/ 亚投行 AIIB（https://www.aiib.org）",
-      "en": "Ministry of Public Works and Transport (MPWT) / AIIB (https://www.aiib.org)"
-    }
-  },
-  {
-    "id": "PRJ-133",
-    "country_code": "KH",
-    "category_code": "CAT_INDUSTRIAL",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "CAMBODIA-SUPERPORT-KSP",
-    "closing_date": null,
-    "url": "https://www.ifc.org/en/pressroom/2023/pioneering-partnerships-to-create-new-smart-logistics-hub-in-southeast-asia-drive-trade-and-connectivity-reducing-costs",
-    "title": {
-      "ar": "مجمع بنوم بنه اللوجستي (Cambodia SuperPort)",
-      "zh": "金边物流综合体（Cambodia SuperPort – YCH与Sear Brothers合资）",
-      "en": "Phnom Penh Logistics Complex (Cambodia SuperPort – YCH & Sear Brothers)"
-    },
-    "summary": {
-      "ar": "ميناء جاف ومنطقة اقتصادية خاصة ومجمع لوجستي متعدد الوسائط في كامبونغ سبيو قرب بنوم بنه (وُضع حجر الأساس رسمياً في أغسطس 2026، وتجري حالياً الإنشاءات وطرح عقود الباطن للمستودعات). يضم مستودعات عالية التقنية ومخازن تبريد ومراكز جمركية مع اعتماد الألواح المعزولة والأسقف المعدنية والطاقة الشمسية/BIPV.",
-      "zh": "位于金边附近实居省的多式联运旱港、经济特区及物流综合体（已于2026年8月正式奠基，当前正推进主体施工及仓储物流分包招标）。园区规划高科技仓库、冷链库及海关中心并应用屋面光伏/BIPV，直接适配金属屋面、保温夹芯板及BIPV集成方案。",
-      "en": "Multimodal dry port, SEZ, and logistics complex in Kampong Speu near Phnom Penh (groundbreaking in August 2026; construction and warehouse subcontracting currently underway). Features high-tech warehouses, cold-chain storage, and customs hubs incorporating insulated panels, metal roofing, and rooftop solar/BIPV."
-    },
-    "authority": {
-      "ar": "مجموعة YCH Group (سنغافورة) وشركة Sear Brothers Investments (كمبوديا) (كامبونغ سبيو / بنوم بنه)",
-      "zh": "新加坡 YCH 集团与柬埔寨 Sear Brothers Investments（实居省 / 金边）",
-      "en": "YCH Group (Singapore) & Sear Brothers Investments (Cambodia) (Kampong Speu / Phnom Penh)"
-    },
-    "value": {
-      "ar": "300 مليون دولار أمريكي",
-      "zh": "3亿美元",
-      "en": "$300 Million USD"
-    },
-    "timeline": {
-      "ar": "2026–2028",
-      "zh": "2026–2028年",
-      "en": "2026–2028"
-    },
-    "contact": {
-      "ar": "شركتا YCH Group وSear Brothers Investments (https://www.construction-property.com/)",
-      "zh": "YCH 集团 / Sear Brothers Investments（https://www.construction-property.com/）",
-      "en": "YCH Group / Sear Brothers Investments (https://www.construction-property.com/)"
-    }
-  },
-  {
-    "id": "PRJ-134",
+    "id": "PRJ-142",
     "country_code": "KH",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -5360,7 +5680,87 @@
     }
   },
   {
-    "id": "PRJ-135",
+    "country_code": "KH",
+    "category_code": "CAT_INDUSTRIAL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "PAS-JICA-SHV-PH2-2026",
+    "closing_date": null,
+    "url": "https://www.jica.go.jp/english/information/press/2026/20260810_11.html",
+    "title": {
+      "ar": "توسعة محطة الحاويات الجديدة بميناء سيهانوكفيل المستقل (المرحلة الثانية — قرض JICA)",
+      "zh": "柬埔寨西哈努克港新集装箱码头扩建项目（二期 — JICA 日元贷款）",
+      "en": "Sihanoukville Autonomous Port New Container Terminal Expansion (Phase II — JICA ODA)"
+    },
+    "summary": {
+      "ar": "وقّعت وكالة جايكا (JICA) في 2026 اتفاقية قرض ODA بقيمة 17,776 مليون ين ياباني لتنفيذ المرحلة الثانية من محطة الحاويات الجديدة في ميناء سيهانوكفيل المستقل (PAS)، بما يفتح حزم الأعمال البحرية والمستودعات اللوجستية ومباني التشغيل والمناولة.",
+      "zh": "日本国际协力机构（JICA）于 2026 年签署 177.76 亿日元政府开发援助（ODA）贷款协议，推进柬埔寨唯一深水港西哈努克港（PAS）新集装箱码头二期建设，包含码头结构、仓储物流设施及口岸监管房建工程。",
+      "en": "JICA signed a JPY 17,776M ODA loan agreement in 2026 for Phase II of the Sihanoukville Autonomous Port New Container Terminal, driving maritime civil works, logistics warehouses, and port facility packages."
+    },
+    "authority": {
+      "ar": "ميناء سيهانوكفيل المستقل (PAS) / وزارة الأشغال والنقل (MPWT) / JICA",
+      "zh": "西哈努克自治港（PAS）/ 公共工程与运输部（MPWT）/ JICA",
+      "en": "Sihanoukville Autonomous Port (PAS) / MPWT / JICA"
+    },
+    "value": {
+      "ar": "17,776 مليون ين ياباني (~115–120 مليون دولار للمرحلة الثانية)",
+      "zh": "177.76 亿日元（约合 1.15–1.2 亿美元二期贷款）",
+      "en": "JPY 17,776M (~$115M–$120M Phase II ODA loan)"
+    },
+    "timeline": {
+      "ar": "اتفاقية القرض 2026؛ الطرح الدولي والتنفيذ 2026–2030",
+      "zh": "2026 年签署贷款协议；2026–2030 年国际招标与施工",
+      "en": "2026 Loan Signing; 2026–2030 ICB Tendering & Execution"
+    },
+    "contact": {
+      "ar": "ميناء سيهانوكفيل المستقل (pas.gov.kh) / بوابة JICA",
+      "zh": "西哈努克自治港 (pas.gov.kh) / JICA 项目门户",
+      "en": "Sihanoukville Autonomous Port (pas.gov.kh) / JICA"
+    },
+    "id": "PRJ-143"
+  },
+  {
+    "country_code": "KH",
+    "category_code": "CAT_MICROGRID",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "EDC-ADB-TAKEO-BESS-250MW",
+    "closing_date": null,
+    "url": "https://renewablesnow.com/news/adb-financing-package-to-back-250-mw500-mwh-bess-project-in-cambodia-1297027/",
+    "title": {
+      "ar": "مشروع بطاريات تخزين الطاقة الشبكية في تاكيو (250 MW / 500 MWh) وبرنامج التخزين الوطني 1,000 MWh",
+      "zh": "柬埔寨国家电力（EDC）茶胶省 250 MW / 500 MWh 构网型储能及 1,000 MWh 储能集群",
+      "en": "EDC Takeo 250 MW / 500 MWh Grid-Forming BESS & 1,000 MWh Utility Storage Program"
+    },
+    "summary": {
+      "ar": "أقر بنك التنمية الآسيوي (ADB) والشركاء حزمة تمويل بقيمة 63.44 مليون دولار لدعم شركة كهرباء كمبوديا (EDC) في إنشاء نظام تخزين بطاريات مكون للشبكة بقدرة 250 MW / 500 MWh في محطة تاكيو الفرعية، بالتوازي مع تمويل مشروعات 1,000 MWh في بورسّات وكامبونغ تشنانغ لرفع حصة الطاقة المتجددة نحو 70% بحلول 2030.",
+      "zh": "亚行（ADB）联合气候基金批准 6,344 万美元融资包支持 EDC 在茶胶（Takeo）变电站建设 250 MW / 500 MWh 构网型储能项目，并同步推进菩萨省与磅清扬省总计 1,000 MWh 大型储能部署，助力 2030 年 70% 可再生能源目标。",
+      "en": "ADB and co-financiers approved a $63.44M package backing EDC's 250 MW / 500 MWh grid-forming BESS at Takeo substation alongside 1,000 MWh storage rollouts across Pursat and Kampong Chhnang toward Cambodia's 70% 2030 clean-energy target."
+    },
+    "authority": {
+      "ar": "شركة كهرباء كمبوديا (EDC) / بنك التنمية الآسيوي (ADB)",
+      "zh": "柬埔寨国家电力公司（EDC）/ 亚洲开发银行（ADB）",
+      "en": "Electricité du Cambodge (EDC) / Asian Development Bank (ADB)"
+    },
+    "value": {
+      "ar": "63.44 مليون دولار تمويل ADB (ضمن استثمارات BESS تتجاوز مئات الملايين)",
+      "zh": "6,344 万美元亚行融资包（联动数亿美元级国家级储能建设）",
+      "en": "$63.44M ADB package (within multi-hundred million USD BESS rollout)"
+    },
+    "timeline": {
+      "ar": "2026–2028 الترسية والتنفيذ والربط الشبكي",
+      "zh": "2026–2028 年授标、设备交付与并网",
+      "en": "2026–2028 Award, EPC Delivery & Commissioning"
+    },
+    "contact": {
+      "ar": "شركة كهرباء كمبوديا (edc.com.kh) / بوابة ADB",
+      "zh": "柬埔寨国家电力 (edc.com.kh) / ADB 采购门户",
+      "en": "EDC (edc.com.kh) / ADB Procurement"
+    },
+    "id": "PRJ-144"
+  },
+  {
+    "id": "PRJ-145",
     "country_code": "MV",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -5400,7 +5800,7 @@
     }
   },
   {
-    "id": "PRJ-136",
+    "id": "PRJ-146",
     "country_code": "MV",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -5440,7 +5840,7 @@
     }
   },
   {
-    "id": "PRJ-137",
+    "id": "PRJ-147",
     "country_code": "MV",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -5480,7 +5880,7 @@
     }
   },
   {
-    "id": "PRJ-138",
+    "id": "PRJ-148",
     "country_code": "MV",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -5520,7 +5920,7 @@
     }
   },
   {
-    "id": "PRJ-139",
+    "id": "PRJ-149",
     "country_code": "MV",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -5560,7 +5960,7 @@
     }
   },
   {
-    "id": "PRJ-140",
+    "id": "PRJ-150",
     "country_code": "MV",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -5600,87 +6000,7 @@
     }
   },
   {
-    "id": "PRJ-141",
-    "country_code": "MV",
-    "category_code": "CAT_INDUSTRIAL",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "INVEST-MV-GMP-THILAFUSHI",
-    "closing_date": null,
-    "url": "https://investmaldives.gov.mv/wp-content/uploads/2024/10/5.-Male-Commercial-Port-Project.pdf",
-    "title": {
-      "ar": "مشروع نقل الميناء التجاري المركزي والمنطقة الصناعية واللوجستية والمستودعات في ثيلافوشي",
-      "zh": "中央商业港口搬迁及蒂拉富希工业物流仓储区开发项目",
-      "en": "Central Commercial Port Relocation & Thilafushi Industrial, Logistics & Warehouse Zone"
-    },
-    "summary": {
-      "ar": "مشروع استراتيجي مدرج على بوابة Invest Maldives ضمن مخطط ربط غيرافارو–ثيلافوشي ونقل الأنشطة الصناعية من ماليه خلال 2026–2030. يشمل مستودعات تجارية ولوجستية وهناجر صناعية ومباني فولاذية سابقة الهندسة (PEMB) ذات مساحات أسطح واسعة مهيأة للأسقف المعدنية وأنظمة BIPV.",
-      "zh": "列入Invest Maldives门户的战略项目，结合吉拉瓦鲁–蒂拉富希跨海连接规划推进（2026–2030年）。项目涵盖商业物流仓库、工业厂房及预制钢结构建筑（PEMB），大面积屋面极度契合金属屋面系统与BIPV光伏建筑一体化应用。",
-      "en": "Strategic development listed on Invest Maldives within the Giraavaru–Thilafushi connectivity and Greater Malé industrial relocation master plan (2026–2030). Scope covers commercial/logistics warehouses, industrial hangars, and pre-engineered metal buildings (PEMB) well suited for metal roofing and BIPV envelopes."
-    },
-    "authority": {
-      "ar": "شركة موانئ المالديف (MPL) / مؤسسة تطوير الإسكان (HDC) / Invest Maldives — ثيلافوشي (المنطقة الصناعية لماليه الكبرى)",
-      "zh": "马尔代夫港务局（MPL）/ 住房开发公司（HDC）/ Invest Maldives——蒂拉富希（大马累工业区）",
-      "en": "Maldives Ports Limited (MPL) / HDC / Invest Maldives (Thilafushi (Greater Malé Industrial Zone))"
-    },
-    "value": {
-      "ar": "مئات الملايين من الدولارات (نقل الميناء وتطوير المنطقة الصناعية والمستودعات)",
-      "zh": "数亿美元（港口搬迁及工业/仓储区开发）",
-      "en": "Multi-hundred million USD (port relocation & industrial/warehouse zone)"
-    },
-    "timeline": {
-      "ar": "2026–2030 (مرتبط بجسر غيرافارو–ثيلافوشي ونقل المنطقة الصناعية)",
-      "zh": "2026–2030年（与吉拉瓦鲁–蒂拉富希桥梁及工业搬迁计划联动）",
-      "en": "2026–2030 (linked with Giraavaru–Thilafushi bridge & industrial relocation)"
-    },
-    "contact": {
-      "ar": "Invest Maldives / شركة موانئ المالديف (MPL) / HDC (investmaldives.gov.mv)",
-      "zh": "Invest Maldives / 马尔代夫港务局（MPL）/ HDC（investmaldives.gov.mv）",
-      "en": "Invest Maldives / Maldives Ports Limited (MPL) / HDC (investmaldives.gov.mv)"
-    }
-  },
-  {
-    "id": "PRJ-142",
-    "country_code": "MV",
-    "category_code": "CAT_AVIATION",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "VIA-EXP-PH2-PH3",
-    "closing_date": null,
-    "url": "https://presidency.gov.mv/Press/Article/29650",
-    "title": {
-      "ar": "توسعة مطار فيلانا الدولي (المرحلة الثانية/الثالثة: الشحن البحري-الجوي ومرافق الطائرات المائية)",
-      "zh": "维拉纳国际机场扩建（二期/三期：海空联运货运及水上飞机设施）",
-      "en": "Velana International Airport Expansion (Phase 2/3: Sea-to-Air Cargo & Seaplane Facilities)"
-    },
-    "summary": {
-      "ar": "مشاريع توسعة مستمرة عبر MACL خلال 2026–2027 بعد افتتاح المحطة 1 (يوليو 2025) والمحطة 2 (فبراير 2026)، مع طرح حزم تكميلية ومستودعات شحن. تشمل رفع قدرة المحطة 1 من 7.5 إلى 9.5 مليون مسافر، وتوسعة قدرات الشحن البحري-الجوي (Sea-to-Air) لأكثر من 100 ألف طن متري، ومستودعات اللوجستيات وصالات الطائرات المائية والطاقة الشمسية.",
-      "zh": "继1号航站楼（2025年7月）和2号航站楼（2026年2月）投运后，MACL于2026–2027年持续推进补充标段及货运仓储招标。工程包括将T1产能由750万提至950万人次、扩建海空联运（Sea-to-Air）货运能力至10万公吨以上、升级物流仓库、水上飞机航站楼、远机位及机场光伏设施。",
-      "en": "Ongoing MACL expansion in 2026–2027 following the openings of Terminal 1 (Jul 2025) and Terminal 2 (Feb 2026), generating follow-on tender packages for cargo warehouses and ancillary facilities. Scope raises T1 capacity from 7.5M to 9.5M passengers, expands sea-to-air cargo beyond 100,000 MT, and upgrades logistics hubs, seaplane terminals, remote stands, and airport solar."
-    },
-    "authority": {
-      "ar": "شركة مطارات المالديف المحدودة (MACL) — ماليه / هولهولي",
-      "zh": "马尔代夫机场有限公司（MACL）——马累 / 胡鲁莱岛",
-      "en": "Maldives Airports Company Limited (MACL) (Malé / Hulhulé)"
-    },
-    "value": {
-      "ar": "غير معلن تفصيلياً للحزم التكميلية 2026–2027 (ضمن المخطط العام للمطار)",
-      "zh": "2026–2027年补充标段未单独披露（纳入机场总体规划）",
-      "en": "Not separately disclosed for 2026–2027 follow-on packages (part of airport master plan)"
-    },
-    "timeline": {
-      "ar": "2026–2027+ (استعدادات موسم الذروة 2026/2027 والمخطط العام للمرحلة الثالثة)",
-      "zh": "2026–2027+（2026/2027旺季保障及三期总体规划）",
-      "en": "2026–2027+ (2026/2027 peak-season readiness & Phase 3 master plan)"
-    },
-    "contact": {
-      "ar": "شركة مطارات المالديف المحدودة (MACL) — بوابة المشتريات المؤسسية (macl.aero)",
-      "zh": "马尔代夫机场有限公司（MACL）— 企业采购门户（macl.aero）",
-      "en": "Maldives Airports Company Limited (MACL) — Corporate Procurement Portal (macl.aero)"
-    }
-  },
-  {
-    "id": "PRJ-143",
+    "id": "PRJ-151",
     "country_code": "MV",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -5720,7 +6040,7 @@
     }
   },
   {
-    "id": "PRJ-144",
+    "id": "PRJ-152",
     "country_code": "MV",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -5760,7 +6080,207 @@
     }
   },
   {
-    "id": "PRJ-145",
+    "country_code": "MV",
+    "category_code": "CAT_INDUSTRIAL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "MCHI-RASMALE-ECOCITY-2026",
+    "closing_date": null,
+    "url": "https://themaldivesjournal.com/100564",
+    "title": {
+      "ar": "مشروع مدينة «راس مالي» البيئية (بحيرة فوشيديغارو — 1,100+ هكتار) والمخطط العام والمارينا",
+      "zh": "马尔代夫“拉斯马累（Ras Malé）”生态新城（1,100+ 公顷填海、总体规划与滨水开发）",
+      "en": "Ras Malé (Fushidhiggaru Lagoon) Eco-City, Waterfront & Infrastructure Master Plan"
+    },
+    "summary": {
+      "ar": "أكبر مشروع استصلاح وتطوير عمراني في المالديف (+1,100 هكتار تجاوزت نسبة استصلاحها 70% لاستيعاب 15 ألف قسيمة و65 ألف وحدة سكنية ومرافق تجارية ولوجستية وبنية طاقة خضراء)، مع طرح المخطط العام أواخر 2026 وشراكات تطوير الواجهة البحرية تمهيداً لبدء تسليم الأراضي في منتصف 2027.",
+      "zh": "马尔代夫迄今最大规模填海与生态新城开发（覆盖 1,100 余公顷，填海进度已超 70%，规划 1.5 万宗地块及 6.5 万套住宅及商业市政配套，并引入 Eagle Hills 等开发滨水及游艇港区），2026 年底推进总规招标并计划 2027 年中启动交地与建设。",
+      "en": "Maldives' largest reclamation & eco-city program (1,100+ ha, >70% reclaimed for 15,000 plots / 65,000 homes, utilities & Eagle Hills waterfront/marina partnerships); master-plan tenders ran late 2026 ahead of mid-2027 plot handovers and vertical buildout."
+    },
+    "authority": {
+      "ar": "وزارة البنية التحتية والإسكان والتطوير العمراني (MCHI) / مؤسسة HDC",
+      "zh": "马尔代夫基础设施、住房和城市发展部（MCHI）/ 住房开发公司（HDC）",
+      "en": "Ministry of Infrastructure, Housing and Urban Development (MCHI) / HDC"
+    },
+    "value": {
+      "ar": "برنامج تطوير عمراني عملاق بمليارات الدولارات",
+      "zh": "数十亿美元级国家级生态新城与基础设施规划",
+      "en": "Multi-billion USD eco-city & infrastructure master program"
+    },
+    "timeline": {
+      "ar": "الاستصلاح 2026–2027؛ تسليم القسائم والمرافق من منتصف 2027",
+      "zh": "2026–2027 年完成填海与总规；2027 年中起推进配套房建与新能源设施",
+      "en": "Reclamation 2026–2027; Plot allocations & buildout from mid-2027"
+    },
+    "contact": {
+      "ar": "وزارة البنية التحتية (MCHI) / مؤسسة HDC (hdc.mv)",
+      "zh": "马尔代夫基础设施部（MCHI）/ HDC (hdc.mv)",
+      "en": "MCHI / Housing Development Corporation (hdc.mv)"
+    },
+    "id": "PRJ-153"
+  },
+  {
+    "country_code": "MV",
+    "category_code": "CAT_INDUSTRIAL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "MCHI-THILAMALE-GULHIFALHU",
+    "closing_date": null,
+    "url": "https://maldivesinvestments.com/thilamale-bridge-route-timeline-and-what-it-means-for-property",
+    "title": {
+      "ar": "جسر ثيلامالي (ربط ماليه الكبرى 6.7 كم) وتطوير 4,000 وحدة ومرافق في غوليفالهو",
+      "zh": "马尔代夫蒂拉马累跨海大桥（6.7 公里）及古利法卢（Gulhifalhu）4,000 套住房配套工程",
+      "en": "Thilamalé Bridge (6.7 km Greater Malé Connectivity) & Gulhifalhu 4,000-Unit Development"
+    },
+    "summary": {
+      "ar": "مشروع الربط البحري الاستراتيجي بين ماليه وفيلينغيلي وغوليفالهو وثيلفوشي بطول 6.7 كم (بلغ الإنجاز ~80% بعد ربط فيلينغيلي وغوليفالهو وبافتتاح كامل مستهدف في 11 نوفمبر 2027)، بالتوازي مع تمويل 4,000 وحدة سكنية ومرافق خدمية وصناعية على جزيرة غوليفالهو المستصلحة.",
+      "zh": "连接马累、维利马累、古利法卢与蒂拉富希的 6.7 公里跨海大桥工程（整体进度约 80%，维利马累—古利法卢段已合龙，目标 2027 年 11 月 11 日全线通车），同步推进古利法卢 4,000 套住房及市政公用基础设施建设。",
+      "en": "Strategic 6.7 km marine bridge linking Malé, Villimalé, Gulhifalhu, and Thilafushi (~80% complete; targeting 11 Nov 2027 full opening), alongside preparations for a 4,000-unit housing and utility buildout on reclaimed Gulhifalhu Island."
+    },
+    "authority": {
+      "ar": "وزارة البنية التحتية والإسكان والتطوير العمراني (MCHI) / بنك التصدير والاستيراد الهندي",
+      "zh": "马尔代夫基础设施、住房和城市发展部（MCHI）/ 印度进出口银行融资",
+      "en": "Ministry of Infrastructure, Housing and Urban Development (MCHI)"
+    },
+    "value": {
+      "ar": ">500 مليون دولار لجسر ثيلامالي + تمويل توسعة غوليفالهو",
+      "zh": "超 5 亿美元跨海大桥项目 + 古利法卢住房配套工程",
+      "en": "$500M+ bridge project + Gulhifalhu housing & utility package"
+    },
+    "timeline": {
+      "ar": "الافتتاح المستهدف للجسر 2027-11-11؛ توسعة غوليفالهو 2026–2029",
+      "zh": "大桥目标 2027-11-11 通车；古利法卢配套工程 2026–2029 年推进",
+      "en": "Bridge target opening 2027-11-11; Gulhifalhu 2026–2029"
+    },
+    "contact": {
+      "ar": "وزارة البنية التحتية والإسكان والتطوير العمراني (MCHI)",
+      "zh": "马尔代夫基础设施、住房和城市发展部（MCHI）",
+      "en": "Ministry of Infrastructure, Housing and Urban Development (MCHI)"
+    },
+    "id": "PRJ-154"
+  },
+  {
+    "country_code": "MV",
+    "category_code": "CAT_MICROGRID",
+    "track": "MEGA_PROJECT",
+    "scale": "LARGE",
+    "ref": "ADB-MOCCEE-ASSURE-2026",
+    "closing_date": null,
+    "url": "https://environment.gov.mv/en/projects/accelerating-sustainable-systems-using-renewable-energy-assure",
+    "title": {
+      "ar": "مشروع ASSURE لتسريع الطاقة المتجددة وبطاريات التدفق والشبكات المصغرة بالجزر (ADB)",
+      "zh": "马尔代夫 ASSURE 可再生能源及液流电池储能微电网项目（亚行 ADB 支持）",
+      "en": "ADB ASSURE Project — Flow Battery Energy Storage & Outer-Island Solar-Hybrid Microgrids"
+    },
+    "summary": {
+      "ar": "مشروع ممول من بنك التنمية الآسيوي (ADB) لتعزيز الشبكات المصغرة في الجزر الخارجية عبر أنظمة الطاقة الشمسية الهجينة وبطاريات التدفق (Flow Battery Energy Storage) وأنظمة إدارة الطاقة (EMS) لتقليص الاعتماد على الديزل، مع مناقصات تصميم وتوريد وتركيب متواصلة خلال 2026–2027.",
+      "zh": "亚行（ADB）资助的可持续能源系统加速项目（ASSURE），在外岛部署光伏混合发电、液流电池储能系统（Flow BESS）及能源管理系统（EMS）以替代柴油发电，2026–2027 年持续发布设备设计、供货与安装国际招标。",
+      "en": "ADB-financed program deploying solar-hybrid systems, Flow Battery Energy Storage Systems (BESS), and Energy Management Systems (EMS) across outer islands to curb diesel generation, with active ICB supply-and-install packages through 2026–2027."
+    },
+    "authority": {
+      "ar": "وزارة التغير المناخي والبيئة والطاقة (MCCEE) / بنك التنمية الآسيوي (ADB)",
+      "zh": "马尔代夫气候变化、环境与能源部（MCCEE）/ 亚洲开发银行（ADB）",
+      "en": "Ministry of Climate Change, Environment & Energy / ADB"
+    },
+    "value": {
+      "ar": "مشروع تحول طاقي وشبكات مصغرة متعدد الجزر بعشرات ملايين الدولارات",
+      "zh": "数千万美元级多岛屿微电网与液流电池储能项目",
+      "en": "Multi-million USD multi-island BESS & microgrid program"
+    },
+    "timeline": {
+      "ar": "2026–2028 مناقصات التوريد والتركيب",
+      "zh": "2026–2028 年招标采购与岛屿并网实施",
+      "en": "2026–2028 Procurement & island rollout"
+    },
+    "contact": {
+      "ar": "وزارة البيئة والطاقة (environment.gov.mv) / بوابة ADB",
+      "zh": "马尔代夫环境与能源部 (environment.gov.mv) / ADB 招标门户",
+      "en": "MCCEE (environment.gov.mv) / ADB Procurement"
+    },
+    "id": "PRJ-155"
+  },
+  {
+    "country_code": "UZ",
+    "category_code": "CAT_MICROGRID",
+    "track": "OPEN_TENDER",
+    "scale": "LARGE",
+    "ref": "WASIS-F-ICB-03 (OP00484500)",
+    "closing_date": "2026-12-28",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484500",
+    "title": {
+      "ar": "مناقصة البنك الدولي: محطات طاقة شمسية متصلة بالشبكة (~1,145 kWp) لمنشآت المياه في قرقل باغستان",
+      "zh": "世行招标：乌兹别克斯坦卡拉卡尔帕克斯坦水务设施并网光伏系统（~1,145 kWp，7座场站）",
+      "en": "World Bank WASIS: Ground-Mounted Grid-Connected Solar PV (~1,145 kWp, 7 Water Facilities) — Karakalpakstan"
+    },
+    "summary": {
+      "ar": "مناقصة دولية تنافسية (RFB رقم WASIS-F-ICB-03) بتمويل البنك الدولي لتصميم وتوريد وتركيب وفحص محطات طاقة شمسية أرضية متصلة بالشبكة (~1,145 kWp مع أنظمة تنظيف آلية للألواح) لـ 7 محطات مياه وصرف صحي في جمهورية قرقل باغستان (وزن السعر 80% / الفني 20%).",
+      "zh": "世界银行贷款“水务与机构支持项目（WASIS）”国际公开招标（招标号 WASIS-F-ICB-03）：为卡拉卡尔帕克斯坦 7 座供水与污水处理厂设计、供货、安装及调试地面并网光伏系统（基线装机约 1,145 kWp，含自动喷淋清洗系统；技术评分 20%、商务价格 80%）。",
+      "en": "World Bank-financed international Request for Bids (WASIS-F-ICB-03) for design, supply, installation, and commissioning of ground-mounted grid-connected solar PV (~1,145 kWp baseline with automatic panel-cleaning systems) at 7 water/wastewater facilities in Karakalpakstan."
+    },
+    "authority": {
+      "ar": "شركة Uzsuvtaminoti المساهمة / البنك الدولي (أوزبكستان)",
+      "zh": "乌兹别克斯坦水务公司（Uzsuvtaminoti JSC）/ 世界银行",
+      "en": "Uzsuvtaminoti JSC / World Bank (Uzbekistan)"
+    },
+    "value": {
+      "ar": "~1,145 kWp (7 مواقع؛ رسوم مستندات المناقصة 150 دولار)",
+      "zh": "约 1,145 kWp（覆盖 7 座水务站场；标书费 150 美元）",
+      "en": "~1,145 kWp across 7 facilities (RFP fee $150)"
+    },
+    "timeline": {
+      "ar": "2026-12-28 (الساعة 16:00 بتوقيت طشقند)",
+      "zh": "2026-12-28（塔什干时间 16:00 截标）",
+      "en": "2026-12-28 (16:00 Tashkent time)"
+    },
+    "contact": {
+      "ar": "Uzsuvtaminoti WB PMU (wasis@uzsuv.uz / +998 55 503-12-55 ext. 278)",
+      "zh": "Uzsuvtaminoti 世行项目办 (wasis@uzsuv.uz / +998 55 503-12-55 转 278)",
+      "en": "Uzsuvtaminoti WB PMU (wasis@uzsuv.uz / +998 55 503-12-55 ext. 278)"
+    },
+    "id": "PRJ-156"
+  },
+  {
+    "country_code": "UZ",
+    "category_code": "CAT_MICROGRID",
+    "track": "OPEN_TENDER",
+    "scale": "LARGE",
+    "ref": "WASIS-F-ICB-04 (OP00484909)",
+    "closing_date": "2027-01-04",
+    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484909",
+    "title": {
+      "ar": "مناقصة البنك الدولي: محطات طاقة شمسية متصلة بالشبكة (~800 kWp) لمنشآت المياه في سرداريا",
+      "zh": "世行招标：乌兹别克斯坦锡尔河州水务设施并网光伏系统（~800 kWp，8座场站）",
+      "en": "World Bank WASIS: Ground-Mounted Grid-Connected Solar PV (~800 kWp, 8 Water Facilities) — Syrdarya Region"
+    },
+    "summary": {
+      "ar": "مناقصة دولية تنافسية (RFB رقم WASIS-F-ICB-04) بتمويل البنك الدولي لتصميم وهندسة وتوريد وتركيب وتشغيل محطات شمسية أرضية متصلة بالشبكة (~800 kWp شاملة أنظمة تنظيف آلية للألواح) في 8 منشآت مياه وصرف صحي بإقليم سرداريا.",
+      "zh": "世界银行贷款 WASIS 项目国际公开招标（招标号 WASIS-F-ICB-04）：为锡尔河州 8 座供水与污水处理设施设计、供货、安装及调试地面并网光伏系统（初始容量约 800 kWp，含自动喷淋清洗系统）。",
+      "en": "World Bank-financed international Request for Bids (WASIS-F-ICB-04) for design, engineering, supply, installation, and commissioning of ground-mounted grid-connected solar PV (~800 kWp with automatic panel-cleaning systems) at 8 water/wastewater sites in Syrdarya."
+    },
+    "authority": {
+      "ar": "شركة Uzsuvtaminoti المساهمة / البنك الدولي (سرداريا)",
+      "zh": "乌兹别克斯坦水务公司（Uzsuvtaminoti JSC）/ 世界银行（锡尔河州）",
+      "en": "Uzsuvtaminoti JSC / World Bank (Syrdarya Region)"
+    },
+    "value": {
+      "ar": "~800 kWp (8 مواقع؛ رسوم مستندات المناقصة 150 دولار)",
+      "zh": "约 800 kWp（覆盖 8 座水务站场；标书费 150 美元）",
+      "en": "~800 kWp across 8 facilities (RFP fee $150)"
+    },
+    "timeline": {
+      "ar": "2027-01-04 (الساعة 16:00 بتوقيت طشقند)",
+      "zh": "2027-01-04（塔什干时间 16:00 截标）",
+      "en": "2027-01-04 (16:00 Tashkent time)"
+    },
+    "contact": {
+      "ar": "Uzsuvtaminoti WB PMU (wasis@uzsuv.uz / +998 55 503-12-55 ext. 278)",
+      "zh": "Uzsuvtaminoti 世行项目办 (wasis@uzsuv.uz / +998 55 503-12-55 转 278)",
+      "en": "Uzsuvtaminoti WB PMU (wasis@uzsuv.uz / +998 55 503-12-55 ext. 278)"
+    },
+    "id": "PRJ-157"
+  },
+  {
+    "id": "PRJ-158",
     "country_code": "UZ",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -5774,9 +6294,9 @@
       "en": "New Tashkent International Airport"
     },
     "summary": {
-      "ar": "حصلت شركة Larsen & Toubro (L&T) على إشعار محدود بالبدء (LNTP) في أكتوبر 2026 لأعمال صالة الركاب (الإنشاء الكامل 2027–2030)، بينما لا تزال حزم الأسقف المعدنية واسعة البحور والواجهات الزجاجية وBIPV وحظائر الصيانة والشحن مفتوحة للتعاقد الفرعي. يمتد المطار على 1,310 هكتارات بطاقة 20 مليون مسافر سنوياً وصالة بمساحة 208,000 م².",
-      "zh": "处于初步设计与前期采购阶段：Larsen & Toubro（L&T）已于2026年10月获得航站楼工程有限开工通知（LNTP），全面施工期为2027–2030年。机场占地1,310公顷（一期年吞吐量2,000万人次、航站楼208,000平方米），大跨度金属屋面、玻璃幕墙、BIPV及维修/货运机库标段仍面向分包与供货开放。",
-      "en": "Larsen & Toubro (L&T) received a Limited Notice to Proceed (LNTP) in Oct 2026 for terminal works ahead of full 2027–2030 construction, while long-span metal roofing, glazed facades, BIPV, and MRO/cargo hangar packages remain open for subcontracting. The 1,310-ha Phase 1 PPP airport targets 20M passengers/yr with a 208,000 m² terminal."
+      "ar": "مشروع مطار أخضر رئيسي على مساحة 1,300 هكتار في أورتا تشيرتشيك ضمن شراكة PPP لمدة 35 عاماً يقودها تحالف Vision Invest (45%) وSojitz (30%) ومطار إنتشون IIAC (15%) ومطارات أوزبكستان (10%) باستثمار 2.5–3 مليارات دولار ومستهدف إطلاق 2030، مع بدء حزم EPC وسلاسل التوريد للأسقف المعدنية طويلة البحور والواجهات خلال 2026–2027.",
+      "zh": "占地约 1,300 公顷、采用 35 年 PPP 特许经营的新建大型枢纽机场，由沙特 Vision Invest（45%）、日本双日 Sojitz（30%）、韩国仁川机场 IIAC（15%）及乌兹别克斯坦机场公司（10%）联合投资 25–30 亿美元开发，目标 2030 年投运；2026–2027 年全面推进 EPC 总包及航站楼大跨度金属屋面、幕墙及机电分包采购。",
+      "en": "Flagship 1,300-ha greenfield airport under a 35-year $2.5B–$3.0B PPP led by Vision Invest (45%), Sojitz (30%), Incheon IIAC (15%), and Uzbekistan Airports (10%), targeting 2030 launch with major EPC and long-span terminal roof/facade procurement rolling out across 2026–2027."
     },
     "authority": {
       "ar": "تحالف Vision Invest (45%) / Sojitz (30%) / Incheon IIAC (15%) / Uzbekistan Airports (10%) | مقاول EPC (LNTP): L&T — طشقند",
@@ -5800,7 +6320,7 @@
     }
   },
   {
-    "id": "PRJ-146",
+    "id": "PRJ-159",
     "country_code": "UZ",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -5840,47 +6360,7 @@
     }
   },
   {
-    "id": "PRJ-147",
-    "country_code": "UZ",
-    "category_code": "CAT_AVIATION",
-    "track": "MEGA_PROJECT",
-    "scale": "LARGE",
-    "ref": "UZB-MEGA-AV-03",
-    "closing_date": null,
-    "url": "https://president.uz/en/lists/view/8096",
-    "title": {
-      "ar": "تحديث مطار أورغنتش الدولي وإنشاء صالتي الركاب والشحن الجوي (PPP)",
-      "zh": "乌尔根奇国际机场现代化改造及客货运航站楼新建项目（PPP）",
-      "en": "Urgench International Airport Modernization & Passenger/Cargo Terminals (PPP)"
-    },
-    "summary": {
-      "ar": "قيد التنفيذ ضمن امتياز BOT لمدة 22 عاماً بقيادة مطار إنتشون الكوري (IIAC)، حيث انطلقت أعمال الأساسات العميقة في 2026 بعد تشغيل صالة وصول مؤقتة وتستمر فرص التعاقد الفرعي حتى 2028. يخدم المشروع إقليم خوارزم عبر بناء صالة ركاب حديثة ومحطة شحن جوي بهياكل فولاذية واسعة البحور وأنظمة تغليف معدنية وزجاجية.",
-      "zh": "在韩国仁川国际机场公司（IIAC）主导的22年BOT特许经营权下稳步实施，临时金属结构到达厅投运后已于2026年启动深基础施工（2026–2028年）。工程为花拉子模州新建现代化客运与航空货运航站楼，大跨度钢结构、金属屋面及玻璃幕墙围护标段持续开放分包。",
-      "en": "Underway within a 22-year BOT concession led by Incheon (IIAC), with deep foundations started in 2026 after a temporary arrival hall opened and subcontracting continuing through 2028. The Khorezm modernization builds new passenger and air cargo terminals requiring long-span steel structures and metal/glazed building envelopes."
-    },
-    "authority": {
-      "ar": "مؤسسة مطار إنتشون الدولي (IIAC) / ICN-Urgench Airport Services وUzbekistan Airports — أورغنتش (خوارزم)",
-      "zh": "仁川国际机场公司（IIAC）/ ICN-乌尔根奇机场服务公司及乌兹别克斯坦机场公司（花拉子模州乌尔根奇）",
-      "en": "Incheon International Airport Corporation (IIAC) / ICN-Urgench Airport Services & Uzbekistan Airports (Urgench (Khorezm))"
-    },
-    "value": {
-      "ar": "مشروع تحديث BOT بملايين الدولارات (امتياز 22 عاماً)",
-      "zh": "数千万至数亿美元级BOT现代化改造（22年特许经营权）",
-      "en": "Multi-million USD BOT Modernization (22-year concession)"
-    },
-    "timeline": {
-      "ar": "مرحلة الإنشاء 2026–2028",
-      "zh": "建设期：2026–2028年",
-      "en": "Construction Phase 2026–2028"
-    },
-    "contact": {
-      "ar": "ICN-Urgench Airport Services / IIAC / مديرية الشراكة PPP في Uzbekistan Airports (uzairports.com/tender)",
-      "zh": "ICN-Urgench Airport Services / 仁川机场IIAC / 乌兹别克斯坦机场公司PPP司（uzairports.com/tender）",
-      "en": "ICN-Urgench Airport Services / Incheon IIAC / Uzbekistan Airports PPP Directorate (uzairports.com/tender)"
-    }
-  },
-  {
-    "id": "PRJ-148",
+    "id": "PRJ-160",
     "country_code": "UZ",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -5920,7 +6400,7 @@
     }
   },
   {
-    "id": "PRJ-149",
+    "id": "PRJ-161",
     "country_code": "UZ",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -5960,7 +6440,7 @@
     }
   },
   {
-    "id": "PRJ-150",
+    "id": "PRJ-162",
     "country_code": "UZ",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
@@ -6000,47 +6480,7 @@
     }
   },
   {
-    "id": "PRJ-151",
-    "country_code": "UZ",
-    "category_code": "CAT_RAIL",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "UZB-MEGA-RL-02",
-    "closing_date": null,
-    "url": "https://www.uzdaily.uz/en/andijan-region-signs-three-agreements-with-chinas-camce/",
-    "title": {
-      "ar": "سكة حديد الصين–قيرغيزستان–أوزبكستان (محطات الشحن ومستودعات الصيانة اللوجستية)",
-      "zh": "中吉乌铁路（货运枢纽及物流检修仓储基地）",
-      "en": "China–Kyrgyzstan–Uzbekistan Railway (Freight Hubs & Logistics Maintenance Depots)"
-    },
-    "summary": {
-      "ar": "أعمال الأنفاق والجسور قيد التنفيذ في 2026 مع تسارع عقود مد المسار وإنشاء محطات التحويل والمستودعات اللوجستية والمباني التشغيلية اعتباراً من مارس 2027 حتى 2030–2031. يشمل الممر الممتد نحو أنديجان مرافق شحن ومستودعات ومجمعات صيانة قاطرات وعربات بهياكل فولاذية وأسقف معدنية.",
-      "zh": "隧道与桥梁工程已于2026年施工，铺轨及换装站、物流仓库、堆场和运营建筑合同将自2027年3月起加速释放（目标2030–2031年完工）。延伸至安集延的战略铁路走廊涵盖货运枢纽、物流仓储及机车车辆检修库，适合大跨度钢结构与金属屋面分包。",
-      "en": "Tunnel and bridge works are underway in 2026, with track-laying, transshipment hubs, logistics depots, and operational buildings accelerating from March 2027 toward 2030–2031 completion. Extending to Andijan, the corridor encompasses freight terminals, warehouses, and rolling-stock maintenance complexes requiring steel structures and metal roofing."
-    },
-    "authority": {
-      "ar": "شركة مشروع سكة حديد CKU / السكك الحديدية الأوزبكية (UTY) — محور أنديجان",
-      "zh": "中吉乌铁路项目公司 / 乌兹别克斯坦国家铁路公司（UTY）——安集延走廊（乌方枢纽连接线）",
-      "en": "CKU Railway Project Company / O'zbekiston Temir Yo'llari (UTY) (Andijan Corridor (Uzbekistan Terminal Link))"
-    },
-    "value": {
-      "ar": "ممر دولي بمليارات الدولارات",
-      "zh": "数十亿美元级国际铁路走廊",
-      "en": "Multi-billion USD International Corridor"
-    },
-    "timeline": {
-      "ar": "تسارع أعمال المسار والمحطات مارس 2027؛ الإنجاز المستهدف 2030–2031",
-      "zh": "2027年3月铺轨与枢纽工程提速；目标竣工2030–2031年",
-      "en": "Track & Hub Ramp-up March 2027; Target Completion 2030–2031"
-    },
-    "contact": {
-      "ar": "السكك الحديدية الأوزبكية (UTY) / شركة مشروع سكة حديد CKU (railway.uz)",
-      "zh": "乌兹别克斯坦国家铁路公司 / 中吉乌铁路项目公司（railway.uz）",
-      "en": "O'zbekiston Temir Yo'llari / CKU Railway Project Company (railway.uz)"
-    }
-  },
-  {
-    "id": "PRJ-152",
+    "id": "PRJ-163",
     "country_code": "UZ",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -6080,7 +6520,7 @@
     }
   },
   {
-    "id": "PRJ-153",
+    "id": "PRJ-164",
     "country_code": "UZ",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -6120,7 +6560,7 @@
     }
   },
   {
-    "id": "PRJ-154",
+    "id": "PRJ-165",
     "country_code": "UZ",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -6160,7 +6600,7 @@
     }
   },
   {
-    "id": "PRJ-155",
+    "id": "PRJ-166",
     "country_code": "UZ",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -6200,7 +6640,7 @@
     }
   },
   {
-    "id": "PRJ-156",
+    "id": "PRJ-167",
     "country_code": "UZ",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -6240,7 +6680,7 @@
     }
   },
   {
-    "id": "PRJ-157",
+    "id": "PRJ-168",
     "country_code": "UZ",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -6280,7 +6720,7 @@
     }
   },
   {
-    "id": "PRJ-158",
+    "id": "PRJ-169",
     "country_code": "UZ",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -6320,47 +6760,7 @@
     }
   },
   {
-    "id": "PRJ-159",
-    "country_code": "UZ",
-    "category_code": "CAT_STADIUM",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "UZ-YT-STADIUM-2027",
-    "closing_date": null,
-    "url": "https://president.uz/en/lists/view/9908",
-    "title": {
-      "ar": "ملعب طشقند الجديدة (Yangi Toshkent Arena - 55,000 مقعد + 10 ميجاواط شمسية)",
-      "zh": "新塔什干体育场（Yangi Toshkent Arena — 5.5万座 + 10 MW光伏）",
-      "en": "New Tashkent Stadium (Yangi Toshkent Arena - 55,000 Seats + 10 MW Solar)"
-    },
-    "summary": {
-      "ar": "قيد الإنشاء عبر Koç Construction حيث اكتملت الهياكل الخرسانية في 2026 وتتواصل أعمال المدرجات والسقف المعدني والمنظومة الشمسية استعداداً لعام 2027. يمتد الملعب المكون من 6 طوابق على 21.5 هكتاراً بسقف مغطى بالكامل و3 ملاعب تدريب ومحطة شمسية 10 ميجاواط لكأس العالم للشباب FIFA U-20، ما يتيح فرصاً للتسقيف المعدني والواجهات وBIPV.",
-      "zh": "由土耳其Koç Construction承建，2026年已完成混凝土主体结构，看台、金属屋面及光伏系统正全面施工以迎接2027年投用。该6层体育场占地21.5公顷，配备全覆盖看台屋顶、3片训练场及10 MW光伏电站以承办2027年FIFA U-20世界杯，直接匹配金属屋面、幕墙及BIPV标段。",
-      "en": "Under construction by Koç Construction with concrete frames completed in 2026 and stands, metal roofing, and solar systems advancing for 2027. Spanning 21.5 ha across six levels with a fully covered bowl, three training pitches, and a 10 MW solar plant for the 2027 FIFA U-20 World Cup, it offers direct fit for metal roofing, facades, and BIPV."
-    },
-    "authority": {
-      "ar": "مديرية إنشاء مدينة طشقند الجديدة | المقاول: Koç Construction (تركيا) — طشقند الجديدة",
-      "zh": "新塔什干建设管理局 | 承包商：Koç Construction（土耳其）——新塔什干",
-      "en": "Directorate for Construction of New Tashkent | Contractor: Koç Construction (Turkey) (New Tashkent)"
-    },
-    "value": {
-      "ar": "نحو 100 مليون دولار أمريكي",
-      "zh": "约1亿美元",
-      "en": "~$100 Million"
-    },
-    "timeline": {
-      "ar": "نوفمبر 2025 – 2027 (كأس العالم للشباب FIFA U-20)",
-      "zh": "2025年11月 – 2027年（FIFA U-20世界杯）",
-      "en": "Nov 2025 – 2027 (FIFA U-20 World Cup)"
-    },
-    "contact": {
-      "ar": "مديرية إنشاء مدينة طشقند الجديدة / Koç Construction (president.uz)",
-      "zh": "新塔什干建设管理局 / Koç Construction（president.uz）",
-      "en": "Directorate for Construction of New Tashkent / Koç Construction (president.uz)"
-    }
-  },
-  {
-    "id": "PRJ-160",
+    "id": "PRJ-170",
     "country_code": "UZ",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -6400,7 +6800,7 @@
     }
   },
   {
-    "id": "PRJ-161",
+    "id": "PRJ-171",
     "country_code": "UZ",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -6414,9 +6814,9 @@
       "en": "China–Kyrgyzstan–Uzbekistan (CKU) Railway (Andijan Corridor)"
     },
     "summary": {
-      "ar": "قيد الإنشاء الفعلي بنسبة إنجاز ~22% حتى نهاية 2026، بينما تستمر حزم المحطات والمستودعات اللوجستية في الطرف الأوزبكي حتى 2031. يمتد الخط الاستراتيجي بطول ~530 كم من كاشغر عبر قيرغيزستان إلى أنديجان، ما يتطلب محطات ركاب ومستودعات شحن وهناجر صيانة بهياكل وأسقف معدنية.",
-      "zh": "正处于实质性施工阶段（截至2026年底完成度约22%），乌兹别克斯坦境内的车站与物流仓储标段将延续至2031年。全长约530公里的战略铁路自喀什经吉尔吉斯斯坦通往费尔干纳盆地的安集延，后续需配套建设客运站、货运仓库及检修机库。",
-      "en": "Under active construction (~22% complete by end-2026), with Uzbek-side station and logistics depot packages continuing through 2031. The ~530 km strategic corridor from Kashgar via Kyrgyzstan to Andijan in the Fergana Valley will require passenger stations, freight warehouses, and maintenance hangars."
+      "ar": "خط السكك الحديدية الاستراتيجي الصين–قيرغيزستان–أوزبكستان (~530 كم من كاشغر إلى أنديجان؛ إنجاز ~22% بحلول نهاية 2026) مع بدء تسارع مد السكة ومحاور إعادة الشحن ومستودعات الصيانة ومباني التشغيل من مارس 2027 حتى 2031.",
+      "zh": "中吉乌（CKU）跨境铁路战略走廊（全长约 530 公里由喀什经吉尔吉斯斯坦至安集延，截至 2026 年底完工约 22%），自 2027 年 3 月起加快铺轨及乌方境内换装站、物流仓库与机车维修库建设至 2031 年。",
+      "en": "Active ~530 km strategic China–Kyrgyzstan–Uzbekistan corridor from Kashgar to Andijan (~22% complete end-2026), with track-laying, transshipment hubs, stations, and maintenance hangars accelerating from March 2027 through 2031."
     },
     "authority": {
       "ar": "شركة سكة حديد CKU / السكك الحديدية الأوزبكية (UTY) — أنديجان",
@@ -6440,7 +6840,7 @@
     }
   },
   {
-    "id": "PRJ-162",
+    "id": "PRJ-172",
     "country_code": "UZ",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -6480,7 +6880,7 @@
     }
   },
   {
-    "id": "PRJ-163",
+    "id": "PRJ-173",
     "country_code": "UZ",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -6520,7 +6920,7 @@
     }
   },
   {
-    "id": "PRJ-164",
+    "id": "PRJ-174",
     "country_code": "UZ",
     "category_code": "CAT_BIPV",
     "track": "MEGA_PROJECT",
@@ -6560,7 +6960,7 @@
     }
   },
   {
-    "id": "PRJ-165",
+    "id": "PRJ-175",
     "country_code": "UZ",
     "category_code": "CAT_SOIL",
     "track": "MEGA_PROJECT",
@@ -6600,7 +7000,47 @@
     }
   },
   {
-    "id": "PRJ-166",
+    "country_code": "UZ",
+    "category_code": "CAT_MICROGRID",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "EBRD-SAZAGAN-GUZAR-BESS",
+    "closing_date": null,
+    "url": "https://taiyangnews.info/business/ebrd-funding-for-acwa-power-solar-storage-in-uzbekistan",
+    "title": {
+      "ar": "محفظة سزاغان (1 جيجاواط PV + 1,336 MWh BESS) وغوزار (300 MW PV + 75 MWh BESS) بتمويل EBRD",
+      "zh": "乌兹别克斯坦萨扎甘（1 GW 光伏 + 1,336 MWh 储能）及古扎尔光储项目群（EBRD 融资）",
+      "en": "Sazagan 1 & 2 (1 GW Solar PV + 1,336 MWh BESS) & Guzar (300 MW Solar + 75 MWh BESS) Portfolio"
+    },
+    "summary": {
+      "ar": "أكبر محفظة طاقة شمسية وتخزين بطاريات في آسيا الوسطى بتمويل البنك الأوروبي لإعادة الإعمار والتنمية (EBRD): محطتا Sazagan 1 & 2 (500 MW شمسية + 668 MWh BESS لكل منهما بتحالف ACWA Power وSumitomo في سمرقند وبخارى؛ تشغيل مستهدف 2027) إلى جانب محطة Guzar (300 MW PV + 75 MWh BESS من Masdar في قشقداريا).",
+      "zh": "欧洲复兴开发银行（EBRD）提供融资的中亚最大风光储工程群：包括萨扎甘 1、2 期（撒马尔罕与布哈拉各 500 MW 光伏 + 668 MWh 储能，ACWA Power 与住友商事联合投资，目标 2027 年投运）及马斯达尔古扎尔 300 MW 光伏 + 75 MWh 储能项目。",
+      "en": "Central Asia's largest EBRD-backed solar+storage buildout: ACWA Power / Sumitomo's Sazagan 1 & 2 (1 GW PV + 1,336 MWh BESS in Samarkand & Bukhara, targeting 2027 COD) alongside Masdar's Guzar 300 MW PV + 75 MWh BESS in Kashkadarya."
+    },
+    "authority": {
+      "ar": "ACWA Power / Sumitomo / Masdar / البنك الأوروبي لإعادة الإعمار والتنمية (EBRD)",
+      "zh": "ACWA Power / 住友商事 / 马斯达尔 / 欧洲复兴开发银行（EBRD）",
+      "en": "ACWA Power / Sumitomo / Masdar / EBRD"
+    },
+    "value": {
+      "ar": "مليارات الدولارات (1.3 GW شمسية + 1.41 GWh BESS)",
+      "zh": "十亿美元级光储基地（合计 1.3 GW 光伏 + 1.41 GWh 储能）",
+      "en": "Multi-hundred million to $1B+ (1.3 GW PV + 1.41 GWh BESS)"
+    },
+    "timeline": {
+      "ar": "2026–2027 التنفيذ والربط الشبكي",
+      "zh": "2026–2027 年工程实施与并网投运",
+      "en": "2026–2027 Construction & Grid Commissioning"
+    },
+    "contact": {
+      "ar": "بوابة مشتريات EBRD (ECEPP) / مطوّرو المشاريع",
+      "zh": "EBRD 电子采购门户（ECEPP）/ 项目开发联合体",
+      "en": "EBRD ECEPP Portal / Project Sponsors"
+    },
+    "id": "PRJ-176"
+  },
+  {
+    "id": "PRJ-177",
     "country_code": "BY",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -6640,7 +7080,7 @@
     }
   },
   {
-    "id": "PRJ-167",
+    "id": "PRJ-178",
     "country_code": "BY",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -6680,7 +7120,7 @@
     }
   },
   {
-    "id": "PRJ-168",
+    "id": "PRJ-179",
     "country_code": "BY",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -6720,7 +7160,7 @@
     }
   },
   {
-    "id": "PRJ-169",
+    "id": "PRJ-180",
     "country_code": "BY",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -6760,7 +7200,7 @@
     }
   },
   {
-    "id": "PRJ-170",
+    "id": "PRJ-181",
     "country_code": "BY",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -6800,47 +7240,7 @@
     }
   },
   {
-    "id": "PRJ-171",
-    "country_code": "BY",
-    "category_code": "CAT_AVIATION",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "BY-MEGA-MSQ-AEROCITY-2026-2030",
-    "closing_date": null,
-    "url": "https://belta.by/president/view/lukashenko-trebuet-razvivat-natsionalnyj-aeroport-minsk-s-uchetom-perspektivy-581782-2023/",
-    "title": {
-      "ar": "مطار مينسك الدولي (MSQ) — المخطط المستقبلي «AeroCity» والصالة الثانية وتوسعة حظائر الصيانة (407 Technics)",
-      "zh": "明斯克国际机场（MSQ）——“AeroCity”总体规划、二号航站楼及维修机库扩建项目（407 Technics）",
-      "en": "Minsk National Airport (MSQ) — AeroCity Master Plan, Terminal 2 & MRO Hangar Expansion (407 Technics)"
-    },
-    "summary": {
-      "ar": "مخطط تطوير الصالة الثانية للركاب (المستهدفة لاستيعاب 5 ملايين راكب بحلول 2027)، ومركز النقل واللوجستيات الجوية (TLC)، وحظائر صيانة الطائرات في مصنع 407 (18,000 م² حالياً قابلة للتوسع). المشروع في مرحلة التخطيط الاستراتيجي والمعماري مع تأجيل التنفيذ الفوري للصالة الثانية عن فترة 2026–2028 نحو أفق 2030، ما يتيح مستقبلاً حزم الأسقف المعدنية واسعة البحور والواجهات الزجاجية.",
-      "zh": "项目规划建设与现有航站楼相连的二号客运航站楼（目标到2027年恢复500万人次客流量）、航空物流中心（TLC）以及407号民航工厂飞机维修机库（现有18,000平方米并具扩建空间）。目前处于战略与建筑规划阶段（二号航站楼在2026–2028年暂缓即期建设以优先推进既有设施升级与铁路接驳，整体实施期延展至2030年），后续涵盖大跨度金属屋面及玻璃幕墙工程包。",
-      "en": "Master plan covering Terminal 2 (targeting 5 million passengers by 2027), an Air Cargo Logistics Center (TLC), and MRO hangars at Civil Aviation Plant No. 407 (18,000 m² expandable). Currently in strategic and architectural planning—with Terminal 2 deferred past 2026–2028 toward a 2030 horizon—providing future long-span metal roofing and glazed façade packages."
-    },
-    "authority": {
-      "ar": "مؤسسة مطار مينسك الوطني (RUE National Airport Minsk) ومصنع مينسك للطيران المدني رقم 407 (OJSC Plant No. 407) — مينسك (Minsk)",
-      "zh": "明斯克国家机场共和国单一制企业（RUE National Airport Minsk）及明斯克第407民航工厂股份公司（OJSC Minsk Civil Aviation Plant No. 407）（明斯克）",
-      "en": "RUE National Airport Minsk & OJSC Minsk Civil Aviation Plant No. 407 (Minsk)"
-    },
-    "value": {
-      "ar": "غير معلن (مخطط استراتيجي بمئات الملايين حتى 2030)",
-      "zh": "未披露（至2030年数亿美元级战略规划项目）",
-      "en": "Undisclosed (multi-hundred-million strategic master plan through 2030)"
-    },
-    "timeline": {
-      "ar": "2027–2030 (أفق مخطط AeroCity)",
-      "zh": "2027–2030年（AeroCity 规划周期）",
-      "en": "2027–2030 (AeroCity master plan horizon)"
-    },
-    "contact": {
-      "ar": "RUE National Airport Minsk | https://airport.by/ | OJSC Plant 407 | https://avia407.by/",
-      "zh": "RUE National Airport Minsk | https://airport.by/ | OJSC Plant 407 | https://avia407.by/",
-      "en": "RUE National Airport Minsk | https://airport.by/ | OJSC Plant 407 | https://avia407.by/"
-    }
-  },
-  {
-    "id": "PRJ-172",
+    "id": "PRJ-182",
     "country_code": "BY",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -6880,87 +7280,7 @@
     }
   },
   {
-    "id": "PRJ-173",
-    "country_code": "BY",
-    "category_code": "CAT_INDUSTRIAL",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "BY-BELGEE-STAMP-2026",
-    "closing_date": null,
-    "url": "https://belgee.by/news/na-zavode-beldzhi-nachali-stroit-shtampovochnyj-ceh-dlya-vypuska-vneshnih-krupnogabaritnyh-elementov-kuzova",
-    "title": {
-      "ar": "توسعة مصنع BelGee للسيارات (ورشة الكبس الآلي الجديدة وتوسعة عنبر اللحام)",
-      "zh": "BelGee 汽车厂扩建项目（新建全自动冲压车间及焊接车间扩建）",
-      "en": "BelGee Automotive Plant Expansion (New Automated Stamping Shop & Welding Bay Extension)"
-    },
-    "summary": {
-      "ar": "إنشاء ورشة كبس آلي جديدة وتوسعة عنبر اللحام لرفع الطاقة الإنتاجية إلى نحو 120,000 مركبة سنوياً. انطلقت أعمال البناء النشطة خلال 2026 وتستمر حتى 2027، ما يستدعي توريد الهياكل الفولاذية الثقيلة وأنظمة التغليف المعدني الصناعي.",
-      "zh": "新建全自动冲压车间并扩建焊接车间，将年产能提升至约120,000辆汽车。主体施工已于2026年全面展开并持续至2027年，对重型钢结构及工业厂房金属围护系统需求明确。",
-      "en": "Construction of a new automated stamping shop and expanded welding bay to boost annual output to ~120,000 vehicles. Active construction is underway from 2026 through 2027, requiring heavy steel structures and industrial building envelope systems."
-    },
-    "authority": {
-      "ar": "شركة SZAO BelGee (СЗАО «БЕЛДЖИ») — جودينو / بوريسوف، مقاطعة مينسك",
-      "zh": "SZAO BelGee（СЗАО «БЕЛДЖИ»，明斯克州若季诺/鲍里索夫）",
-      "en": "SZAO BelGee (СЗАО «БЕЛДЖИ») (Zhodino / Borisov, Minsk Region)"
-    },
-    "value": {
-      "ar": "غير معلن",
-      "zh": "未披露",
-      "en": "Undisclosed"
-    },
-    "timeline": {
-      "ar": "2026 – 2027",
-      "zh": "2026 – 2027年",
-      "en": "2026 – 2027"
-    },
-    "contact": {
-      "ar": "https://reform.news/ (المالك: SZAO BelGee)",
-      "zh": "https://reform.news/（业主：SZAO BelGee）",
-      "en": "https://reform.news/ (Owner: SZAO BelGee)"
-    }
-  },
-  {
-    "id": "PRJ-174",
-    "country_code": "BY",
-    "category_code": "CAT_INDUSTRIAL",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "BY-GRODNOAZOT-2026",
-    "closing_date": null,
-    "url": "https://reform.news/en/hrodna-azot-builds-ammonium-nitrate-production-facility/",
-    "title": {
-      "ar": "إنشاء مجمع نترات الأمونيوم الجديد (1,500 طن/يوم) وإعادة تأهيل وحدة الأمونيا-4 في غرودنو أزوت",
-      "zh": "格罗德诺氮肥厂（Grodno Azot）新建硝酸铵综合体（1,500吨/日）及合成氨-4装置改造项目",
-      "en": "Grodno Azot New Ammonium Nitrate Complex (1,500 t/day) & Ammonia-4 Modernization"
-    },
-    "summary": {
-      "ar": "إنشاء مجمع تكنولوجي لإنتاج نترات الأمونيوم بطاقة 1,500 طن/يوم وإعادة تأهيل وحدة الأمونيا-4 لتبلغ 2,100 طن/يوم، شاملاً المنشآت الصناعية والتغليف المقاوم للتآكل الكيميائي. أعمال البناء والتركيب قيد التنفيذ مع استهداف إنجاز مجمع نترات الأمونيوم في 2028 ومراحل الأمونيا-4 حتى 2030.",
-      "zh": "新建日产1,500吨硝酸铵工艺综合体并改造合成氨-4装置至日产2,100吨，涵盖工业厂房及耐化学腐蚀围护结构。土建与安装工程正在推进中，硝酸铵综合体计划2028年完工，合成氨-4各阶段改造延续至2030年。",
-      "en": "Construction of a 1,500 t/day ammonium nitrate complex and rehabilitation of the Ammonia-4 unit to 2,100 t/day, including industrial facilities and chemical-corrosion-resistant cladding. Construction and installation are underway, targeting ammonium nitrate completion in 2028 and Ammonia-4 phases through 2030."
-    },
-    "authority": {
-      "ar": "شركة OAO Grodno Azot (ОАО «Гродно Азот»)",
-      "zh": "格罗德诺氮肥股份公司（OAO Grodno Azot / ОАО «Гродно Азот»）",
-      "en": "OAO Grodno Azot (ОАО «Гродно Азот»)"
-    },
-    "value": {
-      "ar": "غير معلن (مجمع بتروكيماوي استراتيجي)",
-      "zh": "未披露（战略级石化综合体）",
-      "en": "Undisclosed (strategic petrochemical complex)"
-    },
-    "timeline": {
-      "ar": "2026 – 2028 / 2030",
-      "zh": "2026 – 2028 / 2030年",
-      "en": "2026 – 2028 / 2030"
-    },
-    "contact": {
-      "ar": "https://government.by/ (المالك: ОАО «Гродно Азот»)",
-      "zh": "https://government.by/（业主：ОАО «Гродно Азот»）",
-      "en": "https://government.by/ (Owner: ОАО «Гродно Азот»)"
-    }
-  },
-  {
-    "id": "PRJ-175",
+    "id": "PRJ-183",
     "country_code": "BY",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -7000,7 +7320,7 @@
     }
   },
   {
-    "id": "PRJ-176",
+    "id": "PRJ-184",
     "country_code": "BY",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -7040,7 +7360,7 @@
     }
   },
   {
-    "id": "PRJ-177",
+    "id": "PRJ-185",
     "country_code": "BY",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -7080,7 +7400,7 @@
     }
   },
   {
-    "id": "PRJ-178",
+    "id": "PRJ-186",
     "country_code": "BY",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -7120,7 +7440,7 @@
     }
   },
   {
-    "id": "PRJ-179",
+    "id": "PRJ-187",
     "country_code": "BY",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -7160,7 +7480,7 @@
     }
   },
   {
-    "id": "PRJ-180",
+    "id": "PRJ-188",
     "country_code": "BY",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -7169,14 +7489,14 @@
     "closing_date": null,
     "url": "https://belta.by/society/view/kak-prohodit-rekonstruktsija-podjezdnoj-estakady-v-natsionalnom-aeroportu-minsk-rasskazali-v-mintranse-813575-2026/",
     "title": {
-      "ar": "تأهيل الجسر العلوي وواجهات مطار مينسك الوطني والتطوير طويل الأمد للمحطة الثانية والمنطقة المحيطة",
-      "zh": "明斯克国家机场高架桥与外立面改造及二号航站楼和周边区域远期开发项目",
-      "en": "Minsk National Airport Overpass & Façade Rehabilitation and Terminal 2 / Surrounding Zone Development"
+      "ar": "تحديث مطار مينسك الدولي (MSQ) — إعادة تأهيل الجسر والواجهات ومخطط AeroCity والصالة 2 وهناجر 407",
+      "zh": "明斯克国家机场（MSQ）综合改造 — 航站楼外立面与高架桥修缮、T2 航站楼及 407 机库扩建",
+      "en": "Minsk National Airport (MSQ) — Overpass & Façade Rehab, Terminal 2 AeroCity & MRO Hangar Expansion"
     },
     "summary": {
-      "ar": "إعادة تأهيل شاملة للجسر العلوي لمبنى المطار وتجديد الواجهات وأنظمة الصرف والإضاءة والتكسية، إلى جانب التخطيط التفصيلي للمنطقة المحيطة (فنادق ومراكز لوجستية ومعارض) والمخطط المستقبلي لمبنى الركاب الثاني. انطلقت أعمال تأهيل الجسر والواجهات في أكتوبر 2026 بينما تخضع المحطة الثانية والمناطق التجارية للتخطيط التفصيلي.",
-      "zh": "对机场航站楼高架桥进行全面修缮，更新外立面、排水、照明及幕墙包覆系统，同时推进周边区域（酒店、物流中心、会展）详细规划及二号航站楼远期规划。高架桥与外立面改造已于2026年10月启动，二号航站楼及商业物流片区正处于详细规划阶段。",
-      "en": "Comprehensive rehabilitation of the terminal overpass, façade renewal, drainage, lighting, and cladding, alongside detailed planning for surrounding hotels, logistics, exhibitions, and a future Terminal 2. Overpass and façade rehabilitation began in October 2026, while Terminal 2 and commercial zones remain in detailed planning."
+      "ar": "بدأت في أكتوبر 2026 أعمال تأهيل الجسر العلوي وتجديد واجهات وتكسيات الصالة الرئيسية في مطار مينسك الوطني، بالتوازي مع التخطيط التفصيلي لمخطط AeroCity (الصالة 2 والمركز اللوجستي للشحن وهناجر صيانة مصنع الطيران 407 القابلة للتوسعة على مساحة 18,000+ م²) بأفق 2027–2030.",
+      "zh": "2026 年 10 月已启动明斯克国家机场航站楼高架引桥与建筑外立面/屋面围护修缮，同步推进 AeroCity 总体规划（涵盖未来 T2 航站楼、航空货运中心 TLC 及 407 航空修理厂 18,000+ ㎡ 可扩建 MRO 机库），规划期延续至 2030 年。",
+      "en": "Rehabilitation of the terminal overpass, façade cladding, and drainage/lighting began in Oct 2026 alongside detailed AeroCity planning for future Terminal 2, Cargo Logistics Center (TLC), and Plant No. 407 MRO hangars (18,000+ m²) toward a 2027–2030 horizon."
     },
     "authority": {
       "ar": "مؤسسة مطار مينسك الوطني (RUE National Airport Minsk)",
@@ -7200,7 +7520,7 @@
     }
   },
   {
-    "id": "PRJ-181",
+    "id": "PRJ-189",
     "country_code": "BY",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
@@ -7240,7 +7560,7 @@
     }
   },
   {
-    "id": "PRJ-182",
+    "id": "PRJ-190",
     "country_code": "BY",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -7280,7 +7600,7 @@
     }
   },
   {
-    "id": "PRJ-183",
+    "id": "PRJ-191",
     "country_code": "BY",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -7320,7 +7640,7 @@
     }
   },
   {
-    "id": "PRJ-184",
+    "id": "PRJ-192",
     "country_code": "BY",
     "category_code": "CAT_BIPV",
     "track": "MEGA_PROJECT",
@@ -7360,7 +7680,7 @@
     }
   },
   {
-    "id": "PRJ-185",
+    "id": "PRJ-193",
     "country_code": "BY",
     "category_code": "CAT_NOISE",
     "track": "MEGA_PROJECT",
@@ -7400,23 +7720,63 @@
     }
   },
   {
-    "id": "PRJ-186",
+    "country_code": "BY",
+    "category_code": "CAT_RAIL",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "BZD-MINSK-AIRPORT-RAIL-2028",
+    "closing_date": null,
+    "url": "https://reform.news/en/belarusian-railway-to-adjust-train-schedule-due-to-construction-of-airport-rail-line/",
+    "title": {
+      "ar": "خط سكة حديد الركاب: مينسك — مجمع الحجر العظيم — مطار مينسك الدولي (41.8 كم)",
+      "zh": "明斯克—中白“巨石”工业园—明斯克国家机场客运铁路线（41.8 公里）",
+      "en": "Minsk–Great Stone–Minsk National Airport Passenger Railway Line (41.8 km)"
+    },
+    "summary": {
+      "ar": "خط ركاب نشط قيد الإنشاء بواسطة السكك الحديدية البيلاروسية (بدأ سبتمبر 2025 ومستهدف اكتماله في أغسطس 2028 بزمن رحلة أقل من 30 دقيقة) يربط محطة مينسك بمدينة هورادزيشا ومجمع الحجر العظيم الصناعي ومطار مينسك الوطني، متضمناً محطات ومظلات وأعمال شبكات اتصال وأتمتة على امتداد 2026–2028.",
+      "zh": "白俄罗斯铁路正在全面建设的 41.8 公里快速客运铁路（2025年9月动工，预计 2028 年 8 月竣工，全程不足 30 分钟），串联明斯克客运站、戈罗季谢、“巨石”中白工业园与明斯克国家机场，2026–2028 年持续推进站房、接触网及自动化配套采购。",
+      "en": "Active 41.8 km passenger rail link under construction by Belarusian Railway (started Sep 2025; completion Aug 2028) connecting Minsk-Pasažyrski, Haradzišča, Great Stone Industrial Park, and Minsk National Airport, with contact networks, automation, and station packages across 2026–2028."
+    },
+    "authority": {
+      "ar": "السكك الحديدية البيلاروسية (BZD) / وزارة النقل والاتصالات البيلاروسية",
+      "zh": "白俄罗斯国家铁路公司（BZD）/ 白俄罗斯交通与通信部",
+      "en": "Belarusian Railway (BZD) / Ministry of Transport"
+    },
+    "value": {
+      "ar": "مشروع بنية تحتية سككية استراتيجي بمئات الملايين",
+      "zh": "数亿美元级国家级机场及园区快轨工程",
+      "en": "Multi-hundred million USD national airport & industrial-park rail link"
+    },
+    "timeline": {
+      "ar": "الإنشاء سبتمبر 2025 – أغسطس 2028",
+      "zh": "2025年9月 – 2028年8月（全线建设与竣工）",
+      "en": "Sep 2025 – Aug 2028 (Construction to completion)"
+    },
+    "contact": {
+      "ar": "السكك الحديدية البيلاروسية (rw.by) / بوابة المشتريات goszakupki.by",
+      "zh": "白俄罗斯铁路公司 (rw.by) / 国家采购平台 goszakupki.by",
+      "en": "Belarusian Railway (rw.by) / goszakupki.by"
+    },
+    "id": "PRJ-194"
+  },
+  {
+    "id": "PRJ-195",
     "country_code": "ET",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
     "scale": "MEGA",
     "ref": "ET-EAG-BIA-F1",
     "closing_date": null,
-    "url": "https://corporate.ethiopianairlines.com/Press-release-open-page/bishoftu-international-airport-project-epc-f-main-works-packages",
+    "url": "https://www.forbesafrica.com/current-affairs/2026/01/16/ethiopia-breaks-ground-on-12-5-billion-project-dubbed-to-be-the-largest-aviation-build-in-africas-history",
     "title": {
       "ar": "مطار بيشوفتو الدولي الجديد — الحزمة F1 (مبنى الركاب الرئيسي والكونكورس)",
       "zh": "埃塞俄比亚比绍夫图（Bishoftu）新国际机场——F1标段（主航站楼与指廊）",
       "en": "New Bishoftu International Airport — Package F1 (Main Passenger Terminal & Concourses)"
     },
     "summary": {
-      "ar": "إنشاء مباني الركاب والكونكورس الرئيسية ضمن مشروع مطار بيشوفتو العملاق (35 كم²) بطاقة 60 مليون مسافر في المرحلة الأولى (تصل إلى 110 ملايين)، متضمناً الأسقف المعدنية واسعة البحور والحوائط الساترة والتغليف المعماري. انتهى التأهيل المسبق بتأهل 7 تحالفات دولية كبرى (منها CCCC/CCEED/CRBC وCCECC/BCEG وBUCG وWebuild/ICTAS وVinci وSamsung C&T)، وتأجلت ترسية عقود EPC-F إلى أوائل 2027.",
-      "zh": "建设占地35平方公里的比绍夫图超大型国际机场主航站楼及指廊工程（一期年吞吐量6,000万人次，远期1.1亿人次），涵盖大跨度金属屋面、玻璃幕墙及建筑外立面围护系统。资格预审已结束，共有7家大型国际联合体入围（包括 CCCC/CCEED/CRBC、CCECC/BCEG、BUCG、Webuild/ICTAS、Vinci 和 Samsung C&T），EPC-F 最终授标延至2027年初。",
-      "en": "Construction of the main passenger terminal and concourses for the 35 km² Bishoftu International Airport (60M Phase 1 passengers, scaling to 110M), featuring long-span metal roofs, curtain walls, and architectural cladding. Seven major international consortia prequalified (including CCCC/CCEED/CRBC, CCECC/BCEG, BUCG, Webuild/ICTAS, Vinci, and Samsung C&T), with final EPC-F awards shifted to early 2027."
+      "ar": "مشروع مطار بيشوفتو الدولي العملاق (12.5 مليار دولار للمرحلة الأولى، 60 مليون مسافر تتوسع إلى 110 ملايين، تصميم زها حديد واستشارات دار الهندسة، بمشاركة البنك الأفريقي للتنمية كمنظم رئيسي). وضع حجر الأساس في 10 يناير 2026 وحددت الخطوط الإثيوبية 9 يناير 2027 موعداً مستهدفاً لإعلان الفائزين بحزم EPC-F الرئيسية (F1 لصالة الركاب والكونكورس).",
+      "zh": "125 亿美元比绍夫图国际机场超级工程（一期年吞吐 6,000 万人次、远期 1.1 亿人次，扎哈·哈迪德事务所设计、Dar Al-Handasah 咨询、非开行牵头融资）；已于 2026 年 1 月 10 日动工，埃航集团将主航站楼与指廊（Package F1）等 EPC-F 总包中标结果公布目标延至 2027 年 1 月 9 日，大跨度屋面与幕墙分包空间巨大。",
+      "en": "Flagship $12.5B Bishoftu International Airport (Phase 1 60M pax, scaling to 110M; Zaha Hadid Architects design, Dar Al-Handasah consultant, AfDB mandated lead arranger). Broke ground 10 Jan 2026, with Ethiopian Airlines targeting 9 Jan 2027 to announce main EPC-F winners including Package F1 (Main Terminal & Concourses), unlocking mega long-span roof and facade subcontracts."
     },
     "authority": {
       "ar": "مجموعة الخطوط الجوية الإثيوبية (EAG) — المصممون الرئيسيون: دار الهندسة وزها حديد للعمارة (بيشوفتو، 45 كم جنوب شرق أديس أبابا)",
@@ -7429,9 +7789,9 @@
       "en": "$12.5 billion (Total Phase 1 Airport City)"
     },
     "timeline": {
-      "ar": "وضع حجر الأساس يناير 2026؛ اختيار مقاول EPC-F أوائل 2027؛ اكتمال المرحلة الأولى 2029–2030",
-      "zh": "2026年1月奠基；2027年初选定 EPC-F 承包商；一期预计2029–2030年竣工",
-      "en": "Groundbreaking Jan 2026; EPC-F contractor selection early 2027; Phase 1 completion 2029–2030"
+      "ar": "وضع حجر الأساس 2026-01-10؛ إعلان فائزي EPC-F المستهدف 2027-01-09؛ الإنجاز 2030",
+      "zh": "2026-01-10 动工；目标 2027-01-09 公布 EPC-F 中标方；2030 年一期竣工",
+      "en": "Groundbreaking 2026-01-10; Target EPC-F Award Announcement 2027-01-09; Phase 1 Completion 2030"
     },
     "contact": {
       "ar": "الدخول عبر التحالفات الصينية والدولية المؤهلة مسبقاً (مثل CCCC/CCEED/CRBC، وCCECC/BCEG، وBUCG) كمقاول باطن تخصصي للأسقف المعدنية والواجهات الزجاجية.",
@@ -7440,7 +7800,7 @@
     }
   },
   {
-    "id": "PRJ-187",
+    "id": "PRJ-196",
     "country_code": "ET",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -7480,7 +7840,7 @@
     }
   },
   {
-    "id": "PRJ-188",
+    "id": "PRJ-197",
     "country_code": "ET",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -7520,7 +7880,7 @@
     }
   },
   {
-    "id": "PRJ-189",
+    "id": "PRJ-198",
     "country_code": "ET",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -7560,7 +7920,7 @@
     }
   },
   {
-    "id": "PRJ-190",
+    "id": "PRJ-199",
     "country_code": "ET",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -7600,7 +7960,7 @@
     }
   },
   {
-    "id": "PRJ-191",
+    "id": "PRJ-200",
     "country_code": "ET",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -7614,9 +7974,9 @@
       "en": "Adey Abeba National Stadium (Phase 2: Domed Steel Roof & Façade Completion)"
     },
     "summary": {
-      "ar": "ملعب وطني دولي بسعة 62,000 متفرج في أديس أبابا يشمل المرحلة الثانية من القبة السقفية الفولاذية الضخمة (رُفع الجمالون الأول بوزن 85 طناً على ارتفاع 43 متراً) والواجهات والتشطيبات. المشروع في المراحل التنفيذية النهائية بوتيرة متسارعة بواسطة المقاول الصيني الرئيسي CCCC تمهيداً للتشغيل في منتصف 2027.",
-      "zh": "位于亚的斯亚贝巴的62,000座国际标准国家体育场，二期工程涵盖大型钢结构穹顶屋面（首榀85吨桁架已吊装至43米高空）、幕墙外立面、室内精装及配套设施。目前由中资总包商中国交建（CCCC）快速推进收尾施工，计划于2027年中竣工投用。",
-      "en": "62,000-seat international national stadium in Addis Ababa covering Phase 2 of the massive domed steel roof (first 85-tonne truss lifted to 43 m), façades, finishing, and ancillary facilities. In fast-track final execution by main contractor CCCC, scheduled for completion and commissioning in mid-2027."
+      "ar": "الاستاد الوطني الدولي بسعة 62,000 متفرج في أديس أبابا (المرحلة الثانية من السقف الفولاذي المقبب بتركيب جمالونات 85 طناً والواجهات والتشطيبات عبر CCCC حتى منتصف 2027)، بالتوازي مع طلبات إبداء الاهتمام لمشاريع التطوير العقاري متعدد الاستخدامات المحيطة (3B+G+42) التي تتيح فرص الواجهات والأسقف التجارية.",
+      "zh": "亚的斯亚贝巴 62,000 座国家体育场（中交集团 CCCC 承建，已完成 85 吨级大跨度钢屋架吊装并快速推进屋面覆层、幕墙及内装，预计 2027 年中竣工），联动周边（3B+G+42）综合商业地产开发意向征集，释放收尾及商业围护工程机会。",
+      "en": "62,000-seat international national stadium in Addis Ababa (Phase 2 domed steel roof trusses lifted; cladding and final finishing by CCCC through mid-2027), paired with EOIs for surrounding high-rise (3B+G+42) mixed-use real estate offering commercial envelope and late-stage finishing packages."
     },
     "authority": {
       "ar": "وزارة الثقافة والرياضة / المقاول الرئيسي: CCCC (أديس أبابا)",
@@ -7640,23 +8000,23 @@
     }
   },
   {
-    "id": "PRJ-192",
+    "id": "PRJ-201",
     "country_code": "ET",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
     "scale": "MEGA",
     "ref": "ET-ERC-AKH-RAIL",
     "closing_date": null,
-    "url": "https://erc.gov.et/project/awash-woldia-hara-gebeya-railway-project/",
+    "url": "https://www.railwaysafrica.com/news/ethiopian-railways-corporation-prepares-70km-of-awash-woldiya-hara-gebeya-line-for-trial-operations",
     "title": {
       "ar": "إعادة تأهيل خط سكة حديد أواش–كومبولتشا–هارا غيبيا وورش ومستودع كومبولتشا للقطارات",
       "zh": "阿瓦什—孔博勒恰—哈拉格比亚（Awash–Kombolcha–Hara Gebeya）铁路及孔博勒恰机车车辆段修复项目",
       "en": "Awash–Kombolcha–Hara Gebeya Railway Rehabilitation & Kombolcha Workshops/Depot"
     },
     "summary": {
-      "ar": "خط سكة حديد كهربائي قياسي بطول 389 كم يضم محطات ركاب ومستودع وورش كومبولتشا للقاطرات، وتشمل خطط التأهيل تجديد الهناجر والأسقف المعدنية ومرافق الصيانة. عقب صدور حكم التحكيم الدولي (LCIA) في أواخر 2026 مع Yapı Merkezi، تعمل مؤسسة ERC على هيكلة أطر ومناقصات لإعادة تأهيل الورش واستئناف التشغيل التدريجي.",
-      "zh": "全长389公里的电气化准轨铁路，包含客运车站及孔博勒恰机车车辆段/维修车间，修复计划涵盖工业厂房、金属屋面及检修设施翻新。随着2026年底与土耳其承包商 Yapı Merkezi 的伦敦国际仲裁院（LCIA）裁决落地，埃塞俄比亚铁路公司（ERC）正筹划车辆段修复及分阶段恢复运营的招标框架。",
-      "en": "389 km electrified standard-gauge railway with passenger stations and Kombolcha locomotive workshops/depot, requiring hangar, metal roofing, and maintenance facility rehabilitation. Following the late-2026 LCIA arbitration ruling with Yapı Merkezi, ERC is structuring tenders for workshop restoration and phased restart."
+      "ar": "إعادة تأهيل واستكمال خط سكة حديد أواش–كومبولتشا–هارا غيبيا (392 كم) ومستودعات وورش كومبولتشا؛ تجهز مؤسسة السكك الحديدية الإثيوبية (ERC) في ديسمبر 2026 قطاعاً بطول 70 كم للتشغيل التجريبي مع استهداف استكمال المرحلة الأولى إلى كومبولتشا خلال 2027–2028.",
+      "zh": "阿瓦什—孔博勒恰—哈拉盖贝亚（392 公里）电气化铁路修复续建及孔博勒恰机车车辆段工程；埃塞俄比亚铁路公司（ERC）于 2026 年 12 月推进 70 公里区段试运行准备，并力争在 2027–2028 年全面恢复至孔博勒恰的通车运营。",
+      "en": "Rehabilitation and completion of the 392 km Awash–Kombolcha–Hara Gebeya railway and Kombolcha workshops/depot; in Dec 2026 ERC is preparing a 70 km stretch for trial operations toward full Phase 1 completion to Kombolcha in 2027–2028."
     },
     "authority": {
       "ar": "مؤسسة السكك الحديدية الإثيوبية (ERC) — أواش – كومبولتشا – هارا غيبيا",
@@ -7680,14 +8040,14 @@
     }
   },
   {
-    "id": "PRJ-193",
+    "id": "PRJ-202",
     "country_code": "ET",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
     "scale": "LARGE",
     "ref": "BOLE-MRO-CARGO-2026",
     "closing_date": null,
-    "url": "https://corporate.ethiopianairlines.com/Press-release-open-page/ethiopian-airlines-group-inaugurates-major-mro-expansion-with-new-component-workshop-central-warehouse-and-two-hangars",
+    "url": "https://newsaero.info/en/article/airlines/ethiopian-airlines-unveils-150-million-mro-hub",
     "title": {
       "ar": "توسعات مرافق الصيانة (MRO) ومستودعات الشحن في مطار أديس أبابا بولي الدولي",
       "zh": "亚的斯亚贝巴博莱国际机场（Bole）航空维修（MRO）设施及货运仓库扩建项目",
@@ -7720,47 +8080,7 @@
     }
   },
   {
-    "id": "PRJ-194",
-    "country_code": "ET",
-    "category_code": "CAT_STADIUM",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "ADEY-ABEBA-STADIUM-2026",
-    "closing_date": null,
-    "url": "https://www.ena.et/web/eng/w/eng_6290089",
-    "title": {
-      "ar": "استاد أدي أبابا الوطني (62,000 متفرج) والتطوير العقاري المحيط به",
-      "zh": "阿德伊阿贝巴（Adey Abeba）国家体育场（62,000座）及周边综合地产开发项目",
-      "en": "Adey Abeba National Stadium (62,000 Seats) & Surrounding Mixed-Use Real Estate Development"
-    },
-    "summary": {
-      "ar": "استاد إثيوبيا الوطني متعدد الأغراض بسعة 62,000 متفرج؛ تم تركيب الجمالونات الفولاذية للسقف (85 طناً) ودخول مرحلة تغطية السقف والتشطيبات الداخلية، إلى جانب طرح طلبات إبداء اهتمام (EOI) لتطوير أبراج عقارية شاهقة متعددة الاستخدامات (3B+G+42) في المحيط. التنفيذ في مرحلته النهائية بواسطة المقاول الرئيسي CCCC خلال 2026–2027.",
-      "zh": "埃塞俄比亚62,000座多功能国家体育场已完成85吨屋面钢桁架吊装，现进入屋面覆盖与室内装修阶段，同时已发布周边高层综合地产开发（3B+G+42）意向书征集（EOI）。主体育场由总包商 CCCC 推进最后阶段施工，预计2026–2027年完工投用。",
-      "en": "62,000-seat multipurpose national stadium with 85-tonne roof steel trusses installed and roof cladding/fit-out underway, paired with EOIs for surrounding high-rise (3B+G+42) mixed-use real estate. Main stadium works are in their final stage under CCCC (2026–2027), offering late-stage finishing and commercial envelope opportunities."
-    },
-    "authority": {
-      "ar": "حكومة إثيوبيا (المقاول الرئيسي: CCCC) — أديس أبابا",
-      "zh": "埃塞俄比亚政府（总承包商：中国交建 CCCC）（亚的斯亚贝巴）",
-      "en": "Government of Ethiopia (Main Contractor: CCCC) (Addis Ababa)"
-    },
-    "value": {
-      "ar": "مشروع قومي ضخم (MEGA)",
-      "zh": "国家级超大型项目（MEGA）",
-      "en": "National Mega Project (MEGA)"
-    },
-    "timeline": {
-      "ar": "2026–2027 (أعمال السقف والتشطيبات النهائية والتشغيل المرتقب)",
-      "zh": "2026–2027年（屋面、收尾精装及预计投用）",
-      "en": "2026–2027 (roofing, final finishes & upcoming commissioning)"
-    },
-    "contact": {
-      "ar": "Ethiopian News Agency / CCCC Ethiopia / Ministry of Culture and Sports",
-      "zh": "埃塞俄比亚通讯社 / CCCC 埃塞俄比亚公司 / 埃塞俄比亚文化与体育部",
-      "en": "Ethiopian News Agency / CCCC Ethiopia / Ministry of Culture and Sports"
-    }
-  },
-  {
-    "id": "PRJ-195",
+    "id": "PRJ-203",
     "country_code": "ET",
     "category_code": "CAT_CONVENTION",
     "track": "MEGA_PROJECT",
@@ -7800,7 +8120,7 @@
     }
   },
   {
-    "id": "PRJ-196",
+    "id": "PRJ-204",
     "country_code": "ET",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -7840,54 +8160,14 @@
     }
   },
   {
-    "id": "PRJ-197",
-    "country_code": "ET",
-    "category_code": "CAT_MICROGRID",
-    "track": "MEGA_PROJECT",
-    "scale": "MEGA",
-    "ref": "EEP-GAD2-WERANSO-PV",
-    "closing_date": null,
-    "url": "https://www.eep.com.et/?tender=request-for-pre-qualification-renewable-energy-program-solar-projects",
-    "title": {
-      "ar": "مشاريع الطاقة الشمسية الكبرى (GAD II و Weranso) لشركة الطاقة الكهربائية الإثيوبية EEP",
-      "zh": "埃塞俄比亚电力公司（EEP）大型光伏电站项目（GAD II 与 Weranso）",
-      "en": "Ethiopian Electric Power (EEP) Utility-Scale Solar PV IPP Projects (Gad II & Weranso)"
-    },
-    "summary": {
-      "ar": "مشاريع محطات الطاقة الشمسية الكهروضوئية واسعة النطاق (Utility-Scale Solar PV) والبنية التحتية الكهربائية المرتبطة بها تحت إدارة شركة الطاقة الكهربائية الإثيوبية (EEP). المشاريع قيد الطرح والتطوير ضمن برامج المنتجين المستقلين للطاقة (IPP) للفترة 2026–2029.",
-      "zh": "由埃塞俄比亚电力公司（EEP）统筹管理的大型公用事业级光伏电站（Utility-Scale Solar PV）及配套输变电基础设施项目。目前正纳入 EEP 独立发电商（IPP）计划推进招标与开发（2026–2029年）。",
-      "en": "Utility-scale solar PV power plants and associated electrical grid infrastructure managed by Ethiopian Electric Power (EEP). Currently under tendering and development within EEP's Independent Power Producer (IPP) programs for 2026–2029."
-    },
-    "authority": {
-      "ar": "مؤسسة الطاقة الكهربائية الإثيوبية (EEP) — جاد (الإقليم الصومالي) / ويرانسو (عفر) ومواقع أخرى",
-      "zh": "埃塞俄比亚电力公司（EEP）（索马里州加德 / 阿法尔州韦兰索及其他厂址）",
-      "en": "Ethiopian Electric Power (EEP) (Gad, Somali Region / Weranso, Afar & other sites)"
-    },
-    "value": {
-      "ar": "مشاريع IPP شمسية كبرى (MEGA)",
-      "zh": "超大型光伏 IPP 项目（MEGA）",
-      "en": "Utility-scale Solar IPP Mega Projects (MEGA)"
-    },
-    "timeline": {
-      "ar": "2026–2029",
-      "zh": "2026–2029年",
-      "en": "2026–2029"
-    },
-    "contact": {
-      "ar": "Ethiopian Electric Power (EEP) Procurement Office",
-      "zh": "埃塞俄比亚电力公司（EEP）采购办公室",
-      "en": "Ethiopian Electric Power (EEP) Procurement Office"
-    }
-  },
-  {
-    "id": "PRJ-198",
+    "id": "PRJ-205",
     "country_code": "ET",
     "category_code": "CAT_SOIL",
     "track": "MEGA_PROJECT",
     "scale": "LARGE",
     "ref": "AFDB-AFLDC2-REMEDIATION",
     "closing_date": null,
-    "url": "https://mapafrica.afdb.org/en/projects/46002-P-Z1-K00-144",
+    "url": "https://realnewsmagazine.net/afdb-to-address-hazardous-chemicals-in-africans-least-development-countries/",
     "title": {
       "ar": "مشروع معالجة المواقع الملوثة وبناء مرافق تخزين النفايات الخطرة (AfDB AFLDC-2)",
       "zh": "非洲开发银行（AfDB AFLDC-2）污染场地修复与危险废物暂存设施建设项目",
@@ -7920,7 +8200,7 @@
     }
   },
   {
-    "id": "PRJ-199",
+    "id": "PRJ-206",
     "country_code": "DJ",
     "category_code": "CAT_AVIATION",
     "track": "MEGA_PROJECT",
@@ -7960,7 +8240,7 @@
     }
   },
   {
-    "id": "PRJ-200",
+    "id": "PRJ-207",
     "country_code": "DJ",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -8000,7 +8280,7 @@
     }
   },
   {
-    "id": "PRJ-201",
+    "id": "PRJ-208",
     "country_code": "DJ",
     "category_code": "CAT_INDUSTRIAL",
     "track": "MEGA_PROJECT",
@@ -8040,7 +8320,7 @@
     }
   },
   {
-    "id": "PRJ-202",
+    "id": "PRJ-209",
     "country_code": "DJ",
     "category_code": "CAT_RAIL",
     "track": "MEGA_PROJECT",
@@ -8080,7 +8360,7 @@
     }
   },
   {
-    "id": "PRJ-203",
+    "id": "PRJ-210",
     "country_code": "DJ",
     "category_code": "CAT_MICROGRID",
     "track": "MEGA_PROJECT",
@@ -8120,7 +8400,7 @@
     }
   },
   {
-    "id": "PRJ-204",
+    "id": "PRJ-211",
     "country_code": "DJ",
     "category_code": "CAT_STADIUM",
     "track": "MEGA_PROJECT",
@@ -8158,5 +8438,45 @@
       "zh": "吉布提足球联合会（FDF）/ 吉布提通讯社（ADI）/ 国家公共采购委员会（CNMP）",
       "en": "Fédération Djiboutienne de Football (FDF) / Agence Djiboutienne d'Information (ADI) / CNMP"
     }
+  },
+  {
+    "country_code": "DJ",
+    "category_code": "CAT_MICROGRID",
+    "track": "MEGA_PROJECT",
+    "scale": "MEGA",
+    "ref": "AFDB-ET-DJ-INTERCONN-PH2",
+    "closing_date": null,
+    "url": "https://ethiopiatoday.net/ethiopia-and-djibouti-strengthen-regional-energy-ties-as-african-development-fund-approves-44-6-million-for-power-interconnection/",
+    "title": {
+      "ar": "مشروع الربط الكهربائي الثاني بين إثيوبيا وجيبوتي (المرحلة الثانية — محطة ناغاد و21 كم كابلات أرضية)",
+      "zh": "埃塞俄比亚—吉布提第二条跨国输电互联工程二期（纳加德变电站及 21 公里地下电缆）",
+      "en": "Ethiopia–Djibouti Second Power Interconnection Phase II (Nagad Substation & 21 km Underground Cable)"
+    },
+    "summary": {
+      "ar": "وافق صندوق التنمية الأفريقي (ADF) في 4 ديسمبر 2026 على تمويل إضافي بقيمة 44.6 مليون دولار لقسم جيبوتي (ليصل إجمالي المشروع إلى ~189.3 مليون دولار بمشاركة البنك الدولي ومجموعة AfDB بـ 126.4 مليون دولار) لبناء محطة تحويل ناغاد ومد 21 كم من كابلات النقل الأرضية وتوسيع محطتين لتغذية سكة حديد إثيوبيا–جيبوتي والموانئ والمناطق الصناعية.",
+      "zh": "非洲开发基金于 2026 年 12 月 4 日批准向吉布提追加 4,460 万美元融资（项目总投资达 1.893 亿美元，非开行集团累计出资 1.264 亿美元），在吉布提新建纳加德（Nagad）变电站、铺设 21 公里地下输电电缆并扩建两座既有变电站，重点保障亚吉铁路及港口工业区稳定供电。",
+      "en": "On 4 Dec 2026, the African Development Fund approved $44.6M in additional financing for Djibouti (bringing total project cost to ~$189.3M alongside World Bank & AfDB co-financing) to build Nagad substation, 21 km of underground transmission cables, and expand two substations powering the Ethiopia–Djibouti railway and port zones."
+    },
+    "authority": {
+      "ar": "شركة كهرباء جيبوتي (EDD) / البنك الأفريقي للتنمية (AfDB) / البنك الدولي",
+      "zh": "吉布提电力公司（EDD）/ 非洲开发银行（AfDB）/ 世界银行",
+      "en": "Électricité de Djibouti (EDD) / AfDB / World Bank"
+    },
+    "value": {
+      "ar": "~189.3 مليون دولار إجمالي (بتمويل إضافي 44.6 مليون دولار في ديسمبر 2026)",
+      "zh": "项目总投资约 1.893 亿美元（2026 年 12 月获批追加 4,460 万美元）",
+      "en": "~$189.3M total ($44.6M ADF additional financing approved Dec 2026)"
+    },
+    "timeline": {
+      "ar": "موافقة التمويل الإضافي ديسمبر 2026؛ الطرح والتنفيذ 2027–2029",
+      "zh": "2026年12月获批追加融资；2027–2029年招标采购与施工",
+      "en": "Additional Financing Dec 2026; Procurement & Construction 2027–2029"
+    },
+    "contact": {
+      "ar": "شركة كهرباء جيبوتي (EDD) / بوابة مشتريات AfDB",
+      "zh": "吉布提电力公司（EDD）/ 非洲开发银行采购门户",
+      "en": "Électricité de Djibouti (EDD) / AfDB Procurement"
+    },
+    "id": "PRJ-212"
   }
 ]
